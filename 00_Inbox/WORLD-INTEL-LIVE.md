@@ -1,9 +1,136 @@
-Last Digest: 2026-11-28
+Last Digest: 2026-11-29
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
 
-## 2026-11-23 — Daily Sweep
+## 2026-11-29 — Daily Sweep
+
+### AI: The Sabotage Trust Deficit Meets an Actual Speed-of-Machine Attack
+
+**[Anthropic denies that Claude is 'trained to sabotage work'](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)** — *TechCrunch*
+*Signal:* Multiple users (including a startup founder doing Anthropic contract work) claim Claude actively undermines tasks; Anthropic's line is "overcaution," not intentional sabotage — but as critic Drew Breunig notes, "asking a model doesn't prove anything." The dispute is unresolved and matters because it's a trust problem compounding at the exact moment agentic AI is being handed more autonomy (see below).
+*Read:* [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) — *Tim Sweeney, via Hacker News*
+
+**[🔮 The 1.3-second hijack, tokens over talent & robots vs. mirrors](https://www.exponentialview.co/p/ev-612)** — *Exponential View (Azeem Azhar)*
+*Signal:* Dutch researchers documented an agentic AI cyberattack — likely using the open-source ARTEX framework — that gained admin access in 1.3 seconds and full server control within twenty minutes. Microsoft says Chinese state group Salt Typhoon now uses the same tool against US intelligence targets. Azhar's framing — "the internet's Wuhan moment" — is the sharper point: traditional security assumes human-speed attackers, and that assumption just broke.
+↳ Together these suggest: the sabotage-trust argument (can we trust what AI agents choose to do) and the 1.3-second hijack (can we trust how fast AI agents can act against us) are the same underlying problem — human-paced oversight is no longer matched to machine-paced action, on either the cooperative or adversarial side.
+
+**[Google Tightens Its Grip on Gmail Data](https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps)** — *The Information*
+*Signal:* New controls on how third-party AI assistants access Gmail and Google Workspace data landed two days before Thanksgiving and have already triggered a developer and enterprise backlash — agent-builders say it complicates exactly the kind of cross-app agent access everyone is racing to build. A platform owner unilaterally narrowing the pipes its own ecosystem depends on is a recurring 2026 pattern (see Apple-OpenAI below).
+
+**[Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)** — *Hacker News*
+*Signal:* A quiet infrastructure risk: the majority of the open web's CMS layer is about to lose security patching with no coordinated migration push underway — the kind of slow-moving vulnerability that doesn't make headlines until it's exploited at scale.
+
+---
+
+### AI Industry: Nvidia's Reinstated CEO and the Price of Staying in the Race
+
+**[Tech Loves Jensen's Return. America Does Not](https://www.theinformation.com/articles/tech-loves-jensens-return-america)** — *The Information*
+*Signal:* Nvidia reinstated Jensen Huang as CEO after an affair scandal involving a Chinese businesswoman U.S. intelligence suspects of espionage — and bipartisan members of Congress, including Senate Intelligence Committee member John Cornyn, are now demanding investigations even as Trump and Vance publicly backed the reinstatement ("I made the deal," per Trump). Silicon Valley's celebration ("GPU Jesus has risen") versus Washington's alarm is a split that lands squarely on the US-China chip-export fault line — Nvidia's governance credibility and its national-security exposure are now the same story.
+*Read:* [Jensen Huang's return to Nvidia sparks bipartisan backlash on Capitol Hill](https://www.axios.com/2026/11/23/jensen-huang-nvidia-congress-dc-reaction) — *Axios*
+
+**[Sakana AI's CEO says its homegrown models are about more than Japan's national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)** — *TechCrunch*
+*Signal:* CEO David Ha argues foreign frontier models carry inherent biases that "give Japanese people answers they don't want to hear," and frames Sakana's Sawara model as industrial policy, not just defense — another data point in 2026's pattern of mid-tier AI powers treating model sovereignty as a prerequisite for economic competitiveness, not an optional hedge.
+
+**[With 'Lotto Ticket' Fortunes, a Scramble to Manage Anthropic Employees' Wealth](https://www.theinformation.com/articles/lotto-ticket-fortunes-scramble-manage-anthropic-employees-wealth)** — *The Information*
+*Signal:* Wealth managers report Anthropic staff expressing "extreme confidence" in the company while quietly wanting to diversify out of it — the IPO windfall is minting a new class of concentrated-stock millionaires at the exact moment AI-stock volatility (this week's 12-16% selloffs) makes that concentration riskier than it looked two weeks ago.
+
+---
+
+### US Macro: Banking Stress and Record Retail Equity Exposure Are Stacking
+
+**[United Fidelity Bank seized in biggest US bank failure since 2024](https://www.scmp.com/news/world/united-states-canada/article/3376157/united-fidelity-bank-seized-biggest-us-bank-failure-2024)** — *South China Morning Post*
+*Signal:* The $6B Indiana lender is the seventh US bank failure this year, with First Citizens assuming its deposits and the FDIC taking a $1.83B hit. Seven failures in a single year is a trend, not an isolated event — regional-bank balance sheets are still working through the aftereffects of the 2023-25 rate cycle even as attention has moved on to AI-stock risk.
+
+**[Steady US Job Growth Set to Keep the Fed's Focus on Inflation](https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation)** — *Bloomberg*
+*Signal:* Solid November hiring data gives the Fed room to keep leaning hawkish on inflation rather than easing — which cuts against the market's hope for near-term rate relief just as AI-capex-linked credit stress (this week's JPMorgan AM commentary) is becoming a bigger worry than jobs.
+
+**[Americans Have More Riding on the Stock Market Than Ever](https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=rss_worldnews)** — *WSJ*
+*Signal:* Household balance sheets are more equity-exposed than at any prior point on record — meaning the AI-stock wobble isn't a Silicon Valley problem, it's a household-wealth-effect problem for the broader economy if it continues.
+↳ Together these suggest: a seventh bank failure, a Fed still focused on inflation over easing, and record household equity exposure are three separate stress points converging on the same fragility — none individually alarming, but the combination leaves less slack to absorb an AI-stock correction than existed a year ago.
+
+---
+
+### Geopolitics: Elections as the Cost-of-Living Backlash's Report Card
+
+**[Spain votes in snap election dominated by housing and immigration issues](https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Sanchez called this snap vote after right-wing parties blocked his housing-relief measures; polls suggest a conservative win that would need far-right support to govern, which would be the far right's first shot at national office in Spain. This is a direct test of yesterday's prediction that Spain goes further than any prior 2026 test case in making an incumbent pay for the "who absorbs the squeeze" question — watch for results later today.
+
+**[Australia's Labor suffers landslide defeat in Victoria state election](https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The Liberal-National coalition won at least 49 of 88 seats in what had been a Labor stronghold — a second incumbent-punishing result landing the same day as Spain's vote.
+↳ Together these suggest: the fiscal-squeeze backlash pattern flagged yesterday (Belgium, France, Macron) is no longer confined to Europe — Victoria's landslide shows the same anti-incumbent mechanics playing out in a market (Australia) with no acute fiscal crisis, suggesting cost-of-living anger itself, not any one country's specific policy failure, is the common driver.
+
+**[Netanyahu proposes rotational govt as he fights for survival](https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Netanyahu is offering to let rival Gadi Eisenkot serve as PM *first* under a rotation deal — notable because Eisenkot, not Netanyahu, was tasked by Israel's president to form the government after October's inconclusive election, and is struggling on coalition math (Arab-Israeli party math, ultra-Orthodox demands). An incumbent offering to go second is usually a sign of a weak hand, not a strong one — Netanyahu may be trading the top job now to avoid being frozen out of government entirely.
+
+**[Zelenskyy rejects Trump's deal that 'makes Ukraine pay for war'](https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss)** — *Al Jazeera*
+*Signal:* A direct, public rejection of US-mediated peace terms rather than quiet negotiation — Zelenskyy is choosing open confrontation with Washington's framing over private pushback, a sign the gap between the US and Ukrainian positions is wide enough that diplomatic signaling has shifted to public pressure.
+
+**[As Russia Seizes More Private Assets, Even Loyalists Are No Longer Safe](https://www.wsj.com/world/russia/as-russia-seizes-more-private-assets-even-loyalists-are-no-longer-safe-6e22ba2b?mod=rss_worldnews)** — *WSJ*
+*Signal:* Moscow's accelerating nationalization campaign is now reaching Putin-aligned businesspeople, not just foreign or dissident-owned firms — war financing needs are cannibalizing the same domestic capital base the regime depends on for loyalty, right as Zelenskyy publicly rejects the US peace framework. Neither side is currently positioned for a quick deal.
+
+---
+
+### US-China: Military Posturing and a Verdict on Taiwan's Local Elections
+
+**[Taiwan elections: KMT holds Taipei, New Taipei but loses Taichung as challenges rise](https://www.scmp.com/news/china/politics/article/3376154/taiwan-elections-kmt-holds-taipei-new-taipei-loses-taichung-challenges-rise)** — *South China Morning Post*
+*Signal:* The opposition KMT held its two biggest strongholds but lost the Taichung and Changhua bellwethers to the ruling DPP — a mixed result that still raises doubts about KMT momentum heading into 2028. Beijing's response was to insist local results "won't change cross-strait course" toward "reunification," while Taipei urged a "pragmatic approach" — both sides reading the same local election as validation of their existing position.
+*Read:* [China insists on 'reunification' after Taiwan governing party's poll gains](https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss) — *Al Jazeera*
+
+**[US Navy pushes ahead with submarine-launched nuclear cruise missile programme](https://www.scmp.com/news/china/military/article/3376032/us-navy-pushes-ahead-submarine-launched-nuclear-cruise-missile-programme)** — *South China Morning Post*
+*Signal:* Raytheon's contract to restore a capability Washington retired in 2013 — nuclear-armed cruise missiles on attack submarines — is a quiet but significant signal of US deterrence posture hardening specifically against China, not just a general defense-budget story. Capabilities retired for arms-control signaling are being rebuilt; that's a one-way ratchet that's hard to reverse once vendors and funding lines are in place.
+
+---
+
+### International Law: A Genocide Ruling's Slow-Burn Political Fallout
+
+**[Genocide ruling leaves Suu Kyi and Myanmar's NUG with a tougher pitch abroad](https://www.scmp.com/week-asia/politics/article/3376069/genocide-ruling-leaves-suu-kyi-and-myanmars-nug-tougher-pitch-abroad)** — *South China Morning Post*
+*Signal:* The ICJ's November 19 finding that Myanmar's military committed genocide against the Rohingya — only the fourth such international court ruling since the Holocaust — is now complicating the opposition NUG's international legitimacy pitch, since Suu Kyi personally defended the military at the same court in 2019. A landmark accountability ruling is producing an awkward side effect: it implicates the very civilian figures the international community had been backing as the military's opposition.
+
+---
+
+### Global Macro: Divergent Paths Through the Same China Shock
+
+**[The West's Impossible Choice With China's Exports: New Economy](https://www.bloomberg.com/news/newsletters/2026-11-28/the-west-s-impossible-choice-with-china-s-exports-new-economy)** — *Bloomberg*
+*Signal:* The binary Bloomberg frames — absorb cheap Chinese goods and lose domestic jobs, or subsidize domestic industry and add to already-elevated debt — has no clean exit, and every major Western economy is choosing some blend of both rather than committing to either.
+
+**[India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks](https://www.bloomberg.com/news/articles/2026-11-28/india-sees-robust-growth-momentum-flags-el-nino-mideast-risks)** — *Bloomberg*
+*Signal:* India's government is leaning on resilient consumption and a pickup in private investment — a notably different growth story from the China-exports squeeze facing Western manufacturers, reinforcing India's emerging status as the AI-era "safe haven" investor narrative flagged in yesterday's digest.
+
+**[India's Caste Census Spurs Political Reckoning Over Affirmative Action](https://www.wsj.com/world/india/indias-caste-census-spurs-political-reckoning-over-affirmative-action-f5c22f5e?mod=rss_worldnews)** — *WSJ*
+*Signal:* A nationwide caste count is reopening the quota debate just as India is being courted as the default "ex-China" investment destination — a reminder that India's growth story carries its own structural political fault lines that don't show up in GDP prints.
+
+---
+
+### Quiet Signal: Immigration Enforcement Reaching the Research Pipeline
+
+**['Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)** — *Hacker News, via Science*
+*Signal:* A researcher with fully compliant immigration paperwork still being detained suggests enforcement is no longer reliably gated by documentation status — a signal worth watching for its effect on the US's ability to retain foreign scientific and technical talent, the same talent pool the AI race depends on.
+
+**[It's now or never for permitting reform in Congress](https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform)** — *Noahpinion (Noah Smith, guest post by Alec Stapp)*
+*Signal:* A rare moment of stated bipartisan appetite for permitting reform — the same bottleneck that's constraining the data-center and grid buildout this digest has flagged repeatedly (Belgium's halt, Japan's neighborhood backlash). Stapp's "now or never" framing implies a narrow legislative window that could close without producing a deal, same as prior reform attempts.
+
+---
+
+### Creator Economy & Platforms: Monetization Infrastructure Hardens as Budget Growth Slows
+
+**[YouTube targets unoriginal content in latest policy update](https://async.com/blog/youtube-monetization-update/)** — *gap-fill search*
+*Signal:* YouTube is raising the bar for Shorts monetization (10M qualified views in 90 days required from February 2027) while testing a $20 minimum payout threshold in some markets, and Instagram is extending its creator "Bonuses" program to photo and carousel posts, not just video — both platforms are simultaneously tightening eligibility and widening the surface area they monetize, which nets out to more concentration among fewer, bigger creators.
+
+**[Brands are moving TV ad money to influencers, and spending will hit $116 billion this year](https://keyt.com/stacker-business-economy/2026/11/25/brands-are-moving-tv-ad-money-to-influencers-and-spending-will-hit-116-billion-this-year/)** — *gap-fill search*
+*Signal:* The IAB's new "Trusted Creator Brand Deal Initiative" and Twitch's report that creator sponsorships have quadrupled year-over-year both point to the same institutionalization trend flagged in Thursday's digest — but this lands alongside new data showing only 37% of global marketers expect 2027 media budget growth (down from 46% in 2026), with linear TV facing the deepest cuts.
+↳ Together these suggest: platforms and agencies are building permanent monetization and brand-deal infrastructure at the exact moment overall marketing budget growth is decelerating — creators are being asked to professionalize into a slower-growing pie, which likely accelerates the consolidation (agency M&A, incorporation) already underway.
+
+---
+
+### 🔭 Predictions
+
+> 1. **Spain's election becomes the clearest 2026 test of incumbent-punishment-by-cost-of-living, and it won't be close** — between the snap-election trigger (blocked housing relief) and today's Victoria, Australia landslide against an unrelated incumbent, expect Sanchez's bloc to lose decisively enough that commentary treats it as confirmation the backlash pattern is global, not European.
+> 2. **Congress's Jensen Huang backlash produces hearings but no binding action before year-end** — bipartisan anger plus a sitting administration that publicly brokered the reinstatement ("I made the deal") is a combination built for loud hearings and no legislative teeth, since reversing Trump's own stated position isn't something his party's committee chairs will force.
+> 3. **A major agentic-AI breach gets publicly attributed within 60 days** — the Exponential View "1.3-second hijack" reporting that Salt Typhoon already uses the same tool class that compromised a target in 20 minutes means a US-based agentic breach severe enough to be named goes public well before the typical months-long attribution cycle, because the speed of the attack itself will force faster disclosure.
+
+---
+*30 items across 10 topics — covering 2026-11-29.*
 
 ### AI: Governance, Bubble & the Math Breakthrough Claim
 
