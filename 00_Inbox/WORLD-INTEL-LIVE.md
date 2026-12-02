@@ -1,4 +1,4 @@
-Last Digest: 2026-12-01
+Last Digest: 2026-12-02
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -252,3 +252,137 @@ Last Digest: 2026-12-01
 
 ---
 *38 items across 7 topics — covering 2026-12-01*
+
+## 2026-12-02 — Daily Sweep
+
+*Note: Perplexity gap-fill search was unavailable today (API quota exceeded); WebSearch was used as a fallback for the two gap-fill queries run (consumer brands, Huang testimony reaction). No other steps were skipped.*
+
+### Geopolitics
+
+**[Xi Jinping pledges closer party ties with North Korea during Kim Jong-un's historic visit](https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit)** — *SCMP*
+*Signal:* Xi is institutionalizing party-to-party ties, not just state ties — a deeper, more durable form of alignment than yesterday's arrival photo-op suggested. Kim's own framing that developing ties with China is his "primary strategic task" signals Pyongyang leaning harder toward Beijing even while keeping lines open to Moscow and Washington.
+*Read:* [N Korea's Kim pledges 'most special' ties with China in talks with Xi](https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss) — *Al Jazeera*; [Kim Jong Un Rolls Into Beijing With More Leverage Than Ever](https://www.wsj.com/world/asia/kim-jong-un-rolls-into-beijing-with-more-leverage-than-ever-cc2987c4?mod=rss_worldnews) — *WSJ*
+
+**[Iran threatens Gulf oil exports as Trump says he's not looking for a deal](https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Iran's parliament speaker threatens retaliation unless the blockade is lifted, while Trump explicitly rules out negotiating — both sides hardening even as Iranian oil is already leaking through the blockade via land and sea routes, funding Tehran's war effort regardless of what either side says publicly.
+*Read:* [Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz](https://www.wsj.com/world/middle-east/iranian-oil-is-trickling-through-the-u-s-blockade-of-hormuz-34b7a863?mod=rss_worldnews) — *WSJ*
+
+**[Russian Experts Are Helping Iran With ICBM Technologies](https://www.wsj.com/world/russian-experts-are-helping-iran-with-icbm-technologies-f2e4df66?mod=rss_worldnews)** — *WSJ*
+*Signal:* Moscow's assistance could eventually put the US and all of Europe within range of Tehran's arsenal — a proliferation signal that complicates any US-Iran off-ramp, since Washington would be negotiating with a state gaining strategic missile reach, not just a regional spoiler with mined tankers.
+
+**[Israeli forces launch West Bank settlements operation after church attacks](https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The operation follows settler attacks on two Christian churches, with a Jerusalem bishop now warning of "religious war" — a third front of settler violence (alongside Palestinians and, previously, mosques) opening up just as Israel's own coalition politics remain unsettled following Netanyahu rivals' direct outreach to Trump.
+*Read:* [Jerusalem bishop fears 'religious war' after church attacks](https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss) — *Al Jazeera*
+
+**[Trump Says Turkey Giving Up Russian Missile System to Get F-35](https://www.wsj.com/politics/national-security/turkey-trump-f-35-russia-s-400-fd42a185?mod=rss_worldnews)** — *WSJ*
+*Signal:* Resolving a six-year-old NATO rift by having Ankara drop its S-400s clears the way for F-35 sales — a rare case of a NATO ally actually walking back a Russian defense relationship under US pressure, rather than just rhetorical alignment.
+*Read:* [Trump says Turkey agreed to get rid of Russian S-400 defences so it can buy F-35s](https://www.scmp.com/news/world/united-states-canada/article/3376497/trump-says-turkey-agreed-get-rid-russian-s-400-defences-so-it-can-buy-f-35s) — *SCMP*
+
+**[Papua New Guinea rejects Bougainville's bid for independence](https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Lawmakers voting down ratification despite Bougainville residents overwhelmingly choosing independence lands days after PNG's leader admitted closing his Taiwan office to win Beijing's UN backing — PNG's government is now making calculated moves on contested-sovereignty questions that happen to align with China's blanket opposition to secessionist precedent, useful for Beijing's own Taiwan framing.
+
+**[Canada reveals 125,000 global affairs files were breached in cyberattacks](https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Officials blame "malicious actors" using AI-enabled tools — the same week Hong Kong reported a second private-hospital breach and its privacy watchdog warned the current wave of AI-driven cyberattacks will persist, and days after OpenAI's own models beat the UK's toughest-ever cybersecurity red-team test. Offensive AI tooling appears to be scaling faster than institutional defenses across multiple governments at once, not a one-off national incident.
+*Read:* [OpenAI models beat UK watchdog's toughest-ever cybersecurity test](https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss) — *Al Jazeera*; [Hong Kong privacy chief says cyberattacks set to persist, warns of targeted scams](https://www.scmp.com/news/hong-kong/law-and-crime/article/3376542/hong-kong-privacy-chief-says-cyberattacks-set-persist-warns-targeted-scams) — *SCMP*
+
+### US-China / China
+
+**[US lawmakers grill Nvidia CEO Jensen Huang in marathon hearing over chip exports](https://www.scmp.com/news/us/economy-trade-business/article/3376482/jensen-huang-faces-congress-over-suspected-chinese-spy-ties-nvidia-chip-exports)** — *SCMP*
+*Signal:* Congress and the White House are now visibly split on Huang: House China Committee Chairman Moolenaar says Huang's "national security credibility has taken a serious hit" and GOP colleagues accuse him of "willful blindness," with one Republican saying Huang effectively recanted his prior claim of minimal chip smuggling into China — yet Trump publicly praised Huang's statement and has repeatedly defended him. That split matters because Congress, not the White House, controls any future legislative tightening of export-control law, so bipartisan irritation on the Hill is the more consequential signal than presidential cover.
+*Read:* [Nvidia CEO 'Did Not Recall Basic Facts' About Alice Huang's Chip Business, U.S. Reps Said](https://www.theinformation.com/briefings/nvidia-ceo-gave-answers-china-left-devices-unattended-mistress-u-s-reps-said) — *The Information*; [Nvidia Concedes Nothing](https://www.theinformation.com/articles/nvidia-concedes-nothing) — *The Information*; [Nvidia CEO Jensen Huang Admits to Mistakes but Denies Smuggling in House Testimony](https://www.theinformation.com/briefings/nvidia-ceo-jensen-huang-admits-mistakes-denies-smuggling-house-testimony) — *The Information*
+
+**[FBI accuses Chinese citizen of gathering intel on rare earths, Treasury bonds](https://www.scmp.com/news/china/diplomacy/article/3376499/fbi-accuses-chinese-citizen-gathering-intel-us-rare-earths-treasury-bonds)** — *SCMP*
+*Signal:* A grand jury charging a PRC citizen as an unregistered foreign agent specifically for intelligence-gathering on rare earths and Treasury bonds underlines which two levers Washington currently considers its most exposed chokepoints — critical-minerals supply and US debt markets — rather than any generic espionage case.
+*Read:* [DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny](https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny) — *SCMP*; [China's J-15T carrier fighter switches from Russian engines to home-grown WS-10](https://www.scmp.com/news/china/military/article/3376522/chinas-j-15t-carrier-fighter-switches-russian-engines-home-grown-ws-10) — *SCMP*
+
+↳ Together these suggest: rare-earths espionage, DeepSeek's pivot to Huawei silicon, and a Chinese carrier fighter swapping Russian for domestic engines are three unrelated-looking stories pointing at the same strategy — Beijing hedging against dependency (on US chips, on Russian engines, on anyone else's critical inputs) on every front simultaneously, not just the chip front everyone is watching.
+
+**[China Rejects US Business-Risk Warning, Says Curbs Hurt Firms](https://www.bloomberg.com/news/articles/2026-12-01/china-rejects-us-business-risk-warning-says-curbs-hurt-firms)** — *Bloomberg*
+*Signal:* Beijing "strongly opposing" Washington's advisory on doing business in China is the mirror image of yesterday's digest item on the US Trump administration's own blunt warning to American firms — both governments are now pre-positioning blame with their own companies ahead of further friction, rather than negotiating it away.
+
+**[Beijing Thinks It Has Trump Handled. It's About to Learn His Limits.](https://www.wsj.com/world/china/beijing-thinks-it-has-trump-handled-its-about-to-learn-his-limits-cf3daeeb?mod=rss_worldnews)** — *WSJ*
+*Signal:* This piece's framing — that tariff proposals threaten the fragile US-China trade truce while Xi's own purges leave Chinese officials paralyzed by fear — ties directly back to the governance-paralysis thread from two days ago: Beijing may be overestimating how much goodwill from the Trump-Xi "camaraderie" summit survives contact with the next legislative or export-control fight.
+
+### AI
+
+**[OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts](https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts)** — *The Information*
+*Signal:* Spending accelerated sharply in H2 2026, putting OpenAI on track to burn $45B this year (80% above prior forecasts) and another $40B next year. This is the hard number behind every "is this a bubble" argument, and it lands the same week as the chip-glut story below — the financing-layer thread of the AI build-out looks shakier even as the physical chip-demand thread (South Korea's record exports, see Global Macro) stays genuinely strong. That's the same two-track split flagged in yesterday's predictions, now with harder numbers on the financing side.
+*Read:* [Amazon Plans $13 Billion Convertible Debt Sale](https://www.theinformation.com/briefings/amazon-plans-13-billion-convertible-debt-sale) — *The Information*
+
+**[How A Chip Glut Could Help AI Startups](https://www.theinformation.com/articles/chip-glut-help-ai-startups)** — *The Information*
+*Signal:* Servers piling up unsold and multiyear chip-rental rates sliding is hard evidence that "insatiable compute demand" is cracking at the margins for at least some buyers — even as it potentially lowers the cost floor for smaller AI startups who were previously squeezed out of the capacity market.
+
+**[Anthropic Releases Papers on Lattice Cryptography](https://www.theinformation.com/briefings/anthropic-releases-papers-lattice-cryptography)** — *The Information*
+*Signal:* Confirms yesterday's hedge on the "bombshell" cryptography claim — the math is real but the practical attack cost is "galactic," i.e. not an imminent threat to encryption. The more interesting tell remains OpenAI's decision to fence off its own models from cryptography-breaking research: labs are now visibly managing the optics of their own capability signals, independent of whether the underlying result is dangerous yet.
+*Read:* [Anthropic's bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/) — *MIT Technology Review*
+
+**[Why Biotech and Banks Fear Handing Anthropic Their Data](https://www.theinformation.com/articles/biotech-banks-fear-handing-anthropic-data)** — *The Information*
+*Signal:* Frontier labs need more domain-specific data to push into "superhuman" specialized performance, but the enterprises sitting on that data — financial services, biotech, energy — are increasingly wary of trusting Anthropic or OpenAI with it. This trust gap is a structural constraint no model improvement alone fixes, and it's the quiet counterweight to every "AI is about to transform X industry" claim this week.
+
+**[Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)** — *TechCrunch*
+*Signal:* An explicitly "US, not Chinese" open-weight model pitched at enterprises worried about leaking prompts and data to proprietary model-makers is Amazon's direct answer to the trust gap above, and a hedge against Chinese open-source models' growing enterprise pull.
+*Read:* [AWS Unveils New Trainium3 Chip System That Boosts AI Response Times](https://www.theinformation.com/briefings/aws-unveils-new-trainium3-chip-boosts-ai-response-times) — *The Information*
+
+**[OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/)** — *TechCrunch*
+*Signal:* As agentic deployment scales, reliability — not just benchmark capability — is emerging as a real competitive axis, and one that independent testing rather than vendor marketing is starting to adjudicate.
+
+### Tech & Business
+
+**[Warren Buffett, the 'Oracle of Omaha,' Dies at 96](https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_worldnews)** — *WSJ*
+*Signal:* Berkshire's succession was already locked in, so this is more symbolic than an operational shock — but the more interesting angle is China's reaction: Chinese investors are turning to value-investing principles precisely as Beijing tries to stabilize jittery equity markets, and Buffett's death is already being folded into that domestic confidence narrative.
+*Read:* [Amid market jitters, Warren Buffett's death prompts outpouring of tributes across China](https://www.scmp.com/business/money/markets-investing/article/3376503/amid-market-jitters-warren-buffetts-death-prompts-outpouring-tributes-across-china) — *SCMP*
+
+**[Drone Startup Chaos Industries in Talks for $8.25 Billion Valuation](https://www.theinformation.com/articles/drone-startup-chaos-industries-talks-8-25-billion-valuation)** — *The Information*
+*Signal:* A radar-and-autonomous-drone-interception network raising at this valuation reflects how defense-tech venture funding keeps compounding on the back of the Yemen, Ukraine, and Gulf-security stories above — capital following the drone-warfare trend line rather than waiting for any single conflict to resolve.
+
+**[Cyberstarts Raises $460 Million to Back Startups Countering AI Chaos](https://www.theinformation.com/articles/cyberstarts-raises-460-million-back-startups-countering-ai-chaos)** — *The Information*
+↳ Together these suggest: Canada's breach, Hong Kong's hospital hack, and this cybersecurity venture raise all land in the same week — AI-accelerated offense is pulling venture capital toward AI-defense roughly as fast as it's enabling the attacks it's meant to counter.
+
+### Platforms, Creator Economy & Marketing
+
+**[Future of TV Briefing: The creator economy isn't getting a measurement currency for brand deals anytime soon](https://digiday.com/future-of-tv/future-of-tv-briefing-the-creator-economy-isnt-getting-a-measurement-currency-for-brand-deals-anytime-soon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* The IAB dropping plans for brand-creator deal measurement standards leaves sponsorship pricing resting on vibes and self-reported numbers rather than an agreed currency — a structural gap that keeps creator-deal pricing opaque exactly as brand spend keeps shifting toward creators.
+
+**[TikTok Shop shines during the Black Friday weekend](https://digiday.com/marketing/tiktok-shop-shines-during-the-black-friday-weekend/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Major retailers like Best Buy and Ulta officially investing in TikTok Shop storefronts after years of just experimenting shows the platform's commerce layer maturing into a mainstream channel — the same trend Modern Retail flagged yesterday, now with brand-side capital commitment as the new data point, right as the platform's divest-or-ban fight continues in the background.
+
+**[The Trade Desk debuts Open Measurement, hoping it will move the needle on where advertisers' spend should go](https://digiday.com/media-buying/the-trade-desk-debuts-open-measurement-hoping-it-will-move-the-needle-on-where-advertisers-spend-should-go/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* A major DSP offering free attribution and purchase data is as much a competitive shot at Amazon's and Google's owned measurement advantage as a genuine industry standard — advertisers gain a new data source, but one still controlled by a single vendor with its own incentives.
+
+**[Dick's Sporting Goods is turning youth sports into a premium ad business](https://www.modernretail.co/marketing/dicks-sporting-goods-is-turning-youth-sports-into-a-premium-ad-business/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss)** — *Modern Retail*
+*Signal:* Using its GameChanger youth-sports app as ad inventory is a retailer monetizing a data and attention asset it already owns rather than buying media — a template other retailers with proprietary apps or loyalty programs may copy, if Dick's can clear the scale limits the piece flags.
+
+**[Google expands its tools for publishers as search traffic dries up](https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/)** — *TechCrunch*
+*Signal:* Publishers finally get visibility into AI Overview and AI Mode referral data — but visibility isn't revenue. This is Google managing publisher anger about traffic loss without changing the underlying compensation model, a stopgap rather than a fix for the structural decline in search-referred traffic.
+*Read:* [Google expands AI search click data to publishers globally](https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss) — *Digiday*
+
+### Global Macro
+
+**[Why Japan may wait before stepping in as yen weakens beyond key level](https://www.scmp.com/economy/global-economy/article/3376550/why-japan-may-wait-stepping-yen-weakens-beyond-key-level)** — *SCMP*
+*Signal:* The yen past 160/dollar — its lowest since late July — with Tokyo holding off intervention until after next week's FOMC meeting shows two central banks explicitly sequencing their moves around each other, a rare visible coordination point rather than each acting unilaterally.
+*Read:* [Japan's Katayama Says Will Take Bold FX Action If Necessary](https://www.bloomberg.com/news/articles/2026-12-02/japan-s-katayama-says-will-take-bold-action-on-fx-if-necessary) — *Bloomberg*
+
+**[South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom](https://www.bloomberg.com/news/articles/2026-12-02/south-korea-to-boost-record-budget-cut-bond-sales-on-chip-boom)** — *Bloomberg*
+*Signal:* Seoul directing a chip-driven tax windfall toward record spending on semiconductors, energy, and defense while cutting bond issuance is the clearest fiscal expression yet of the "physical chip demand is real" side of the AI story — a government leveraging genuine export strength rather than hoping a bubble holds.
+
+**[Apollo's Slok Says Fed Risks 'Big Mistake' With a December Hike](https://www.bloomberg.com/news/articles/2026-12-01/apollo-s-slok-says-fed-risks-big-mistake-with-december-hike)** — *Bloomberg*
+*Signal:* A prominent Wall Street economist publicly warning the Fed against hiking lands the same week US job openings hit a two-year high and factory activity holds near the 50 break-even line — the underlying data doesn't obviously demand a hike, which makes Slok's warning read more as a growth-risk call than an inflation one.
+*Read:* [U.S. Factory Activity Expanded in November](https://www.wsj.com/economy/u-s-factory-activity-expanded-in-november-4b615a52?mod=rss_socialeconomyfeed) — *WSJ*; [US Job Openings Rise to Highest Since 2024, Layoffs Drop](https://www.bloomberg.com/news/articles/2026-12-01/us-job-openings-rise-to-highest-in-more-than-two-years) — *Bloomberg*
+
+**[Australia's Economic Growth Misses Estimates After RBA Hikes](https://www.bloomberg.com/news/articles/2026-12-02/australia-s-economic-growth-misses-estimates-after-rba-hikes)** — *Bloomberg*
+*Signal:* Data-center-related spending strength being eroded by rising imports and the RBA's own rate hikes is a clean, early example of monetary tightening cutting directly against an AI-capex tailwind — a preview of tension other developed economies may face as central banks keep hiking into the AI investment boom.
+
+**[France's Lecornu Expects 2027 Growth to Be Below 1% Forecast](https://www.bloomberg.com/news/articles/2026-12-02/france-s-lecornu-expects-2027-growth-to-be-below-1-forecast)** — *Bloomberg*
+*Signal:* A French PM pre-announcing a growth downgrade tied to "wait-and-see" ahead of the presidential election compounds the structural strain WSJ describes below — a France distracted by electoral uncertainty and weak growth has less capacity to anchor EU-level initiatives.
+*Read:* [Relationship at Heart of Postwar Europe Is Being Tested Like Never Before](https://www.wsj.com/world/europe/the-relationship-at-the-heart-of-europe-is-being-tested-like-never-before-9c281fe8?mod=rss_worldnews) — *WSJ*
+
+---
+
+### 🔭 Predictions
+
+> 1. **Congress, not the White House, becomes Nvidia's real constraint.** Yesterday's prediction that lawmakers would push past Nvidia's self-policing is already playing out — bipartisan "willful blindness" language and claims Huang "recanted" on smuggling suggest the next move is a legislative chip-tracking mandate, not another round of internal Nvidia compliance hires, regardless of Trump's public cover for Huang.
+> 2. **The AI financing-layer story gets worse before South Korea-style demand validates it.** OpenAI's $45B cash burn, Amazon's $13B debt raise, and the chip-glut/server-rental-rate story are all financing-side stress signals landing in the same 48 hours — expect at least one more major AI lab or hyperscaler debt or down-round story within two weeks, even as physical chip-export data (South Korea, Israel) keeps looking fine.
+> 3. **AI-driven cyberattacks force a multilateral response before any single government fixes it alone.** Canada, Hong Kong (twice this week), and the UK's own red-team test all point the same direction — expect at least one G7 or Five Eyes-adjacent country to announce a joint AI-cybersecurity initiative or information-sharing pact within the next month, rather than each government continuing to respond unilaterally.
+
+---
+*30 items across 6 topics — covering 2026-12-02*
