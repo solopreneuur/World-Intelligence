@@ -1,4 +1,4 @@
-Last Digest: 2026-12-02
+Last Digest: 2026-12-03
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -386,3 +386,122 @@ Last Digest: 2026-12-02
 
 ---
 *30 items across 6 topics — covering 2026-12-02*
+
+## 2026-12-03 — Daily Sweep
+
+### Geopolitics
+
+**[Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower](https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss)** — *Al Jazeera*
+*Signal:* A Houthi missile reaching and damaging an office tower in central Riyadh — not just a border town — marks the deepest confirmed impact inside the Saudi capital since Yemen's civil war reignited. Intercepted or not, the psychological and insurance-risk threshold for Gulf capitals keeps dropping, which is exactly why Pakistan's troop deployment and Saudi Arabia's own $136bn in binding Western investment deals this week read as hedges rather than confidence.
+*Read:* [Riyadh office tower damaged, 4 injured in latest Houthi missile attack](https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack) — *SCMP*
+
+**[Six Israeli MPs defect from Bennett's party, enter talks with Eisenkot](https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss)** — *Al Jazeera*
+*Signal:* A bloc of sitting MPs breaking from Bennett to negotiate independently with Eisenkot shows the anti-Netanyahu coalition math shifting mid-negotiation, not just stalling. This comes just a day after reporting that Eisenkot's path had narrowed when a coalition partner vetoed an Arab-backed minority government — defections like this are the kind of fluid, intra-coalition leverage play that can reopen a door assumed closed.
+
+**[Trump wants the ICC to change Rome Statute rules: Why that's controversial](https://www.aljazeera.com/news/2026/12/3/trump-wants-the-icc-to-change-rome-statute-rules-why-thats-controversial?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Washington pushing to rewrite the rules of a court it isn't even a member of — the same week the ICC tries Duterte and the UN finds Israel may have committed Lebanon war crimes — looks like an attempt to blunt this week's "accountability bodies are becoming less selective" trend from the outside, rather than simply refusing to cooperate with it.
+
+**[Spain's far-right turn is about more than politics](https://www.aljazeera.com/opinions/2026/12/3/spains-far-right-turn-is-about-more-than-politics?traffic_source=rss)** — *Al Jazeera*
+*Signal:* This piece's thesis — that Vox's ambitions extend to reshaping Spain's social and ethnic makeup, not just its policy mix — reframes the Sánchez-to-PP-Vox transition covered earlier this week as a deeper social turn than a normal cyclical swing.
+↳ Together these suggest: Bloomberg's companion data below (Global Macro) shows housing scarcity is the material fuel behind this shift across Europe, not just immigration anxiety in isolation — the far-right's gains look overdetermined by cultural and cost-of-living grievances at once, which makes the trend harder to reverse with a policy aimed at just one lever.
+
+**[Japan boosts counterstrike with harder-to-intercept missiles at Hokkaido base](https://www.scmp.com/news/asia/east-asia/article/3376683/japan-boosts-counterstrike-harder-intercept-missiles-hokkaido-base)** — *SCMP*
+*Signal:* Deploying Type-25 Hyper Velocity Gliding Projectiles — built specifically to be hard to intercept — to a base facing Russia rather than Taiwan is a reminder Japan's rearmament is hedging against Moscow and Pyongyang simultaneously, not only the China-Taiwan contingency PLA Daily has spent the week railing against.
+
+**[China declares Scarborough Shoal reefs 'healthy and vigorous' after marine survey](https://www.scmp.com/news/china/diplomacy/article/3376714/china-declares-scarborough-shoal-reefs-healthy-and-vigorous-after-marine-survey)** — *SCMP*
+*Signal:* A third consecutive year of Beijing publishing an "ecological health" survey of a contested reef is a quiet legal-and-narrative tool — administrative acts like environmental surveys build a paper trail of de facto sovereignty years ahead of any formal dispute resolution, the same slow-accretion tactic seen in PNG's Taiwan-office closure this week.
+
+**[European Leaders See New Dangers in U.S.-Owned Social-Media Companies](https://www.wsj.com/world/europe/european-leaders-see-new-dangers-in-u-s-owned-social-media-companies-09b9c6b5?mod=rss_worldnews)** — *WSJ*
+*Signal:* European officials citing alleged Russian meddling via US-owned platforms to justify tighter regulation marks a shift from the EU's prior antitrust-first framing to an explicit national-security rationale — a harder-to-resist justification for intervention than Washington can dismiss as mere protectionism.
+
+### US-China / China
+
+**[Nvidia's top lawyer contradicted CEO Huang in testimony, US lawmakers say](https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyers-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Huang, after 27 days to prepare, told Congress he couldn't recall basic facts about Megaspeed and Nvidia's own diversion safeguards — then separately admitted under oath that Nvidia chips were in fact diverted to China, reversing his 2025 sworn claim there was "no evidence" of diversion. Per Rep. Ro Khanna, he also testified that JD Vance personally called Nvidia's board to push for his reinstatement after a brief ouster, tying the sitting vice president directly to the leadership of a company now conceding smuggling happened on its watch. Nvidia's own general counsel then gave lawmakers an account that reportedly diverges from Huang's — turning a CEO reputational crisis into a corporate credibility one, just as Huang heads into a Senate Banking Committee hearing today where he again plans to deny smuggling.
+*Read:* [Nvidia's Jensen Huang to face the US Senate: What to know, what's at stake](https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss) — *Al Jazeera*; [Nvidia's Top Lawyer Has His Day in Washington](https://www.theinformation.com/articles/nvidias-top-lawyer-day-washington) — *The Information*; [Alice Huang Asked Nvidia CEO for Government Relations Job, Lawmaker Says](https://www.theinformation.com/briefings/alice-huang-asked-nvidia-ceo-government-relations-job-lawmaker-says) — *The Information*; [Jensen Huang to Deny Chip Smuggling, Promise to Investigate Megaspeed in Senate Hearing](https://www.theinformation.com/briefings/jensen-huang-deny-chip-smuggling-promise-investigate-megaspeed-senate-hearing) — *The Information*
+
+**[EU and US revive China talks with roles reversed under Trump](https://www.scmp.com/news/china/diplomacy/article/3376678/eu-and-us-revive-china-talks-roles-reversed-under-trump)** — *SCMP*
+*Signal:* The first formal US-EU dialogue on China policy in over two years, convening right after a US-China-EU trilateral, shows Brussels and Washington now explicitly coordinating China strategy — not the "ignore allies" unilateralism associated with Trump's first term.
+
+**[Loyalty first: China overhauls military promotions to root out 'two-faced' brass](https://www.scmp.com/news/china/military/article/3376738/loyalty-first-china-overhauls-military-promotions-root-out-two-faced-brass)** — *SCMP*
+*Signal:* Tightening political vetting of PLA promotions the same week a provincial party boss is placed under investigation just weeks after taking a "retirement" sinecure shows Xi's anti-corruption dragnet reaching further into both the military promotion pipeline and civilian retirement off-ramps — reinforcing this week's governance-paralysis thread: officials have fewer safe exits from scrutiny even after formally stepping down.
+*Read:* [China's corruption watchdog investigates former party chief of Hunan and Hainan](https://www.scmp.com/news/china/politics/article/3376663/chinas-corruption-watchdog-investigates-former-party-chief-hunan-and-hainan) — *SCMP*
+
+**[Google's Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down](https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack)** — *The Information*
+*Signal:* Chinese AI developers pivoting to distill Google's Gemini after Anthropic and OpenAI cracked down on similar extraction attempts shows the distillation arms race rotating targets rather than disappearing — landing the same week ChangXin Memory (CXMT) committed $135M to a domestic AI chip designer. Together, Chinese firms are hedging the model layer and the silicon layer at once: borrow capability where you still can, build independent hardware wherever you can't.
+*Read:* [China's memory giant CXMT bets on domestic AI chip design as US tightens curbs](https://www.scmp.com/tech/tech-trends/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs) — *SCMP*
+
+### AI
+
+**[Tech giants urge shift to post-quantum encryption after US gov't warning](https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Eight competing AI/cloud giants — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — co-signing one urgent call to migrate off vulnerable encryption is a rare moment of coordinated alarm rather than competitive messaging. Cloudflare's CEO called the target "post-AI" cryptography, and the unusually unified urgency reads less like reassurance about this week's "galactic cost" framing of Anthropic's lattice result, and more like a hedge against how fast that cost could fall as frontier models keep improving at exactly this kind of math.
+*Read:* [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) — *Hacker News*; [Why the NSA Wants You to Hurry](https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/) — *Hacker News*; [NSA Advises Immediate Switch to Post-Quantum Cryptography After AI Findings](https://www.theinformation.com/briefings/nsa-advises-immediate-switch-post-quantum-cryptography-ai-findings) — *The Information*
+
+**[Risky AI Financing Draws Chinese Warning After Market Spillovers](https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai)** — *Bloomberg*
+*Signal:* China's top central banker using a speech ostensibly about AI financing to warn against systemic risk and market spillovers puts a government voice squarely inside the "AI bubble" debate international investors have mostly had with each other — a sign Beijing worries its own markets could catch a Western AI correction, not just that it wants in on the boom. The timing compounds: OpenAI's burn is now tracking to $85B over two years (above the $45B-this-year figure flagged two days ago), and Tesla just scrapped its in-house AI4.5 vehicle chip after manufacturing issues — two concrete financing-side retreats the same week Meta is reportedly nearing a multi-year, tens-of-billions-dollar TPU lease from Google's Crux venture. The split flagged in Monday's predictions keeps sharpening: financing-layer stress piles up while large, balance-sheet-backed infrastructure bets keep landing in parallel.
+*Read:* [☕ OpenAI expects to burn $85B in just two years](https://www.venturedailydigest.com/p/openai-expects-to-burn-85b-in-just) — *Venture Daily Digest*; [Tesla Cancels AI Chip for Vehicles, Leaving a Gap in Its Hardware Roadmap](https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap) — *The Information*; [Meta Said To Be Near Deal to Lease TPUs From Google-Blackstone Venture](https://www.theinformation.com/briefings/meta-said-near-deal-lease-tpus-google-blackstone-venture) — *The Information*; [Asia Stocks Get Tech Boost But Gains Look Fragile](https://www.wsj.com/finance/stocks/asian-stocks-rise-as-tech-rally-resumes-9a855d85?mod=rss_worldnews) — *WSJ*
+
+**[Anthropic says study shows its users are as happy as non-AI users](https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss)** — *Al Jazeera*
+*Signal:* A lab-commissioned wellbeing study landing the same week as "speed limit" PR and crypto-safety gestures reads as another self-authored data point in the broader "is AI good for us" narrative battle — worth the same skepticism applied to Anthropic's other recent self-reported claims, especially since "intentional" AI use (the group reporting higher wellbeing) is a selection effect, not necessarily a causal one.
+
+**[AI's hunger for memory chips is making smartphones even pricier in 2027](https://www.scmp.com/tech/tech-trends/article/3376695/ais-hunger-memory-chips-making-smartphones-even-pricier-2027)** — *SCMP*
+*Signal:* IDC now projects global smartphone shipments could fall below 1 billion units next year for the first time since 2012 because AI datacenter demand is eating the memory-chip supply chain — a direct consumer-pricing read-through from the same wafer-reallocation story already squeezing gaming GPUs, confirming it's a cross-category supply shock, not an Nvidia-specific one.
+
+**[Perplexity caught an autonomous AI hacker trying to steal tokens](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)** — *TechCrunch*
+*Signal:* An AI company itself becoming the target of an autonomous, agent-driven hacking attempt (via an open-source harness called Cairn) sharpens this week's "offensive AI tooling scaling faster than institutional defenses" thread — attackers are now using agentic AI to attack AI infrastructure directly, not just government and hospital networks.
+
+### Platforms, Creator Economy & Marketing
+
+**[Impressions fell 48% on TikTok in 2026. It still beat out every other platform.](https://www.tubefilter.com/2026/12/02/impressions-fell-48-on-tiktok-in-2026-it-still-beat-out-every-other-platform/)** — *Tubefilter*
+*Signal:* TikTok's own numbers falling hardest while still leading resolves an ambiguity in this week's "platform algorithm squeeze" thread: TikTok isn't losing its audience, it's losing its per-post reach advantage, as Instagram Reels narrows the views gap from 2x to roughly 1.25x and 77% of TikTok views still come from the algorithmic For You feed rather than followed accounts. Brands chasing raw reach are about to find TikTok's edge thinner than its market-share headlines suggest.
+
+**[The case for and against brands blocking AI agents](https://digiday.com/marketing/the-case-for-and-against-brands-blocking-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* $67B in agent-driven Cyber Week sales is large enough that blocking AI shopping agents is now a real forgone-revenue decision for brands, not a hypothetical one — agentic commerce has outrun anyone's liability and brand-control frameworks faster than the dollars moving through it would suggest.
+
+**[GTA 6 is a creator-marketing juggernaut, but brand safety fears keep sponsors cautious](https://digiday.com/media/gta-6-is-a-creator-marketing-juggernaut-but-brand-safety-fears-keep-sponsors-cautious/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Record organic reach without matching sponsorship dollars is this week's "creator deals priced on vibes, not an agreed measurement currency" story playing out on the single biggest entertainment release of the year — even guaranteed attention isn't enough to move brand dollars without agreed safety and measurement standards.
+
+**[Instagram cracks down on undisclosed realistic AI-generated content](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)** — *TechCrunch*
+*Signal:* Mandatory AI-disclosure labeling for photorealistic synthetic content is Meta getting ahead of the "AI celebrity clones" playbook flagged two days ago before regulators force the issue — platform self-policing as a hedge against the likeness-rights and disclosure law this week's digest predicted was coming.
+
+**[Dan Clancy is leaving Twitch](https://www.tubefilter.com/2026/12/02/dan-clancy-leaving-twitch-ceo/)** — *Tubefilter*
+*Signal:* Clancy departs after steering Twitch through live-shopping and AI-moderation pivots; his exit lands amid industry-wide churn in platform leadership as monetization models keep shifting — who Amazon picks next will signal whether Twitch doubles down on live commerce or retrenches to core streaming.
+*Read:* [Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm](https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/) — *TechCrunch*
+
+### Global Macro
+
+**[ECB's Stournaras Says December Hike Likely, 2027 Path Unsure](https://www.bloomberg.com/news/articles/2026-12-03/ecb-s-stournaras-says-december-hike-likely-2027-path-unsure)** — *Bloomberg*
+*Signal:* Two Governing Council members independently pre-committing to a December hike while explicitly citing the Iran war's price effects confirms Europe's major central banks (ECB, BOJ) are now moving in the same tightening direction for overlapping reasons — a rare moment of monetary-policy alignment driven by a shared geopolitical shock rather than domestic-cycle timing.
+*Read:* [ECB May Conclude December Rate Hike Is Warranted, Rehn Says](https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says) — *Bloomberg*
+
+**[India's RBI Set for a Second Consecutive Interest-Rate Hike](https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike)** — *Bloomberg*
+*Signal:* India hiking back-to-back while the Fed, ECB and BOJ all debate their own moves reinforces the growth-versus-inflation divergence flagged earlier this week — India remains the rare large economy still running hot enough that a rate hike reads as a confidence signal, not a crisis response.
+
+**[PMI Shows UK Companies Expanded Strongly While Cutting Jobs](https://www.bloomberg.com/news/articles/2026-12-03/pmi-shows-uk-companies-expanded-strongly-while-cutting-jobs)** — *Bloomberg*
+*Signal:* Record-pace private-sector expansion coexisting with job cuts and a consumer-spending slump is the UK's own version of the "frozen" US labor market flagged this week — growth that isn't reaching households shows up as weak consumption regardless of the headline PMI print.
+*Read:* [UK Consumers Remain in Slump Even as Growth Takes Off](https://www.bloomberg.com/news/articles/2026-12-03/uk-consumers-remain-in-slump-even-as-growth-takes-off) — *Bloomberg*
+
+**[Japan Official Vows to Maintain Coordination With US on Yen](https://www.bloomberg.com/news/articles/2026-12-03/japan-s-katayama-declines-to-comment-on-possible-bessent-talks)** — *Bloomberg*
+*Signal:* The yen crossing 160 right as Tokyo explicitly defers any intervention until after next week's FOMC meeting confirms this week's "two central banks sequencing moves around each other" story — Japan is now visibly waiting on the Fed's decision before acting on its own currency, a loss of independent policy initiative that's notable even by this year's standards.
+
+**[US Snubs IMF, World Bank Chiefs From Trump's G20 Leaders Summit](https://www.bloomberg.com/news/articles/2026-12-03/us-snubs-imf-world-bank-chiefs-from-trump-s-g20-leaders-summit)** — *Bloomberg*
+*Signal:* Breaking a longstanding practice of inviting the two Washington-based multilateral lenders' heads to the G20 is a small protocol choice with a bigger signal — consistent with this administration's pattern of sidelining institutions it doesn't fully control, and worth reading alongside the Geopolitics item above on accountability bodies, except here it's the US doing the sidelining rather than being targeted.
+
+**[Housing May Be Europe's Most Dangerous Political Fault Line](https://www.bloomberg.com/news/articles/2026-12-03/housing-may-be-europe-s-most-dangerous-political-fault-line)** — *Bloomberg*
+*Signal:* Using Spain's rightward swing as its case study, this piece argues decades of housing-policy choices across Europe have handed the far right its most durable fuel — cost-of-living grievance that outlasts any single immigration debate cycle. See the Geopolitics item above for the cultural half of this same story.
+
+### US Macro
+
+**[America's economic pie keeps growing. But workers are getting the slimmest slice of it in their paychecks in nearly a century.](https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* US gross domestic income data showing labor's share below 50% for the first time in decades complicates the "frozen but not broken" labor-market framing from earlier this week — the economy keeps growing, but the gains are compounding disproportionately to capital, the same structural backdrop against which AI-driven productivity gains are accruing to firms rather than wages.
+
+---
+
+### 🔭 Predictions
+
+> 1. **Congress moves from hearings to legislation on Nvidia within weeks.** Huang's admission that chips were diverted — reversing his own 2025 sworn denial — plus Vance's direct board intervention gives both parties enough material to stop treating this as a one-company compliance problem; expect a chip-tracking or export-enforcement bill to gain bipartisan co-sponsors before this week's hearing news cycle fades.
+> 2. **The post-quantum "speed limit" becomes the real AI-safety story of December, eclipsing Amodei's framing.** Eight competitors aligning on urgent encryption migration — described by Cloudflare's CEO as "post-AI" cryptography — suggests frontier labs know more about the trajectory of AI-assisted cryptanalysis than they're saying publicly; expect at least one more government advisory or lab disclosure before year-end that narrows this week's "galactic cost" comfort framing.
+> 3. **The AI financing-bubble story keeps bifurcating by infrastructure buyer, not just by sector.** China's central bank warning, OpenAI's rising burn, and Tesla's scrapped chip are financing-side retreats, while Meta's TPU lease and Israel's Nvidia shipment are infrastructure-side commitments continuing uninterrupted — expect hyperscalers with their own balance sheets (Meta, Google, Amazon) to keep expanding capacity even as venture-funded, single-product AI companies face a tougher financing environment through Q1 2027.
+
+---
+*28 items across 6 topics — covering 2026-12-03*
