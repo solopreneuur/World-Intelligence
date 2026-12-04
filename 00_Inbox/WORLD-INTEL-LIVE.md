@@ -1,4 +1,4 @@
-Last Digest: 2026-12-03
+Last Digest: 2026-12-04
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -505,3 +505,117 @@ Last Digest: 2026-12-03
 
 ---
 *28 items across 6 topics — covering 2026-12-03*
+
+## 2026-12-04 — Daily Sweep
+
+*Note: Perplexity gap-fill was unavailable again today (API quota exceeded); WebSearch was used as a fallback for the two gap-fill queries run (platform algorithm/monetization changes, Jensen Huang Senate-hearing fallout). No other steps were skipped.*
+
+### Geopolitics
+
+**[UK, France ambassadors summoned by Russia after 'fake' call: What we know](https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss)** — *Al Jazeera*
+*Signal:* London and Paris say a "transcript" of a call in which their leaders allegedly discussed prolonging the Ukraine war is fabricated — a rare case of a disinformation operation sophisticated enough to trigger a formal diplomatic summons rather than just a social-media dispute, suggesting Moscow is testing how far fabricated official documents can travel before being debunked.
+*Read:* [Moscow Threatens the West Over a Call the U.K. and France Say Didn't Happen](https://www.wsj.com/world/russia/moscow-threatens-the-west-over-a-call-the-u-k-and-france-say-didnt-happen-2fdfb24c?mod=rss_worldnews) — *WSJ*
+
+**[Indonesian police report at least 62 people killed in Papua unrest](https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Separatist rallies met with a security-force crackdown at this casualty scale is a sharp escalation for a conflict that rarely breaks into international headlines — worth watching alongside this week's PNG/Bougainville independence story as a reminder that Pacific separatist movements are being handled with increasing force, not negotiation, across the region.
+
+**[See the Drone 'Hellscape' That Taiwan Hopes Will Stop China](https://www.wsj.com/world/asia/see-the-drone-hellscape-that-taiwan-hopes-will-stop-china-6723ad06?mod=rss_worldnews)** — *WSJ*
+*Signal:* Taiwan's plan to flood any invasion corridor with layered aerial, surface, and underwater drones is a direct answer to the readiness-gap stories (F-16 shelter delays) flagged earlier this week — a bet that asymmetric drone saturation can substitute for the heavy hardware Taiwan hasn't been able to build fast enough.
+
+**[Forces in Haiti breach gang stronghold with boats, choppers and a robot dog](https://www.scmp.com/news/world/americas/article/3376795/forces-secure-key-base-and-power-facility-gangs-near-haitis-capital)** — *SCMP*
+*Signal:* Salvadoran troops operating alongside Haitian forces under Bukele's intervention secured a power facility and coastguard HQ — an early operational win that matters less for the territory than for the precedent: a regional leader running a foreign military intervention inside another Caribbean state's capital, a model other hemispheric governments will watch closely.
+
+**[Rubio Told NATO Officials Russia Isn't Serious About Peace in Ukraine](https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14?mod=rss_worldnews)** — *WSJ*
+*Signal:* Rubio's private assessment directly contradicts the optimism coming from Trump envoys Witkoff and Kushner — an open split inside the administration's own Russia-Ukraine messaging that allies now have to triangulate, not just a disagreement over tactics.
+
+**[Hezbollah Protests Spark Violence in Standoff With Lebanese Government](https://www.wsj.com/world/middle-east/hezbollah-protests-spark-violence-in-standoff-with-lebanon-2076d54d?mod=rss_worldnews)** — *WSJ*
+*Signal:* Hezbollah supporters clashing with Lebanese soldiers over the prosecution of members charged with transporting explosives shows the group testing how far it can resist state authority now that it's politically and militarily weakened — a domestic power struggle running in parallel with the UN's war-crimes findings against Israel in Lebanon this week.
+
+### US-China / China
+
+**[Jensen Huang grilling, Kim state visit, China economy meeting](https://www.scmp.com/plus/tech/tech-war/article/3376860/jensen-huang-grilling-kim-state-visit-china-economy-meeting)** — *SCMP*
+*Signal:* Huang's Senate Banking Committee appearance turned a reputational crisis into a credibility collapse: he told lawmakers he now believes Nvidia chips were smuggled to China — reversing his own 2025 sworn denial — while his prepared remarks conspicuously dropped an earlier warning that export controls could strengthen Huawei. Senator Elizabeth Warren says he "demonstrably lied" to Congress and wants a DOJ perjury referral; committee chair Tim Scott (R) said publicly he didn't believe Huang "told the whole story." The committee also voted to subpoena Commerce Secretary Howard Lutnick, meaning the next flashpoint shifts from Nvidia's boardroom to the agency that actually administers export-control enforcement — a bigger institutional target than any one CEO.
+*Read:* [Sen. Warren Says Nvidia CEO 'Demonstrably Lied' to Congress, Seeks Criminal Referral](https://www.theinformation.com/briefings/sen-warren-says-nvidia-ceo-demonstrably-lied-congress-seeks-criminal-referral) — *The Information*; [Huawei warning missing from Jensen Huang's Senate remarks, as chip scrutiny grows](https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows) — *SCMP*; [Bipartisan Jensen Huang Pile-On Undermines Nvidia Conspiracy Theories](https://www.theinformation.com/articles/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories) — *The Information*; [Trump backs congressional investigation into Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/) — *TechCrunch*
+
+**[Shares of MiniMax soar after debut of AI model built for Huawei, Alibaba, other Chinese chips](https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips)** — *SCMP*
+*Signal:* MiniMax's M4 jumping 42% on a model explicitly engineered for domestic silicon (including Huawei's Ascend 950DT) is the clearest market validation yet that "chip independence" is now a tradeable investment thesis in China, not just a policy slogan — capital is pricing in further US chip restrictions as the base case, not the tail risk.
+
+**[DeepSeek may keep its most powerful AI models closed-source for safety](https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety)** — *SCMP*
+*Signal:* A three-tier risk framework covering cyber-offense and chemical/bio risk — potentially keeping DeepSeek's strongest future models locked — is the most concrete evidence yet that China's "AI ignores safety" narrative (which this week's digest has already flagged as overstated) is wrong at the frontier-lab level, even as the state simultaneously pushes an open-weight, chip-independence strategy everywhere else.
+
+**[China Set to Map Out 2027 Economic Plans Under US Tech Curbs](https://www.bloomberg.com/news/articles/2026-12-03/china-set-to-map-out-2027-economic-plans-under-us-tech-pressure)** — *Bloomberg*
+*Signal:* Beijing is explicitly designing next year's economic priorities around the assumption that US tech restrictions persist or worsen — formal policy confirmation of the hedging behavior (Huawei chips, domestic engines, rare-earths sensitivity) this week's digest has tracked piecemeal all week.
+
+### AI
+
+**[Private OpenAI, Anthropic Findings Sparked NSA's Cryptography Alarm, Report Says](https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says)** — *The Information*
+*Signal:* This closes the loop on a prediction from two days ago: the NSA's "immediate switch" advisory wasn't abstract caution — it was triggered by specific, private findings the labs themselves generated and didn't fully disclose publicly. That means frontier labs are now sitting on security-relevant discoveries with lead time over regulators, which is a far more consequential governance gap than anything in Amodei's public "speed limit" essay.
+
+**[OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble)** — *Hacker News*
+*Signal:* Reported difficulty raising fresh capital lands the same day Asian markets fell on AI fears tied to Huang's testimony and a crypto-market slide — three separate stress signals (fundraising friction, equity-market jitters, crypto contagion) converging on the same 24 hours, which is a stronger "something's cracking" tell than any single data point this week.
+*Read:* [Asian Markets Turn Lower as Crypto Crash Revives AI Fears](https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_worldnews) — *WSJ*
+
+↳ Together these suggest: the AI story is now running three parallel threads at once — capability (the NSA-triggering crypto findings above), capital (OpenAI's raise troubles), and misuse (the surveillance study below). Each would be a lead item alone; together they read as the "bubble" and "safety" narratives colliding in the same week rather than developing independently.
+
+**[AI enables mass surveillance and profiling of the public, study warns](https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Researchers argue AI agents are eroding "practical obscurity" — the old default where most personal data was technically public but too costly to aggregate at scale. That cost is now near zero, which is a structural, irreversible shift in privacy norms rather than a policy choice any single regulator can roll back.
+
+**[How AI is hijacking the drug industry from the inside](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/)** — *MIT Technology Review*
+*Signal:* Anthropic positioning itself inside pharma R&D workflows (not just as a vendor but as an embedded decision-layer) is the sharpest version yet of the "biotech trust gap" story from two days ago — labs are trying to get past enterprises' data-sharing reluctance by becoming infrastructure rather than asking for data directly.
+
+### Tech & Business
+
+**[Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)** — *TechCrunch*
+*Signal:* An AI-coding startup re-rating by 60% in three months, alongside inference-infrastructure player Baseten raising at a $30B valuation the same week, shows capital still chasing the application and infrastructure layers of AI even as the financing-layer stress above (OpenAI's raise troubles) suggests the froth is uneven, not universal — the "two-track AI bubble" split flagged earlier this week keeps sharpening by company type, not just by sector.
+*Read:* [Inference startup Baseten raises $3B at $30B valuation](https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/) — *TechCrunch*
+
+**[T. Rowe Price raises $880M for late-stage startups](https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/)** — *TechCrunch*
+*Signal:* An 89-year-old mutual-fund manager raising a dedicated vehicle to buy pre-IPO stakes in Anthropic and Databricks shows traditional asset managers institutionalizing access to AI's biggest private names — a structural bridge between retail-adjacent capital and a market still mostly closed to public investors.
+
+**[Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup](https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/)** — *TechCrunch*
+*Signal:* Revenue growing 400% in ten months for an AI-focused cybersecurity vendor confirms this week's pattern (see Monday's Cyberstarts raise) that AI-driven offense is pulling venture capital toward AI-defense roughly as fast as it enables new attacks — now also showing up as a hard revenue number, not just a funding headline.
+
+### Platforms, Creator Economy & Marketing
+
+**[As AI shopping assistants multiply, retailers race to take back the purchase funnel](https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Retailers launching their own AI shopping bots to compete with ChatGPT-style agents is a direct response to the $67B-in-agent-driven-sales figure flagged two days ago — brands that can't block AI agents are now trying to own the agent layer themselves rather than cede discovery to a third party.
+
+**[What Zeta's record Tealium deal says about its M&A strategy and martech in the era of a two-track internet](https://digiday.com/marketing/what-zetas-record-tealium-deal-says-about-its-ma-strategy-and-martech-in-the-era-of-a-two-track-internet/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Zeta paying up to $725M for a customer-data platform is marketing-tech consolidating around first-party data ownership — the commercial mirror of the AI-privacy story above, where owning the data pipe is becoming more valuable than owning any single AI feature built on top of it.
+
+**[Advertisers underestimated the value of creators by $50 billion this year](https://www.tubefilter.com/2026/12/03/comcast-advertisers-underestimated-creators-by-50-billion-2026/)** — *Tubefilter*
+*Signal:* Comscore estimating that 2026's $11.6B in creator-content ad spend delivered the equivalent of $61.6B in traditional media value is a striking number — but it lands the same week Digiday reported the industry still has no agreed measurement currency for creator deals, so this is an argument for *more* spend without the pricing infrastructure to act on it yet.
+
+### Global Macro
+
+**[Global Growth Resilient But AI Risks to Test Buffers, OECD Says](https://www.bloomberg.com/news/articles/2026-12-04/global-growth-resilient-but-ai-risks-to-test-buffers-oecd-says)** — *Bloomberg*
+*Signal:* The OECD's framing — faster growth next year, but shrinking capacity to absorb shocks as AI-linked risk builds — is an institutional, consensus-view version of the "financing bubble vs. real buildout" split this digest has tracked all week, now with the world's main economic-forecasting body putting it in a formal outlook rather than individual analysts arguing past each other.
+*Read:* [Britain Needs £13 Billion Just to Refinance Its Debts, OECD Says](https://www.bloomberg.com/news/articles/2026-12-04/britain-needs-13-billion-just-to-refinance-its-debts-oecd-says) — *Bloomberg*
+
+**[India Central Bank's Jumbo Rate Hike Means It's Serious About Inflation](https://www.wsj.com/economy/central-banking/indias-central-banks-surprises-with-outsized-rate-hike-a1efb26d?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* A larger-than-expected 50bp hike to 6%, with more signaled ahead, confirms India remains the one major economy still tightening from a position of strength rather than crisis — even as the RBI simultaneously eased foreign-investment rules on corporate bonds, trying to keep capital inflows attractive while raising the price of domestic credit.
+
+**[A Pre-Christmas UK Rate Hike Comes Into Focus for Economists](https://www.bloomberg.com/news/articles/2026-12-04/a-pre-christmas-boe-rate-hike-comes-into-focus-for-economists)** — *Bloomberg*
+*Signal:* The Bank of England joining the BOJ/ECB tightening cluster flagged earlier this week, timed right before Christmas, shows developed-market central banks converging on the same anti-inflation posture despite very different domestic drivers — a rare moment where the policy cycle looks synchronized rather than idiosyncratic.
+
+**[Global number of billionaires passes 3,000 for first time, Swiss bank finds](https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss)** — *Al Jazeera*
+*Signal:* UBS putting combined billionaire wealth near $20 trillion lands two days after US data showed labor's share of national income at its lowest in nearly a century — the same growth-without-broad-gains pattern flagged in Wednesday's digest, now visible at the very top of the wealth distribution rather than just in wage statistics.
+
+**[Trump's Chips, Solar Policies Lay Bare Reshoring Struggle](https://www.bloomberg.com/news/articles/2026-12-04/trump-s-chips-solar-materials-policy-exposes-reshoring-struggle)** — *Bloomberg*
+*Signal:* A $2.5B Tennessee polysilicon plant struggling to survive despite tariff protection is a concrete example of how trade barriers alone can't rebuild a domestic supply chain once the upstream cost structure has moved overseas — a cautionary data point for anyone assuming chip/solar reshoring is now simply a matter of political will.
+
+### US Macro
+
+**[US Service Sector Grew by Most in Nine Months on Firm Demand](https://www.bloomberg.com/news/articles/2026-12-03/us-service-sector-grows-by-most-in-nine-months-on-strong-demand)** — *Bloomberg*
+*Signal:* Strong November services activity sits awkwardly next to the "frozen labor market" and AI-financing-stress stories elsewhere in this week's digest — the real economy keeps printing solid numbers even as the asset-price and capital-raising layers built on top of it show visible cracks, reinforcing that this is a financing/valuation story more than a demand story, for now.
+
+---
+
+### 🔭 Predictions
+
+> 1. **Commerce Secretary Lutnick, not Nvidia, becomes the next hearing's main event.** The Senate Banking Committee's subpoena of Lutnick — issued the same day Warren sought a DOJ referral for Huang — shifts scrutiny from one company's compliance failures to the federal agency that administers export-control enforcement; expect his testimony to surface more systemic gaps than Huang's did.
+> 2. **The NSA-alarm disclosure forces a transparency fight over lab-held security findings.** Now that it's confirmed OpenAI and Anthropic's own private findings — not just theoretical risk — triggered the NSA's advisory, expect pressure (from Congress or allied governments) for mandatory, timely disclosure rules covering security-relevant AI discoveries, going beyond Amodei's voluntary "speed limit" framing.
+> 3. **The AI financing split resolves by company type, not by who's loudest about AI.** Cognition and Baseten re-rating upward in the same week OpenAI reportedly struggles to raise, plus Asian markets wobbling on AI fears, points to a bifurcation where infrastructure/tooling startups keep raising at escalating multiples while the largest consumer-model labs face tougher terms — expect at least one more frontier lab financing story with harder terms before year-end.
+
+---
+*26 items across 7 topics — covering 2026-12-04*
