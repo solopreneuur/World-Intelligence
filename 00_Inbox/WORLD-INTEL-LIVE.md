@@ -1,4 +1,4 @@
-Last Digest: 2026-12-04
+Last Digest: 2026-12-05
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -619,3 +619,101 @@ Last Digest: 2026-12-04
 
 ---
 *26 items across 7 topics — covering 2026-12-04*
+
+## 2026-12-05 — Daily Sweep
+
+*Note: Perplexity was unavailable all day (API quota exceeded, confirmed by a Hacker News item about a Perplexity status incident); WebSearch was used as the fallback for date verification and the one Tier-1 gap-fill query (consumer brands), which returned only thin, low-signal raises and was dropped from the digest. No other steps were skipped.*
+
+### Geopolitics
+
+**[At least 5 killed as fighters take hostages at Pakistani copper-gold mine](https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The Balochistan Liberation Front breached Barrick's Reko Diq compound with explosives, briefly holding dozens of workers including Australians and South Africans; security forces rescued most, but 5 died and Barrick has now pushed its project review out to mid-2027. This is a direct hit on the premise behind this week's Saudi/Gulf hedging — that foreign capital can out-invest regional instability — showing it cuts both ways when the instability is domestic rather than a neighboring war.
+*Read:* [Militants Take Hostages Including Foreigners in Attack on Mine in Pakistan](https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews) — *WSJ*; [8 dead in Pakistan, 14 injured as militants seize hostages at mining camp](https://www.scmp.com/news/asia/south-asia/article/3376945/militants-take-hostages-pakistan-mining-camp-raid-including-foreigners) — *SCMP*
+
+**[US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot](https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot)** — *SCMP*
+*Signal:* Trump says it's unclear whether the jet was "hit or had some kind of problem," while Iran's military claims it was downed by American friendly fire. Either story is notable: this is at least the fifth US crewed-aircraft loss in the conflict (after four F-15s and a tanker), and Iran choosing the friendly-fire framing over claiming a kill is itself a signal — Tehran gets the psychological win of portraying the US military as "exhausted and desperate" without having to substantiate a shoot-down.
+*Read:* [Trump says US F-16 pilot rescued after crash near Strait of Hormuz](https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss) — *Al Jazeera*
+
+**[Trump pushes for approval of US$1.5 trillion defence budget to counter China, other nations](https://www.scmp.com/news/us/politics/article/3376957/trump-pushes-approval-us15-trillion-defence-budget-counter-china-other-nations)** — *SCMP*
+*Signal:* Trump is explicitly framing the FY2027 budget request as a Reagan-style "revolution," not routine appropriations — a rhetorical upsizing that makes the number harder for fiscal hawks in his own party to trim without looking anti-China.
+
+**[Trump names UN envoy Mike Waltz as White House press secretary](https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Waltz was pushed out as National Security Adviser last year after the Signalgate leak; recycling him into the press-secretary chair rather than sidelining him for good is a tell about how little lasting cost operational failures carry in this administration's personnel calculus.
+
+**[As Japan's military build-up gains steam, analysts say it may be hard to reverse](https://www.scmp.com/news/china/military/article/3376976/japans-military-build-gains-steam-analysts-say-it-may-be-hard-reverse)** — *SCMP*
+*Signal:* Tokyo is locking in foreign defence-industrial partnerships (a European submarine-hunting drone, American missiles assembled on Japanese lines) rather than just raising its budget line — industrial entanglement is a stickier, harder-to-reverse commitment than a spending number a future government could cut, and it compounds this week's PLA Daily rhetoric against Japanese rearmament.
+
+**[Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite](https://www.scmp.com/week-asia/politics/article/3376963/malaysia-and-singapore-push-joint-economic-zone-us-tariffs-chip-curbs-bite)** — *SCMP*
+*Signal:* Two ASEAN neighbors pooling an economic zone specifically as a tariff/chip-curb shield — while still hedging on the final framework — is the same hedging instinct seen all week in Beijing's silicon/engine diversification, now showing up at the regional-bloc level rather than the single-country level.
+
+**[Putin set to skip Trump-hosted G20 summit in Florida](https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida)** — *SCMP*
+*Signal:* Putin skipping the G20 a month after his own China summit with Trump, while Germany's defense minister publicly warns US negotiators against "buying into Russian narratives" on Ukraine, and separately a North Korean youth retreat stands accused of indoctrinating Ukrainian children — three different signals pointing the same way: the Trump-brokered Russia-Ukraine track is drifting from personal diplomacy toward entrenched positions, with allies now openly hedging against where Washington's instincts might land.
+*Read:* [German Defense Minister Warns U.S. Against Embracing Putin's Vision for Europe](https://www.wsj.com/world/europe/german-defense-minister-warns-u-s-against-embracing-putins-vision-for-europe-d1ac6f53?mod=rss_worldnews) — *WSJ*; [The North Korean Youth Retreat Accused of Indoctrinating Ukrainian Children](https://www.wsj.com/world/north-korea-youth-camp-ukraine-children-0ab4ed90?mod=rss_worldnews) — *WSJ*
+
+### US-China / China
+
+**[In closed-door testimony, Nvidia's Huang said 'I don't know' 122 times](https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The released transcript is the bombshell this week's hearings only hinted at: Huang says he met his alleged-spy girlfriend Alice Huang as recently as a May 2026 Beijing trip he took alongside Trump, and — per The Information — separately told lawmakers Trump initially demanded a 50% cut of Nvidia's China chip sales. "I don't know" 122 times and "I do not recall" 138 times over nearly 12 hours is the kind of answer pattern that reads as strategy, not memory lapse, to both parties. Nvidia's own SEC filing now cites "material weaknesses" in internal controls and "tone at the top" for its second delayed quarterly report — the compliance language has shifted from reassurance to institutional confession.
+*Read:* [Eight New Things We Learned From the Jensen Huang Testimony Transcript](https://www.wsj.com/business/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3?mod=rss_worldnews) — *WSJ*; [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/) — *TechCrunch*; [The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump's Truce](https://www.wsj.com/politics/policy/nvidia-china-us-relationship-ec968e6b?mod=rss_worldnews) — *WSJ*
+
+**[Trump touts US lead in AI race with China as TSMC pledges another US$100 billion](https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion)** — *SCMP*
+*Signal:* TSMC's new Arizona commitment lands the same week its biggest US customer is mired in a smuggling scandal — a reminder that the "onshore the whole chip supply chain" bet and the "can we trust the companies running it" bet are now running on separate tracks, with capital continuing to flow into the former regardless of the latter's turbulence.
+
+**[New chief of outlying Taiwanese island Quemoy wastes no time in reaching out to Beijing](https://www.scmp.com/news/china/politics/article/3376909/new-chief-outlying-taiwanese-island-quemoy-wastes-no-time-reaching-out-beijing)** — *SCMP*
+*Signal:* A newly elected local official traveling to Beijing before even finishing her post-election thank-you tour is a small, quiet data point in the same vein as PNG's Taiwan-office closure this week — cross-strait economic pragmatism finding paths around Taipei's formal China policy at the sub-national level.
+
+### AI
+
+**[OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)** — *Hacker News*
+*Signal:* Reports (via a separate OpenAI preprint claiming a disproof of the smooth four-dimensional Poincaré conjecture) describe AI systems producing results researchers didn't immediately recognize as significant — a different and arguably more worrying capability signal than deliberately prompted results like last week's Fields Medal problem or Anthropic's lattice-cryptography work. Both claims are fresh, lab-published, and unverified by outside mathematicians as of this writing; treat as a strong but unconfirmed data point in the "AI is doing real new math" thread, not a settled fact.
+
+**[Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Proposal](https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal)** — *The Information*
+*Signal:* Publishing internal benchmark data showing its unreleased models already outperform what's public is Anthropic trying to win the "who gets to define the pace" argument with evidence rather than just essays — but it also confirms there's a meaningful capability gap sitting unreleased inside the lab, which cuts against the reassurance the disclosure is meant to provide.
+
+**[Bitcoin Fell Below $50,000 on Cybersecurity Fears](https://www.theinformation.com/briefings/bitcoin-fell-50-000-cybersecurity-fears)** — *The Information*
+*Signal:* An 8% one-day drop on AI-cryptanalysis fear, even after labs and SCMP's own explainer spent this week walking back the "galactic cost" framing, shows markets pricing the tail risk faster than the technical community can debunk it — crypto is now trading as a leveraged bet on AI-safety headlines, not just rate expectations.
+*Read:* [A misread paper, a market panic and the real question: is encryption still safe?](https://www.scmp.com/news/us/science-technology/article/3376935/misread-paper-market-panic-and-real-question-encryption-still-safe) — *SCMP*
+
+**[Why the Data Center Bond Drought Puts Bridge Loans in Focus](https://www.theinformation.com/articles/data-center-bond-drought-puts-bridge-loans-focus)** — *The Information*
+*Signal:* A two-month freeze in data-center bond issuance, with developers quietly switching to short-term bank bridge loans instead, is a less visible version of this week's "financing layer cracking" thread — bridge loans are a way to keep building without the market pricing permanent risk yet, which just defers the reckoning rather than resolving it.
+*Read:* [OpenAI's annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) — *TechCrunch*; [Data centers and startups face big changes with new permitting bill](https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/) — *TechCrunch*
+
+**[Amazon Chases Google's TPU Momentum With a Fast Inference Chip](https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip)** — *The Information*
+*Signal:* Amazon pairing a new inference-focused chip with its first open-weight model (Ergo, explicitly marketed "US not Chinese") the same week Alibaba opened its Qwen-powered research tool to global scientists shows every major cloud platform now racing on two fronts simultaneously — proprietary silicon to cut inference cost, and open-weight models to win developer trust the proprietary labs can't offer.
+*Read:* [Alibaba opens Qwen-powered AI research system to global scientists in academic push](https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push) — *SCMP*
+
+**[California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)** — *Hacker News*
+*Signal:* A state bill mandating a human fallback option is a quiet, structural response to AI-chatbot customer service — the kind of regulation that won't make international headlines but will directly constrain how far companies can push automation in consumer-facing roles, worth watching as a template other states copy.
+
+### Platforms, Creator Economy & Marketing
+
+**[YouTube Discusses Opening Ad Sales to Outside Firms Such as Yahoo](https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo)** — *The Information*
+*Signal:* Ending an 11-year-old closed-ad-tech policy because growth is slowing is Google voluntarily giving up exclusive control of YouTube's ad inventory — Trade Desk, Magnite, and PubMatic shares jumping 2.6-8% on the report shows the market reading this as a durable shift in bargaining power toward independent ad-tech, not just a one-off experiment.
+
+**[Welp, that was fast: Twitch already has a new CEO](https://www.tubefilter.com/2026/12/04/twitch-new-ceo-stephen-gillett/)** — *Tubefilter*
+*Signal:* Naming Stephen Gillett (ex-Google) as CEO just two days after Dan Clancy's exit announcement suggests Amazon had succession lined up well before the public announcement — notable given Clancy's departure lands amid the platform's live-shopping and AI-moderation pivot still mid-stream.
+
+### US Macro
+
+**[The U.S. lost 6,000 jobs in November, the Labor Department said, falling far short of expectations](https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* A payroll contraction alongside an unemployment rate that fell to 4.0% (because people stopped looking for work, not because hiring picked up) is a sharper version of this week's "frozen labor market" story — and it lands the same day leisure and hospitality jobs are on track for their first non-recession annual decline since the 1940s and consumer sentiment nonetheless climbed to a 10-month high. The hard data (jobs) and soft data (sentiment) are now diverging in opposite directions, which usually resolves when one of them turns out to be wrong.
+*Read:* [US Leisure Jobs Set for First Non-Recession Drop Since 1940s](https://www.bloomberg.com/news/articles/2026-12-04/us-leisure-jobs-set-for-first-non-recession-drop-since-1940s) — *Bloomberg*; [US Consumer Sentiment Rises to 10-Month High on Outlook](https://www.bloomberg.com/news/articles/2026-12-04/us-consumer-sentiment-rises-to-10-month-high-on-economic-outlook) — *Bloomberg*
+
+### Global Macro
+
+**[Canada Rate Hike Near Certain After Unemployment Rate Drops](https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls)** — *Bloomberg*
+*Signal:* Canada's jobless rate falling sharply clears the way for a BOC hike, placing it alongside the BOJ, ECB, and now apparently the Fed's own hawkish survey consensus — developed-market central banks keep converging on tightening even as the underlying growth-vs-labor stories diverge country to country.
+
+**[ECB May Lift Rates to Level That Squeezes Growth, Nagel Says](https://www.bloomberg.com/news/articles/2026-12-04/ecb-may-lift-rates-to-level-that-squeezes-growth-nagel-says)** — *Bloomberg*
+*Signal:* A Governing Council member explicitly naming growth-squeezing as an acceptable cost is a more hawkish admission than this week's earlier ECB comments, which were still framed around inflation control alone — the central bank's own internal language is hardening alongside its policy stance.
+
+---
+
+### 🔭 Predictions
+
+> 1. **The Huang transcript forces a Commerce Department reckoning before Lutnick even testifies.** Huang's claim that Trump personally sought a 50% cut of Nvidia's China sales reframes export-control enforcement as a negotiation over revenue-sharing rather than security — expect this detail, not the "I don't know" count, to dominate Lutnick's subpoenaed testimony and give Democrats a cleaner line of attack than the smuggling allegations alone.
+> 2. **Diverging hard and soft US data breaks toward the hard data by Q1.** November's payroll contraction paired with climbing consumer sentiment is an unstable combination; expect either a sharp sentiment reversal or a payroll revision upward within two reporting cycles, as the two series are measuring different things (survey optimism vs. actual hiring) that rarely diverge this far for long.
+> 3. **Unverified AI math claims get at least one public correction within two weeks.** Two unconfirmed, lab-adjacent results this week — OpenAI's reported matrix-multiplication/Poincaré-conjecture claims and last week's Anthropic lattice-cryptography walk-back — are both running ahead of independent verification; expect outside mathematicians or cryptographers to publicly dispute or narrow at least one of this week's two new claims, continuing the "overclaim then walk back" pattern this digest has tracked all week.
+
+---
+*22 items across 6 topics — covering 2026-12-05*
