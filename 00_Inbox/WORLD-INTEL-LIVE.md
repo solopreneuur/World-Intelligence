@@ -1,4 +1,4 @@
-Last Digest: 2026-12-05
+Last Digest: 2026-12-06
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -717,3 +717,100 @@ Last Digest: 2026-12-05
 
 ---
 *22 items across 6 topics — covering 2026-12-05*
+
+## 2026-12-06 — Daily Sweep
+
+*Note: Perplexity was unavailable again today (API quota exceeded); WebSearch was used as the fallback for date verification and all four Tier-1 gap-fill queries (platforms/algorithms, creator economy, digital marketing, consumer brands). No other steps were skipped.*
+
+### Geopolitics
+
+**[Over 600,000 Russian troops killed in Ukraine: UK spy agency boss](https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss)** — *SCMP*
+*Signal:* MI6's number (600,000+ dead of 1.6 million total casualties) is the starkest attrition data point of the war to date — a casualty rate that size is normally what forces a combatant to the table, yet Moscow shows no sign of doing so, which says more about the Kremlin's tolerance for losses than any battlefield map does.
+
+**['Patient' Putin banking on another winter offensive to break Ukraine: CIA chief](https://www.scmp.com/news/world/russia-central-asia/article/3377000/patient-putin-banking-another-winter-offensive-break-ukraine-cia-chief)** — *SCMP*
+↳ Together these suggest: CIA Director Ratcliffe's read (Russia unlikely to end the war this winter, Trump exercising "strategic patience" on Iran through economic pressure rather than force) lands the same day as the casualty count above — both of Washington's two live intelligence assessments this week describe grinding, long-horizon fronts rather than near-term resolution, on wars that are each entering their fifth and second years respectively.
+
+**[Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners](https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews)** — *WSJ*
+*Signal:* The Balochistan Liberation Front's Reko Diq raid (flagged yesterday as a live hostage situation) resolved with all eight hostages dead and all seven attackers plus a Pakistani soldier killed — a worse outcome than initial reporting suggested, and a reminder that Pakistan's growing Gulf security role (troops to Saudi Arabia, courting Iranian outreach) coexists with an domestic insurgency its own army can't yet suppress.
+*Read:* [Pakistan says all terrorists killed after 8 hostages die in mining camp attack](https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack) — *SCMP*; [India's drone makers race to build a home-grown attack fleet](https://www.scmp.com/week-asia/politics/article/3376898/indias-drone-makers-race-build-home-grown-attack-fleet) — *SCMP*
+
+**[Iran war live: Houthi drones destroyed; tankers on fire in Hormuz](https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Top diplomats from six countries met in Doha calling for "intensified diplomacy" even as tankers burn in the strait and Washington investigates whether its own downed F-16 was friendly fire rather than an Iranian kill — a conflict sophisticated enough now that even the combatants' own losses are ambiguous, which lowers the bar for de-escalation theater without requiring anyone to actually stop shooting.
+*Read:* [U.S. Investigating Whether Friendly Fire Brought Down F-16 Near Iran](https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews) — *WSJ*; [Iran Will Crack Down Hard if Protesters Rise Up Again, Foreign Minister Says](https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f?mod=rss_worldnews) — *WSJ*; [A Chinese captain's guide for cargo ships navigating the Strait of Hormuz](https://www.scmp.com/news/china/science/article/3376835/chinese-captains-guide-cargo-ships-navigating-strait-hormuz) — *SCMP*
+
+**[In Poland, the Ukraine War Feels Closer Than Ever Before](https://www.wsj.com/world/europe/in-poland-the-ukraine-war-feels-closer-than-ever-before-d4e379d6?mod=rss_worldnews)** — *WSJ*
+*Signal:* Drone strikes and incursions spreading beyond the battlefield into a NATO member's own airspace is the quiet escalation story under this week's diplomacy headlines — Poland's frontline anxiety is rising exactly as Putin skips Trump's G20 summit, a combination that reads less like a war winding down than one normalizing as Europe's background condition.
+*Read:* [France to slash Russian tourist visas by half in 2027](https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss) — *Al Jazeera*
+
+**[Grenade injures Lebanese security forces during Hezbollah protests](https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Quiet but important: more than 80 Lebanese soldiers and security personnel injured in pro-Hezbollah clashes is a scale of internal unrest that barely registers next to Gaza or Hormuz coverage, but it's a direct read on how much authority Beirut's state security apparatus still has over a movement that nominally answers to it.
+
+**[Fears of another rebel takeover in DRC grow as fighting nears Uvira](https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Renewed clashes forcing families across the border into Burundi is the kind of African conflict-spillover story that gets a fraction of the coverage Middle East or Ukraine fronts get despite comparable displacement — a structural blind spot in how "major conflict" gets defined by Western-dominated wire coverage.
+
+**[Netanyahu's embrace of the far right may bring his demise](https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss)** — *Al Jazeera*
+*Signal:* With Eisenkot's camp in direct talks with ultra-Orthodox leaders over a coalition proposal, and settler attacks on utility workers now disrupting West Bank power and water service, Netanyahu's governing coalition is fraying on two fronts simultaneously — a last-ditch leadership bid competing against both a rival's outreach to Washington and his own base's escalating tactics on the ground.
+*Read:* [Israeli ultra-Orthodox leaders discuss Eisenkot's coalition proposal](https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss) — *Al Jazeera*; [Israeli settlers are targeting West Bank workers to cripple civilian life](https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss) — *Al Jazeera*
+
+### US-China / China
+
+**[Old allies, new terms: why the Philippines is caught between Donald Trump and China](https://www.scmp.com/news/china/diplomacy/article/3376967/old-allies-new-terms-why-philippines-caught-between-donald-trump-and-china)** — *SCMP*
+*Signal:* Manila is hedging the way nearly every US-aligned Asian state is now hedging — leaning on Washington for security while keeping economic lines to Beijing open — but the Philippines' specific colonial-era alliance history (per the piece's own framing) makes the balancing act more politically loaded than it is for, say, Vietnam or Malaysia.
+*Read:* [China hands over military facility to Fiji after Australia defence pact takes effect](https://www.scmp.com/news/china/diplomacy/article/3377012/china-hands-over-military-facility-fiji-after-australia-defence-pact-takes-effect) — *SCMP*; [China backs Africa's call for greater influence on UN Security Council](https://www.scmp.com/news/china/diplomacy/article/3377006/china-backs-africas-call-greater-influence-un-security-council) — *SCMP*; [KMT chair Cheng's post-election checklist: cross-strait policy divide, party leadership](https://www.scmp.com/news/china/politics/article/3376978/kmt-chair-chengs-post-election-checklist-cross-strait-policy-divide-party-leadership) — *SCMP*; [China's interest in trimaran warships deepens as satellite spots new vessel](https://www.scmp.com/news/china/military/article/3376969/chinas-interest-trimaran-warships-deepens-satellite-spots-new-vessel) — *SCMP*
+
+**[How SoftBank Quietly Flipped a Megaspeed-Linked Data Center Firm](https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm)** — *The Information*
+*Signal:* SoftBank acquiring SkyVault AI — a data-center firm led in part by a former Megaspeed executive, the same Megaspeed under US investigation for smuggling Nvidia chips into China — and then quietly reselling it shows how thoroughly chip-smuggling-adjacent capital has already threaded into "legitimate" AI infrastructure financing; untangling the clean money from the compromised money may be harder than any single export-control fix.
+*Read:* [KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030](https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030) — *SCMP*
+
+### AI
+
+**[Anthropic, OpenAI issue rare joint statement on cryptography — say newfound vulnerabilities 'aren't an immediate threat'](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)** — *TechCrunch*
+*Signal:* The two labs are explicit that the weaknesses they found "are in the underlying mathematics and have always existed" — not new flaws created by AI — and are using the joint statement to calm a panic (including an 8% Bitcoin drop and a government-warning-driven sell-off) that outran the technical reality. The substantive ask — accelerate the move to post-quantum cryptography — is already visible in the wild: OpenSSH shipped composite ML-DSA/ECDSA support and multiple protocol maintainers (Polyproto, among others) are publicly planning Ed25519 replacements this same week. That's the real signal: migration is starting at the infrastructure layer faster than any formal mandate requires.
+*Read:* [Anthropic, OpenAI Issue Rare Joint Statement on Cryptography](https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography) — *The Information*; [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) — *Anthropic*; [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/) — *Hacker News*; [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) — *Hacker News*
+
+**[Mathematics Has Been Conquered](https://www.palladiummag.com/2026/12/05/mathematics-has-been-conquered/)** — *Palladium Magazine*
+*Signal:* An Anthropic-affiliated mathematician, Levent Alpöge, used an internal version of Claude to produce a 17-million-line, Lean-verified proof of the generalized Riemann hypothesis — math's most famous unsolved problem, and the second Clay Millennium Prize problem an AI system has helped crack in months, after OpenAI's Navier-Stokes result in September. The proof is reportedly full of "slop" (redundant, criss-crossing reasoning) that not even Alpöge fully understands, yet the formal verifier accepts it — a genuinely new category of mathematical knowledge: machine-checked true, human-incomprehensible why. Combined with OpenAI's parallel release of 700+ AI-generated proofs last month, mathematicians are calling this the "mathocalypse." Unlike last week's lattice-cryptography claim (which got walked back toward "galactic cost" irrelevance), nobody is disputing this one — the capability signal keeps getting harder to wave off.
+
+**[Intel confirms Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)** — *Hacker News*
+*Signal:* An unfixable, silicon-level flaw across three CPU generations (Alder Lake, Raptor Lake, Meteor Lake) means affected performance or security mitigations have to happen in software or microcode forever — a durable tax on an already-aging Intel architecture just as AI datacenter buildout is making every efficiency point matter more.
+
+**[Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)** — *Hacker News*
+*Signal:* A European lab entering the agentic-coding race (alongside Claude Code, Cursor, and others) specifically pitching large-codebase handling is a tell that "coding agent" has become the default wedge product for frontier labs chasing enterprise revenue, not just a developer-tools niche.
+
+**[The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)** — *Hacker News*
+*Signal:* The argument that hand-engineered memory architectures for AI agents lose out to simpler approaches that scale with more data and compute (echoing Sutton's original "bitter lesson") is worth tracking as agent-memory products proliferate — if it holds, a lot of current memory-system engineering is building the wrong layer.
+
+**[MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)** — *Hacker News*
+*Signal:* Microsoft pushing its own transcription model rather than relying solely on OpenAI's is a small but telling data point in the broader pattern of Microsoft diversifying away from single-vendor AI dependency, even as its primary model partnership with OpenAI continues.
+
+### Global Macro
+
+**[Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes](https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes)** — *Bloomberg*
+*Signal:* Both central banks are expected to hike (not cut) on December 9th — the Fed by a quarter point, building on its first hike since 2023 in September, and the BoC to 2.75% to close out its tightening cycle — squarely because of inflation, with elevated energy prices doing a lot of the work. This is the clearest monetary-policy fingerprint yet of the Iran-war oil shock this digest has tracked all autumn: central banks that would otherwise be easing into a softening labor market are instead hiking because war-driven energy costs are feeding straight into headline inflation.
+
+**[Buffett Was the Anti-Jensen](https://www.theinformation.com/articles/buffett-anti-jensen)** — *The Information*
+*Signal:* Warren Buffett died at 96 on December 1 in Omaha — a milestone that's taken several days to surface in this digest's sources, arriving only via this reflective piece rather than same-day wire coverage. The framing (patient, decades-long value investing set against Jensen Huang's chaotic, scandal-adjacent AI-era wealth creation) is a useful marker of how differently markets now reward capital discipline versus capital velocity; Buffett's death removes the most visible living critic of exactly the kind of speculative excess this week's AI-financing stories keep surfacing.
+
+**[Australia to Rein In Spending in Budget Update, Chalmers Says](https://www.bloomberg.com/news/articles/2026-12-05/australia-to-rein-in-spending-in-budget-update-chalmers-says)** — *Bloomberg*
+*Signal:* Half a dozen savings measures worth over A$1 billion each, under pressure from stubborn inflation, lands the same week as Australia's worst housing downturn since the 1980s — Canberra tightening fiscal policy into an economy already cooling on the housing side is a bet that inflation risk still outweighs growth risk.
+
+**[World Bank Vows to Protect Low-Cost Aid Amid Donor Squeeze](https://www.bloomberg.com/news/articles/2026-12-05/world-bank-vows-to-protect-low-cost-aid-amid-donor-squeeze)** — *Bloomberg*
+*Signal:* A top World Bank official publicly committing to preserve grants and cheap loans for the poorest countries, while simultaneously prepping a new fundraising campaign, is itself an admission that rich-donor budget pressure is now visible enough to require reassurance — the quiet effect of every advanced economy tightening fiscal and monetary policy at once (see Australia and Fed/BoC above) is less aid capacity for everyone else.
+
+### Platforms, Creator Economy & Marketing
+
+**[YouTube says it's cutting off 'fully AI' tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)** — *TechCrunch*
+*Signal:* YouTube drawing a payout line at "fully AI-generated" music (while stopping short of outright demotion or removal) is a narrower, more defensible policy than an outright ban — it lets the platform claim it's protecting human creators' revenue without having to adjudicate every AI-assisted edge case.
+
+*Gap-fill (no RSS coverage today):* Instagram is rolling out an algorithmic opt-out for US teens (chronological-only feeds, part of a multistate legal settlement) while its 2026 ranking system now uses AI fingerprinting to de-rank reposted TikTok content by up to 3x in favor of platform-original posts; TikTok is piloting an "authentic engagement" metric in the US, UK and Germany that filters bot activity and penalizes engagement-pod behavior with reduced reach and earnings. Separately, Comscore-based estimates put 2026 marketer spend on creators at $116 billion, with paid amplification of creator content ($52B) now outpacing traditional sponsored posts and ambassador deals ($33B) for the first time — advertisers reportedly undervalued creator media by roughly $50 billion this year relative to what equivalent reach would cost on linear TV. Together: platforms are using algorithmic penalties to police authenticity and originality at the same moment the money backing creators is shifting from sponsorship to paid media — the creator economy's center of gravity is moving from "who creators are" to "how far platforms will amplify what they make."
+
+---
+
+### 🔭 Predictions
+
+> 1. **The Riemann proof survives scrutiny where the lattice-cryptography claim didn't.** Unlike last week's "galactic cost" walk-back, no mathematician has yet publicly disputed Alpöge's proof despite its "slop" — expect formal verification (via Lean) to hold up under outside audit within a month, making this the first fully-accepted AI-generated proof of a Millennium Prize-tier problem rather than another overclaim-then-retract cycle.
+> 2. **Post-quantum migration becomes a procurement requirement, not just a recommendation, before Q1 2027.** With OpenSSH, Polyproto, and other infrastructure projects already shipping composite ML-DSA support this week, expect at least one major cloud provider or government agency to mandate PQC support in new contracts within the next six weeks, moving faster than the "aren't an immediate threat" framing of the Anthropic/OpenAI statement would suggest is urgent.
+> 3. **The Fed/BoC hikes mark the start of a broader war-driven tightening cluster, not a one-off.** With Australia also cutting spending on inflation concerns and the BOJ/ECB/BOE already flagged as hiking or considering it this week, expect at least one more G20 central bank to surprise markets with a hike (rather than a hold or cut) before year-end, as Hormuz-driven energy costs keep showing up in headline inflation faster than central banks' own forecasts assumed.
+
+---
+*21 items across 5 topics — covering 2026-12-06*
