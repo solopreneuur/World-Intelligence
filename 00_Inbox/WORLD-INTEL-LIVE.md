@@ -1,9 +1,157 @@
-Last Digest: 2026-12-07
+Last Digest: 2026-12-08
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
 
-## 2026-12-07 — Daily Sweep
+## 2026-12-08 — Daily Sweep
+
+### Geopolitics — Middle East
+
+**[Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms](https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Eisenkot's "emergency government" has 46 confirmed Knesset votes, the Joint List expected to abstain rather than back it, and a vote deadline of December 14 — he is governing on borrowed numbers before he has even formed a government. Analysts already doubt he can uproot the hard-right settler interests entrenched in the army's Central Command during Netanyahu's tenure.
+
+**[The West Bank's Last All-Christian Town Fears for Its Future](https://www.wsj.com/world/middle-east/the-west-banks-last-all-christian-town-fears-for-its-future-1315c7f8?mod=rss_worldnews)** — *WSJ*
+*Signal:* The December 1 arson of Taybeh's St. George Melkite church — condemned by US Ambassador Huckabee as the work of "Israeli terrorists" — is drawing a response that comparable attacks on mosques have not. That asymmetry in enforcement, not the attacks themselves, is the structural story: it shows which communities Israel's security apparatus treats as worth protecting.
+
+↳ Together these suggest: the fault line most likely to break Eisenkot's coalition isn't ideology — Lapid to Lieberman to Golan can agree on little else — it's whether his government will actually discipline the settler networks his own security services have tolerated for years.
+
+**[How the Iran War Is Pushing 'Shadow Tankers' to Go Legit](https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=rss_worldnews)** — *WSJ*
+*Signal:* Large paydays for running the Strait of Hormuz gauntlet are pulling aging sanctions-evasion tankers into legitimate, insured trade — a sign the Gulf conflict is now distorting global shipping economics broadly enough to launder an entire shadow fleet into the open market.
+
+**[Failed UN leadership is failing UN staff](https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The framing here (UNRWA's dismissal of 70 staff as appeasement of the US and Israel rather than a neutral personnel decision) is itself worth triangulating — it's an opinion piece, not reporting, and should be read as one side actively contesting the institutional narrative, not as settled fact.
+
+**[Reports of up to 100 killed in southern Somalia](https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Fighting between the central government and an ousted state leader in southwestern Somalia has produced a death toll on the scale of a major conflict event with almost no international coverage — the kind of quiet-but-important story that gets no headlines precisely because it isn't attached to a great-power interest.
+
+### Geopolitics — China Military & Taiwan
+
+**[China debuts next-gen stealth fighter Tianshan engine at Zhuhai air show](https://www.scmp.com/news/china/military/article/3377265/china-debuts-next-gen-stealth-fighter-tianshan-engine-zhuhai-air-show)** — *SCMP*
+*Signal:* The same Zhuhai show is where China unveiled the first-stage engine section of its Starship-rival Long March-9B, and comes days after research showing defence-linked Chinese universities hold over 75% of global drone patents. Read together, this isn't a single product reveal — it's China using one trade show to signal simultaneous advances across stealth air power, heavy-lift space launch, and drone IP dominance.
+
+**[Drones debut in Taiwan live-fire drill as PLA piles pressure on its eastern side](https://www.scmp.com/news/china/military/article/3377266/drones-debut-taiwan-live-fire-drill-pla-piles-pressure-its-eastern-side)** — *SCMP*
+*Signal:* Taiwan incorporating drone strikes into its annual eastern defence drills for the first time is a direct, practical response to the capability gap China was just showcasing in Zhuhai — both sides are converging on drones as the asymmetric tool of choice for a Taiwan Strait contingency.
+
+### US-China Tech Fight — Nvidia
+
+**[How Jensen Huang and His Top Lawyer Differed in Their Testimony](https://www.wsj.com/politics/policy/how-jensen-huang-and-his-top-lawyer-differed-in-their-testimony-1bf584b8?mod=rss_worldnews)** — *WSJ*
+*Signal:* Nvidia's general counsel Tim Teter and CEO Jensen Huang diverged in closed-door congressional testimony on key questions about chip export compliance — when a company's own CEO and top lawyer can't agree on the record about what happened, that's a sign the compliance story Nvidia has been telling publicly is less unified internally than it appears.
+*Read:* [Nvidia CEO, General Counsel Diverge On Chip Export Compliance Details](https://www.theinformation.com/briefings/nvidia-ceo-general-counsel-diverge-chip-export-compliance-details) — *The Information*
+
+**[Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)** — *TechCrunch*
+*Signal:* Follow the money and the fine print: Nvidia's 2019 antitrust settlement with Chinese regulators over the Mellanox acquisition quietly guaranteed Mellanox's InfiniBand networking tech wouldn't be pulled back to the US — and DeepSeek later used that unrestricted networking hardware to compensate for export-limited H800 chips when training its frontier model for under $6 million. A five-year-old antitrust concession, not a chip smuggling ring, may be the real reason US export controls leaked.
+
+↳ Together these suggest: Nvidia is fighting a two-front compliance story in the same week — Congress probing whether Huang's own lawyer contradicted him, and a side deal from 2019 resurfacing as the mechanism that actually let Chinese labs route around the chip restrictions everyone's been watching for.
+
+### AI, Cryptography & Governance
+
+**[Why China plays down immediate threat from AI's ability to crack encryption](https://www.scmp.com/tech/tech-trends/article/3377149/why-china-plays-down-immediate-threat-ais-ability-crack-encryption)** — *SCMP*
+*Signal:* China's state media and researchers are publicly minimizing the same AI-cryptography breakthroughs that have the US national-security establishment alarmed — a clear case of two capitals reading an identical capability jump through opposite political lenses, which makes it hard to tell whether the actual risk is being over- or under-stated by either side.
+
+**[AI's cryptography scare exposed a communication problem that isn't going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)** — *MIT Technology Review*
+*Signal:* The underlying problem isn't that AI cracked encryption — it's that researchers, labs, and governments have no shared vocabulary for communicating "how close" a cryptographic capability actually is, which is exactly the kind of ambiguity that produces both complacency and overreaction simultaneously.
+*Read:* [Could AI unlock your digital secrets? What's at stake](https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss) — *Al Jazeera*
+
+**[California Lawmakers to Unveil Pacing Bills; NSA May Restrict Cryptography Research](https://www.theinformation.com/articles/california-lawmakers-unveil-pacing-bills-nsa-may-restrict-cryptography-research)** — *The Information*
+*Signal:* The NSA weighing government-clearance requirements for AI researchers doing cryptography work would be a first — treating AI-assisted cryptanalysis as a national-security capability on par with classical codebreaking — while California separately moves to legislate AI development pacing. Two different instruments, same underlying anxiety.
+
+↳ Together these suggest: the US is responding to the cryptography scare with gatekeeping (NSA clearances, state pacing bills) while China is responding with public reassurance — a divergence in regulatory posture that, if it holds, will shape which country's AI labs move faster on cryptanalytic capability research over the next year.
+
+**[OpenAI's chief scientist: "We must establish a stopping point"](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)** — *MIT Technology Review*
+*Signal:* Jakub Pachocki says he's grown more worried about an AI arms race each time he's interviewed — a quiet-leverage signal worth tracking: when a frontier lab's own chief scientist is the one publicly calling for limits, it suggests internal risk assessments are running ahead of what the lab's product roadmap and competitive position allow it to act on.
+
+**[White House Moves to Fill 'Void' on AI and Cyber Policy After Staff Upheavals](https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals)** — *The Information*
+*Signal:* Eight months of Susie Wiles acting as the administration's de facto AI policy coordinator, now ending amid staff turnover, is a reminder that US AI governance has been running on one person's bandwidth rather than institutionalized process — a structural fragility that matters more than any single policy announcement.
+
+**[📈 Monday data: AI revenue hits $372 billion](https://www.exponentialview.co/p/monday-data-7-dec-2026)** — *Exponential View (Azeem Azhar)*
+*Signal:* $372B in AI revenue is the kind of number that validates the capital still pouring into the sector (Blue Origin's raise, CoreWeave's prepayments, below) — but revenue scale alone doesn't resolve the unit-economics question analysts have been fighting over for months.
+
+**[RSI's human factors](https://www.interconnects.ai/p/rsis-human-factors)** — *Interconnects AI*
+*Signal:* A reminder that AI progress is bottlenecked as much by how labs organize human judgment, incentives, and contribution as by compute or algorithms — the parts of the AI race that don't show up in benchmark charts.
+
+### Global Macro & Central Banks
+
+**[The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More.](https://www.wsj.com/economy/central-banking/the-fed-is-set-to-raise-rates-the-bigger-question-is-by-how-much-more-0d2aefc9?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* A quarter-point hike Wednesday would be the Fed's second in three months, with a growing number of officials now penciling in further increases into next year — with Chairman Warsh "saying less" as a deliberate communication strategy, the Fed's own projections are becoming the only reliable signal of where policy is actually headed.
+
+**[German Production Slumps the Most Since 2024 on Car Woes](https://www.bloomberg.com/news/articles/2026-12-08/german-production-slumps-most-since-2024-on-car-industry-woes)** — *Bloomberg*
+*Signal:* Germany's industrial core — specifically the auto sector's ongoing restructuring — is dragging down output at the sharpest pace in two and a half years, a sign the sector's problems are structural (EV transition, Chinese competition) rather than a cyclical blip that a rate cut would fix.
+
+**[Australia's Worst Housing Slump Since the 1980s Has Further to Fall](https://www.bloomberg.com/news/videos/2026-12-08/australia-s-housing-downturn-may-get-worse-video)** — *Bloomberg*
+*Signal:* Four decades' worth of housing-market history being surpassed to the downside, with analysts still expecting further declines, suggests this isn't a correction but a structural repricing after years of rate increases.
+
+**[Reserve Bank of Australia Holds Rates Steady but Remains Vigilant on Inflation](https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-holds-rates-steady-but-remains-vigilant-on-inflation-96dcd4da?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* The RBA pausing after five rate increases since February to assess impact is the central bank explicitly buying time to see how much damage its own tightening has already done.
+
+↳ Together these suggest: the RBA's pause and the worst housing slump since the 1980s are the same story from two angles — Australia's tightening cycle has already broken something, and the central bank now has to decide whether to hold, cut, or risk a deeper downturn to finish the inflation fight.
+
+**[Japan Plans to Tap Entire FX Reserve Surplus for Spending Plans](https://www.bloomberg.com/news/articles/2026-12-08/japan-plans-to-tap-entire-fx-reserve-surplus-for-spending-plans)** — *Bloomberg*
+*Signal:* Takaichi funding defense spending and a temporary sales-tax cut by draining FX reserves rather than issuing more debt or raising taxes is a way to fund fiscal expansion while dodging the political cost of either — worth watching whether this becomes a template other high-debt economies borrow.
+
+**[ECB's Lane Says Mélenchon Debt Cancelation Would Be 'Disaster'](https://www.bloomberg.com/news/articles/2026-12-08/ecb-s-lane-says-melenchon-debt-cancelation-would-be-disaster)** — *Bloomberg*
+*Signal:* A sitting ECB chief economist publicly rebuking a French far-left proposal to cancel sovereign debt is notable mainly because it's being said at all — central bankers don't usually comment on individual party platforms, which signals real concern the idea has enough traction in France's budget fight to need pre-emptive discrediting.
+
+**[China's Lopsided Trade With EU Results in Another Record Surplus](https://www.bloomberg.com/news/articles/2026-12-08/china-s-lopsided-trade-with-eu-results-in-another-record-surplus)** — *Bloomberg*
+*Signal:* China's EU trade surplus hit a fresh monthly record in November, compounded by an oil-buying binge pushing overall imports up at the fastest pace in five years — exports and energy stockpiling rising together is a double signal of a China leaning harder into export-led growth while insuring itself against supply shocks.
+
+**[China's Export Machine Roared On in November](https://www.wsj.com/economy/trade/chinas-export-machine-roared-on-in-november-8671a9b0?mod=rss_worldnews)** — *WSJ*
+*Signal:* Exports up more than 30% year-over-year puts China on track to beat its own $1.19 trillion trade surplus record from last year.
+
+↳ Together these suggest: the EU's record trade deficit with China and Beijing's own record export numbers are the same imbalance from opposite sides of the ledger — and with Europe's free-trade bloc already turning into China hawks on EVs, this trajectory is heading toward a tariff response, not a negotiated rebalancing.
+
+### Business & Finance
+
+**[Tesla, SpaceX call off merger over disagreements on valuation](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/)** — *TechCrunch*
+*Signal:* Two Musk-controlled companies failing to agree on each other's valuation, to the point of dissolving the special committee set up to handle it, shows how disconnected private "overvalued-company math" can get from any price two insiders can actually agree on.
+*Read:* [SpaceX-Tesla and the Challenges of Overvalued-Company Math](https://www.theinformation.com/articles/spacex-tesla-challenges-overvalued-company-math) — *The Information*
+
+**[Bezos' Blue Origin raises $10B from a who's who of Silicon Valley and Wall Street](https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/)** — *TechCrunch*
+*Signal:* Nvidia and OpenAI joining Bezos and Coatue as lead backers in Blue Origin's first external round shows AI capital flowing sideways into adjacent infrastructure plays (space, compute-adjacent logistics) — not just into more frontier-model training runs.
+
+**[The plummeting price of bitcoin has put Trump Media in a difficult spot](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)** — *TechCrunch*
+*Signal:* TMTG borrowed $450 million against its own bitcoin stockpile earlier this year; the subsequent price drop has triggered a margin call, forcing the company to raise cash it may not have — a textbook case of a company treasury strategy that only works in one direction.
+
+**[DoorDash data breach leaks over 273M users' addresses](https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/)** — *TechCrunch*
+*Signal:* A breach exposing names, home and email addresses, and phone numbers for 273 million users is large enough in scale that it's less a DoorDash-specific failure than a reminder of how much physical-location data gig-delivery platforms now hold on a meaningful share of a country's population.
+
+**[JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents](https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents)** — *The Information*
+*Signal:* JPMorgan building direct agent-to-card-network integrations — rather than agents scraping checkout pages the way most AI shopping tools work today — would hand banks a gatekeeping role in the agentic-commerce stack before merchants or AI labs lock in their own standard.
+
+**[CoreWeave Sells $3.7 Billion in Equity, Collects $1.5 Billion in Added Customer Prepayments](https://www.theinformation.com/briefings/coreweave-sells-3-7-billion-equity-collects-1-5-billion-added-customer-prepayments-lock-2027-funding-needs)** — *The Information*
+*Signal:* Locking in 2027 funding needs through a mix of equity and customer prepayments (rather than debt) suggests CoreWeave is prioritizing balance-sheet flexibility over growth-at-all-costs leverage — a more cautious capital structure than the AI-infrastructure buildout narrative usually implies.
+
+### Platforms, Creator Economy & Marketing
+
+**[UK to enforce under-16 social media ban from May 2027](https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Fines of up to 10% of qualifying global revenue for non-compliant platforms put this in GDPR territory for enforcement teeth — a hard age-verification mandate with real financial stakes, not a voluntary code of conduct.
+
+**[Reddit tightens teens' access to chat, mature content, and more](https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/)** — *TechCrunch*
+*Signal:* Reddit restricting teens to only initiating (not receiving) chat requests, days before the UK's under-16 ban takes legislative shape, reads as platforms getting ahead of regulation rather than reacting to it after the fact.
+
+↳ Together these suggest: teen-safety product changes are now arriving ahead of the laws that would mandate them — platforms increasingly treating anticipatory compliance as cheaper than fighting the regulation once it lands.
+
+**[YouTube wants people to stop uploading AI music slop—but it won't ban generated tracks](https://www.tubefilter.com/2026/12/07/youtube-demonetizing-ai-music/)** — *Tubefilter*
+*Signal:* Demonetizing 100%-AI-generated music while expanding deepfake voice detection is YouTube trying to have it both ways — capturing the gen-AI content boom's volume while not paying out ad revenue on it, which only works until creators learn exactly how much "human-assisted" disclosure is needed to stay monetized.
+
+**[Despite resistance from broadcasters and regulators, YouTube dominates Europe's biggest markets](https://www.tubefilter.com/2026/12/07/youtube-vs-broadcast-networks-europe-big-five-markets/)** — *Tubefilter*
+*Signal:* YouTube out-viewing traditional broadcast across Europe's five biggest markets, despite active regulatory resistance, shows attention is shifting faster than policy can respond — a structural consumer-attention move, not a seasonal ratings blip.
+
+**[WTF is 'Meta Zero'?](https://digiday.com/media/wtf-is-meta-zero/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Publishers are describing a world of near-zero referral traffic from Meta while remaining structurally dependent on Meta's ad and distribution infrastructure anyway — the leverage imbalance between platforms and publishers has fully inverted from the traffic-referral era, and publishers have no real exit option.
+
+**[Ad Tech Briefing: How Amazon and Google will rewrite the rules of ad impression counting in 2027](https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Two platforms controlling a large share of global ad inventory unilaterally changing how impressions are counted — the first major shift in measurement standards in nearly a decade — gives them leverage over reported ROAS and viewability that advertisers have little ability to independently verify.
+
+---
+
+### 🔭 Predictions
+
+> 1. **Eisenkot's first crisis will be enforcement, not ideology** — his coalition spans Lapid to Lieberman to Golan with little in common except wanting Netanyahu gone; the settler-violence enforcement gap exposed by the Taybeh church arson is the kind of issue that splits a coalition built for one confidence vote, not sustained governance.
+> 2. **Nvidia's 2019 Mellanox settlement becomes the real export-control story** — it's a cleaner, more damaging narrative than the Huang-counsel testimony gap: a legally negotiated side deal, not smuggling, is what actually let DeepSeek route around chip restrictions, and that reframing should draw more scrutiny once it's fully digested than the testimony itself.
+> 3. **The US and China's AI-cryptography postures keep diverging, not converging** — NSA gatekeeping and California pacing bills on one side, public reassurance on the other, suggests 2027 opens with asymmetric regulation: US labs facing clearance and research friction that Chinese labs won't.
+
+---
+*36 items across 7 topics — covering 2026-12-08.*
 
 ### Geopolitics — Middle East
 
