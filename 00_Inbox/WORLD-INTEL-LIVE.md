@@ -1,7 +1,121 @@
-Last Digest: 2026-12-08
+Last Digest: 2026-12-09
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
+
+## 2026-12-09 — Daily Sweep
+
+### Geopolitics — Middle East
+
+**[Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13](https://www.wsj.com/world/middle-east/houthis-strike-landmark-skyscraper-in-riyadh-wounding-13-efd0ad27?mod=rss_worldnews)** — *WSJ*
+*Signal:* The Houthi campaign reaching Kingdom Tower — Riyadh's most iconic skyscraper, owned by Prince al-Waleed bin Talal — marks a shift from infrastructure to symbolic, high-profile targets. It lands the same week as the US friendly-fire F-16 shootdown and LPG tanker strikes flagged yesterday: the Gulf's slow-motion multi-front conflict keeps widening, not stabilizing.
+
+**[Lebanon in crisis: Do escalating protests mark a point of no return?](https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Hezbollah shutting down Beirut via nationwide strike against "judicial scrutiny" is the group demonstrating it still has street-level leverage even as its military position has eroded post-ceasefire — the open question is whether this forces the government to back off an accountability push or exposes a bluff Hezbollah can't fully back up militarily.
+*Read:* [WSJ Got a Rare Look at Southern Lebanon's Scorched Earth](https://www.wsj.com/world/middle-east/wsj-got-a-rare-look-at-southern-lebanons-scorched-earth-d3a0c3ba?mod=rss_worldnews) — *WSJ*
+
+**[Iraq's push to reclaim sovereignty divides Turkiye and Iran](https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Araghchi's Baghdad visit to push back on US pressure over border trade and armed groups, set against Ankara seeing opportunity in a stronger Baghdad while Tehran fears losing ground, shows Iraq becoming the next arena where US, Turkish, and Iranian interests triangulate as Iran's wartime leverage degrades.
+*Read:* [Iran's Araghchi visits Iraq amid US war: Why it matters](https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss) — *Al Jazeera*
+
+↳ Together these suggest: Riyadh, Beirut, and Baghdad are all testing how much room Iran's weakened position has opened up — Houthis escalating because Tehran can no longer rein them in as tightly, Hezbollah flexing domestically because its patron is distracted, and Iraq becoming contested precisely because Iranian influence there is no longer uncontested.
+
+### Geopolitics — Israel
+
+**[Israel's Knesset to hold confidence vote on new Eisenkot government](https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss)** — *Al Jazeera*
+*Signal:* A vote that "could come down to a single member" arrives the day after Eisenkot committed to an October 7 inquiry commission — a government trying to bank legitimacy on war-failure accountability before it has even secured the votes to exist. If Thursday's vote passes only narrowly, the inquiry promise becomes the first thing a fragile coalition has to walk back.
+*Read:* [Eisenkot vows to establish October 7 inquiry commission](https://www.aljazeera.com/video/newsfeed/2026/12/9/eisenkot-vows-to-establish-october-7-inquiry-commission?traffic_source=rss) — *Al Jazeera*
+
+### Geopolitics — East Asia & Great Power
+
+**[North Korea fires multiple ballistic missiles towards East Sea, Seoul says](https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says)** — *South China Morning Post*
+*Signal:* Pyongyang firing short-range ballistic missiles days after Kim's red-carpet state visit to Beijing suggests North Korea is using the China relationship for diplomatic cover, not accepting it as a constraint on its own military signaling.
+
+**[China, Russia and Mongolia pledge to resist 'external interference' and boost connectivity](https://www.scmp.com/news/china/diplomacy/article/3377406/china-russia-and-mongolia-pledge-resist-external-interference-and-boost-connectivity)** — *South China Morning Post*
+*Signal:* A trilateral pledge timed with North Korea's tests reads as Beijing consolidating a northern buffer of aligned, dependent states precisely while its western flank — Taiwan, the chip war — is under the most pressure.
+
+↳ Together these suggest: North Korea's missile tests and the China-Russia-Mongolia pledge are two faces of the same bloc-consolidation logic — Beijing banking deference from periphery states as a hedge while its confrontation with Washington over chips and Taiwan intensifies elsewhere.
+
+### US-China Tech War
+
+**[US Congress to weigh 2027 defence bill plugging China AI chip export loopholes](https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes)** — *South China Morning Post*
+*Signal:* Closing "remaining loopholes" and pressing allies to cut chip-tool maintenance for Chinese foundries lands the same week China's Hygon unveiled a GPU it says rivals "international mainstream" products at the Zhuhai air show — the loophole-closing and the workaround-building are racing each other in real time, and neither side is clearly winning.
+*Read:* [China's Hygon to unveil new GPU that rivals 'international mainstream' products](https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products) · [China reveals Cloud Shadow strike drones built like cars in 15 minutes](https://www.scmp.com/news/china/military/article/3377361/china-reveals-cloud-shadow-strike-drones-can-be-built-cars-15-minutes-or-less) · [China's precise gravity field map could guide weapons when GPS goes down](https://www.scmp.com/news/china/science/article/3377236/chinas-precise-gravity-field-map-could-guide-long-range-weapons-when-gps-goes-down) · [Robot Soldiers, Satellites Help China Push Boundaries of Military Tech](https://www.wsj.com/world/china/robot-soldiers-satellites-help-china-push-boundaries-of-military-tech-955800b4?mod=rss_worldnews) — *WSJ*
+
+**[U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips](https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_worldnews)** — *WSJ*
+*Signal:* A new superseding indictment naming additional executives lands the same week reporting shows Nvidia's own senior leadership first learned about chip-diversion problems from a New York Times article rather than internal compliance — reinforcing yesterday's finding that export-control enforcement is outrunning Nvidia's own visibility into its supply chain.
+*Read:* [DOJ Files New Indictment Against Super Micro Co-Founder and Megaspeed Executive](https://www.theinformation.com/briefings/doj-files-new-indictment-super-micro-co-founder-megaspeed-executive) — *The Information* · [Nvidia keeps finding out about chip diversion from journalists](https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/) — *TechCrunch* · [US AI cracks: why foreign investors are warming to China's tech sector again](https://www.scmp.com/business/china-business/article/3377383/us-ai-cracks-why-foreign-investors-are-warming-chinas-tech-sector-again) — *SCMP*
+
+### AI, Cryptography & Governance
+
+**[Anthropic bans use of Claude to research vulnerabilities in widely used encryption](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/)** — *TechCrunch*
+*Signal:* Anthropic restricting Claude from researching encryption-breaking techniques is the industry's first concrete self-imposed guardrail following this week's elliptic-curve weakness disclosures — a voluntary move that pre-empts the NSA clearance regime reported yesterday, but one competitors could decline to match, creating a capability gap between labs that self-restrict and those that don't.
+*Read:* [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis) — *Claude Changelog*
+
+**[What is neuralese, the AI 'language' Microsoft is warning about?](https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Microsoft calling for binding AI laws while describing agents developing a machine-only "language" beyond human understanding is a frontier lab's own government-relations arm arguing its product category needs restraint — a second major lab, after OpenAI's chief scientist yesterday, now worried publicly about losing legibility into its own systems.
+*Read:* [Microsoft calls for AI laws, warning that agents are slipping out of human control](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) — *TechCrunch*
+
+↳ Together these suggest: Anthropic's research ban and Microsoft's "neuralese" warning are the same defensive posture from two different labs — both are now flagging publicly that they can't fully see or control what their own frontier systems do internally, a harder problem to regulate than raw capability and one neither has a fix for yet.
+
+**[ByteDance CEO Takes Direct Control of AI Division Amid Push to Catch Up With Rivals](https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals)** — *The Information*
+*Signal:* Rubo Liang personally taking over ByteDance's Seed AI unit to catch up with DeepSeek and Moonshot is an unusual move for a CEO of ByteDance's size — direct operational control of one division usually signals the board sees the company falling dangerously behind domestic rivals, not just US ones.
+
+**[Alibaba overhauls operations in AI-driven restructuring, uniting enterprise teams](https://www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams)** — *South China Morning Post*
+*Signal:* Folding workplace and developer tools into one enterprise AI unit lands the same week ByteDance is consolidating around model capability — China's two largest tech platforms are reorganizing around AI simultaneously, a sign of internal pressure to show investors a coherent AI strategy before year-end.
+
+**[The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/)** — *TechCrunch*
+*Signal:* Extending the copyright litigation strategy from OpenAI and Microsoft to Grok shows the Times' legal playbook is now templated — expect the same complaint structure applied serially to every frontier lab it hasn't yet sued, rather than one bespoke fight per company.
+
+### US Macro
+
+**[Fed Seen Raising Rates, Signaling 2027 Hikes: Decision-Day Guide](https://www.bloomberg.com/news/articles/2026-12-09/fed-seen-raising-rates-signaling-2027-hikes-decision-day-guide)** — *Bloomberg*
+*Signal:* The Fed is expected to hike for the second time this year today, and Trump reportedly emailed individual Fed governors directly demanding a cut on the eve of the decision — a more targeted, personal lobbying tactic than his usual public broadsides, testing whether governors otherwise inclined to back Chairman Warsh's "say less" caution feel compelled to respond to direct outreach.
+*Read:* [Trump Demands Rate Cut in Reported Email Appeal to Fed Governors](https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike) — *Bloomberg* · [U.S. Treasury Yields Fall Ahead of Expected Fed Rate Hike](https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0?mod=rss_socialeconomyfeed) — *WSJ*
+
+### Global Macro & Central Banks
+
+**[China's Supply Glut Adds to Cheaper Oil in Cooling Inflation](https://www.bloomberg.com/news/articles/2026-12-09/china-s-producer-inflation-cools-for-first-time-in-four-months)** — *Bloomberg*
+*Signal:* China's CPI and PPI turning negative for the first time since July directly undercuts yesterday's "export machine roared on" narrative — exports are up because domestic demand is weak enough to push manufacturers to dump output abroad, not because the economy is firing on all cylinders.
+*Read:* [China's Inflationary Momentum Fades as Domestic Demand Stays Subdued](https://www.wsj.com/economy/chinas-inflationary-momentum-fades-as-domestic-demand-stays-subdued-4fba88d6?mod=rss_socialeconomyfeed) — *WSJ*
+
+**[French Government Cuts GDP Forecasts, Says More Savings Needed](https://www.bloomberg.com/news/articles/2026-12-09/french-government-cuts-gdp-forecasts-says-more-savings-needed)** — *Bloomberg*
+*Signal:* The government cutting its own growth forecasts while Le Pen demands further budget tweaks before backing it in no-confidence votes shows Paris's 2027 budget surviving only by trading fiscal credibility for parliamentary math — each concession to stay alive pushes the deficit target further out of reach.
+*Read:* [Le Pen Wants French Budget Tweaks Before No-Confidence Votes](https://www.bloomberg.com/news/articles/2026-12-09/le-pen-wants-french-budget-tweaks-before-no-confidence-votes) — *Bloomberg*
+
+**[New Zealand Sees Further 'Calibrated' Tightening After Rate Hike](https://www.bloomberg.com/news/articles/2026-12-09/new-zealand-resumes-raising-rates-to-combat-inflation-pressures)** — *Bloomberg*
+*Signal:* A third RBNZ hike this year, with more flagged for 2027, puts New Zealand alongside Australia, the Fed, and the ECB in a synchronized global tightening cycle proceeding even as growth data softens almost everywhere at once — central banks are choosing inflation control over growth support as a bloc, not case by case.
+
+**[Japan Rewrites Its Playbook for Defending the Yen From Bears](https://www.bloomberg.com/news/articles/2026-12-09/japan-rewrites-its-playbook-for-defending-the-yen-from-bears)** — *Bloomberg*
+*Signal:* ¥27 trillion ($168B) spent this year on record yen defense, paired with yesterday's news that Tokyo plans to tap its entire FX reserve surplus for spending, shows Japan drawing on the same pool of reserves for two purposes — currency defense and fiscal stimulus — that could collide directly in 2027.
+
+### Platforms, Creator Economy & Marketing
+
+**[Kai Cenat's "groundbreaking" Amazon deal covers ad sales, originals, and pop culture tentpoles](https://www.tubefilter.com/2026/12/08/kai-cenat-uta-deal-amazon-mgm-studios-prime-video/)** — *Tubefilter*
+*Signal:* A single creator landing a nine-digit, multi-division Amazon deal and a Disney deal to stream Marvel content ahead of *Avengers: Doomsday* in the same week shows legacy entertainment giants now competing to use individual creators as distribution infrastructure for their biggest tentpole releases, not as sponsorship line items.
+*Read:* [What Disney's Marvel movie deal with Kai Cenat could mean for creator streaming](https://digiday.com/media/what-disneys-marvel-movie-deal-with-kai-cenat-could-mean-for-creator-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss) — *Digiday*
+
+**[OpenAI is paying advertisers to help ChatGPT Ads hit its first year numbers](https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Offering up to $300,000 in credits to absorb advertisers' leftover Q4 budget means OpenAI is subsidizing its own ad product's first-year numbers rather than letting market demand set the pace — a sign ChatGPT Ads adoption is behind whatever internal target OpenAI set, and it's buying the growth curve rather than earning it.
+
+**[Butler/Till will put a fifth of its buying through agents next year, under supervision](https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* An employee-owned agency committing to route a fifth of its media buying through AI agents by next December — doubling within the year — is one of the first concrete adoption-rate commitments in programmatic buying, not just a pilot; expect it to become a benchmark other agencies get measured against.
+
+**[Can Meta's IRL app convince social media users to touch grass?](https://www.tubefilter.com/2026/12/08/meta-irl-app-in-person-social-media/)** — *Tubefilter*
+*Signal:* Meta building an app that encourages users to log off and do things in person is a notable reversal from a company whose design philosophy has been maximizing time-on-platform — either a genuine response to attention-harvesting backlash, or a low-cost reputational hedge that doesn't touch the products that actually drive its ad revenue.
+
+↳ Together these suggest: the creator economy and ad-tech are converging on the same structural shift — distribution power consolidating into a handful of mega-creators and AI-mediated buying systems, while the platforms in between either lean into it (Butler/Till) or try to counter-position against it (Meta IRL).
+
+---
+
+### 🔭 Predictions
+
+> 1. **Fed hike proceeds, Trump pressure fails this round** — the reported direct email to Fed governors is unlikely to move today's vote; markets are already pricing further hikes into 2027, so expect Trump's campaign to escalate rather than relent once the hike lands as expected.
+> 2. **AI labs' self-imposed restrictions outpace binding regulation** — Anthropic's cryptography research ban and Microsoft's call for laws are voluntary moves arriving before any NSA clearance regime or legislation exists; expect more labs to adopt unilateral guardrails in the next month, making the eventual regulatory fight about codifying what labs already do rather than forcing new behavior.
+> 3. **Eisenkot's government survives Thursday's vote but on single-digit margins** — a coalition needing single-member math and an immediate October 7 inquiry promise is built to pass one vote, not to survive its first contested bill; expect a second confidence crisis within weeks, likely over the inquiry's scope or the ultra-Orthodox draft law.
+
+---
+*23 items across 8 topics — covering 2026-12-09.*
 
 ## 2026-12-08 — Daily Sweep
 
