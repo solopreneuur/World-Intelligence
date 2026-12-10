@@ -1,7 +1,137 @@
-Last Digest: 2026-12-09
+Last Digest: 2026-12-10
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
+
+## 2026-12-10 — Daily Sweep
+
+### Geopolitics — Gulf (Saudi-Houthi Escalation)
+
+**[Saudi Arabia's Powerful Prince Stays in Shadows as Houthi Attacks Escalate](https://www.wsj.com/world/middle-east/saudi-arabias-powerful-prince-stays-in-shadows-as-houthi-attacks-escalate-6b5c98c7?mod=rss_worldnews)** — *WSJ*
+*Signal:* MBS going publicly silent while Houthi strikes hit Riyadh's most iconic tower is notable restraint from a leader who has staked his reputation on narrating the kingdom's transformation — either a calculated bet that visible panic would do more damage than the strikes themselves, or a sign the Saudi response options are limited enough that silence is the least-bad choice available.
+
+**[Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows](https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss)** — *Al Jazeera*
+*Signal:* 133 Saudi-led air strikes on Sanaa in 24 hours is a scale of retaliation well beyond prior rounds — Riyadh appears to be trading its public silence for a much harder private response, which raises rather than lowers the odds of further Houthi strikes on Saudi soil in the coming days.
+
+↳ Together these suggest: the "quiet kingdom, loud airforce" split is the Saudi playbook for this escalation — MBS avoids giving the Houthis a rhetorical win while the military answers at a scale that could tip the conflict beyond the slow-motion status quo this campaign has held since November.
+
+### Geopolitics — Israel
+
+**[Ahead of Eisenkot's vote of confidence, who stands where in the Knesset?](https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Eisenkot's coalition holds 54 of 120 seats, but with Arab parties abstaining rather than voting (shrinking the effective pool to 101), he only needs just over 50 votes — a coalition design that converts a minority government into a workable majority by engineering who doesn't show up, not by building broader consensus. He's expected to narrowly win and end Netanyahu's tenure this evening.
+*Read:* [What awaits Eisenkot if he ousts Netanyahu in Israel](https://www.scmp.com/news/world/middle-east/article/3377565/what-awaits-eisenkot-if-he-ousts-netanyahu-israel) — *SCMP*
+
+### Geopolitics — Latin America
+
+**[Colombia deploys troops after president says drone targeted his helicopter](https://www.scmp.com/news/world/americas/article/3377507/colombia-deploys-troops-after-president-says-drone-targeted-his-helicopter)** — *SCMP*
+*Signal:* A drone attack on a sitting president's helicopter that killed a bystander instead marks a sharp escalation from Colombia's usual pattern of cartel and guerrilla violence staying confined to ground operations — if armed groups are now willing to target the head of state directly, the government's calculus on negotiated versus military responses to groups like the dissident FARC factions changes immediately.
+
+### Geopolitics — East Asia
+
+**[South Korea impeaches chief justice over martial law cases](https://www.scmp.com/news/asia/east-asia/article/3377600/south-korea-impeaches-chief-justice-over-martial-law-cases)** — *SCMP*
+*Signal:* Parliament impeaching a sitting Supreme Court Chief Justice — a first in South Korea's modern history — over his handling of cases tied to Yoon Suk-yeol's 2024 martial law declaration shows the fallout from that crisis still reaching deeper into state institutions two years on, this time pulling the judiciary itself into the same accountability fight that already consumed the presidency.
+*Read:* [North Korea fires ballistic missiles for second straight day: Seoul](https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul) — *SCMP*
+
+### Geopolitics — Trade Realignment
+
+**[Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow](https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss)** — *Al Jazeera*
+*Signal:* India actively courting Europe and Canada for trade deals is a hedge against dependence on Washington, not a rejection of it — traditional US allies and partners are increasingly building parallel trade architecture rather than waiting for US tariff policy to stabilize.
+
+↳ Together these suggest: Modi's Europe/Canada pivot, the EU's new "kill-switch" against Chinese imports (below), and Southeast Asia's chip-curb-driven data-centre freeze (below) are three separate reactions to the same underlying condition — US-China decoupling has gone from a bilateral fight to a structural feature that every third country now has to actively design around.
+
+### US-China Tech War
+
+**[Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls](https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404?mod=rss_worldnews)** — *WSJ*
+*Signal:* A Chinese executive spending a week in Silicon Valley probing whether Chinese firms can rent US-based Nvidia compute remotely, rather than smuggle chips into China, shows the enforcement frontier has shifted from physical chip diversion to access-layer workarounds — exactly the loophole the new defense-bill language (below) is racing to close before it becomes standard practice.
+*Read:* [Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China](https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews) — *WSJ*
+
+**[Export Control Bill Would Restrict Chinese Remote Access to U.S.-Based Compute](https://www.theinformation.com/briefings/export-control-bill-restrict-chinese-remote-access-u-s-based-compute)** — *The Information*
+*Signal:* Congress moving to ban remote access to US-based compute in the year-end defense bill is a direct response to the exact workaround described above — the legislative and the workaround are arriving in the same week, which means whichever moves first (the bill's passage or Chinese firms locking in access arrangements) sets the baseline for enforcement into 2027.
+
+**[Southeast Asia's data centre boom hits wall amid US curbs on China's chip access: sources](https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources)** — *SCMP*
+*Signal:* Nvidia has told partners like Dell and Supermicro to halt server shipments into Malaysia, Singapore, Thailand, and Indonesia, and developers (including projects owned by Zdata Group and Damac Group in Malaysia) have paused construction outright — data centres already serving China-headquartered customers now have 90 days to get licensed or face restrictions. This is the chip war's first major hit to a third-country economy rather than to the US or China directly, and it tightens financing for the whole region's AI-infrastructure bet through at least mid-2027.
+
+**[Europe Readies 'Kill Switch' to Counter Chinese Imports](https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304?mod=rss_worldnews)** — *WSJ*
+*Signal:* A mechanism to swiftly block single-market access in a trade war is the EU formally arming itself for confrontation rather than continuing to negotiate case-by-case on Chinese overcapacity — once a kill-switch exists, using it becomes a political decision rather than a legal process, which lowers the threshold for an actual trade confrontation.
+
+### US Macro
+
+**[The Fed Bets It Can Slow the Boom Without Breaking It](https://www.wsj.com/economy/central-banking/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* The Fed hiked a quarter point, signaled another 50 basis points of increases in 2027, and did it unanimously despite Trump's reported direct email appeal to individual governors — Chairman Warsh said he never received that email, a small but pointed detail that lets the Fed look both independent and unbothered in the same breath. The dot plot now puts the 2027 year-end median at 4.625%, a clear statement that inflation risk is being prioritized over growth support.
+*Read:* [Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed's Hawkish Shift](https://www.wsj.com/economy/central-banking/u-s-treasury-yields-turn-higher-as-investors-absorb-feds-hawkish-shift-a143b7a7?mod=rss_socialeconomyfeed) — *WSJ*
+
+**[Home sales fell in November to their lowest level in 16 years](https://www.wsj.com/economy/housing/homes-sales-in-november-plunged-to-their-lowest-level-since-2010-0c3844a7?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* The second-lowest home-sales reading since the 1990s landing the same day the Fed signals more hikes means the part of the economy most sensitive to rate policy is already weakening before the next round of tightening even starts — the Fed is choosing to press further into a sector that's already cracking, not waiting to see how much damage the first hikes did.
+
+**[FBI Director Patel Makes Unannounced Trip to Russia](https://www.wsj.com/us-news/law/fbi-director-patel-makes-unannounced-trip-to-russia-5e635299?mod=rss_worldnews)** — *WSJ*
+*Signal:* An unannounced FBI director visit to Moscow, surfaced only because flight trackers spotted the plane landing, is the kind of back-channel diplomacy that normally runs through the State Department — its existence outside those channels suggests either a sensitive law-enforcement matter or a Ukraine-adjacent negotiation track the administration isn't ready to put on the record.
+
+### Global Macro & Central Banks
+
+**[European Lawmakers Reach Key Breakthrough on Digital Euro](https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro)** — *Bloomberg*
+*Signal:* EU governments and lawmakers settling on a common position after years of stalled talks turns the digital euro from a perennial proposal into an active monetary-sovereignty project — timed suggestively with the EU's new trade kill-switch, both moves point to Brussels trying to reduce its dependence on externally-controlled financial and trade infrastructure at the same time.
+
+**[Asia's Rate-Hike Cycle Nears Peak on Receding Risk of Inflation From Oil, AI](https://www.bloomberg.com/news/articles/2026-12-10/asia-s-rate-hike-cycle-nears-peak-on-receding-risk-of-inflation-from-oil-ai)** — *Bloomberg*
+*Signal:* Asia moved first into this tightening cycle and is now moving first toward the exit — a signal worth tracking against the Fed's opposite trajectory (more hikes signaled, not fewer), since a growing policy-rate gap between Asia and the US would pressure Asian currencies and complicate any near-term easing even if domestic inflation data allows it.
+
+**[UK House Price Gauge Plunges to a Three-Year Low](https://www.bloomberg.com/news/articles/2026-12-10/uk-house-price-gauge-plunges-to-a-three-year-low)** — *Bloomberg*
+*Signal:* British property surveyors reporting falling values at a three-year high rate echoes Australia's housing slump flagged earlier this week — another high-rate economy where tightening has broken the housing market well before inflation itself is tamed.
+
+### AI, Compute & Governance
+
+**[GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic](https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic)** — *The Information*
+*Signal:* Nscale is winding down construction on the $45 billion Monarch Compute Campus it's building for Anthropic in West Virginia, needing roughly $30 billion in additional financing it hasn't secured, with a February deadline before Anthropic can exercise a walk-away clause in its contract. This lands days after Nscale pushed its own IPO into next year — a neocloud provider's cash crunch, not a demand problem, is now the constraint on one of Anthropic's flagship compute deals, and it's the clearest sign yet that AI infrastructure financing is tightening faster than the AI revenue growth meant to justify it.
+
+**[What Broadcom's Fast-Growing AI Chip Business Means for Nvidia](https://www.theinformation.com/articles/broadcoms-fast-growing-ai-chip-business-means-nvidia)** — *The Information*
+*Signal:* Broadcom's AI chip revenue exploding 245% in a quarter where Nvidia's own 10-Q filing was stacked with new risk disclosures (export compliance, China sales, neocloud troubles) suggests the custom-silicon threat to Nvidia's margins is now showing up in the numbers, not just in analyst theory — read alongside Jensen Huang's salary cut to $1 following a code-of-conduct violation this week, Nvidia's position looks shakier on both the governance and competitive fronts simultaneously.
+
+**[Will an AI Crash Resemble the Dot-Com Bust or the Financial Crisis?](https://www.bloomberg.com/news/articles/2026-12-10/will-an-ai-crash-resemble-the-dot-com-bust-or-the-financial-crisis)** — *Bloomberg*
+*Signal:* The framing itself is the signal — serious financial commentary has moved from "is there an AI bubble" to "which historical crash does the unwind resemble," and the piece's real worry (credit-market contagion, not just a tech-stock selloff) maps directly onto what's happening at Nscale: debt-financed infrastructure builds are where an AI correction would actually transmit into the broader economy.
+
+**[A landmark report forecast AI doom by 2030. We checked if it's on track](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)** — *MIT Technology Review*
+*Signal:* Revisiting "AI 2027" against what's actually happened is a useful discipline the industry rarely applies to its own predictions — the piece finds some trajectories (compute scaling, agent autonomy) tracking roughly as forecast and others (a unified "doom" timeline) looking too neat for how messy 2026 has actually been, a reminder to discount any single dramatic forecast, including the next one.
+
+**[The NSA Asked AI Labs to Please Stop](https://every.to/context-window/the-nsa-asked-ai-labs-to-please-stop-2b942ad8-dc9d-4fd3-8d4e-aa93f636714c)** — *Every*
+*Signal:* The NSA asking labs to voluntarily slow cryptanalysis-adjacent research, rather than issuing a binding order, is a quiet-leverage move — it works only as long as labs cooperate, and The Information's companion reporting that "AI companies still don't agree on what to 'pace'" means that cooperation isn't guaranteed even among US labs, let alone globally.
+*Read:* [AI Companies Still Don't Agree on What to 'Pace'](https://www.theinformation.com/articles/ai-companies-still-agree-pace) — *The Information*
+
+**[Senator Hawley introduces a data center moratorium bill, the first from a Republican](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)** — *TechCrunch*
+*Signal:* A Republican breaking ranks to introduce a data-center moratorium bill after the midterms showed how unpopular local data-center buildouts are with voters means AI infrastructure now faces organized political resistance from both parties, not just environmental groups — combined with Nscale's financing troubles above, the buildout is being squeezed by credit markets and electoral politics at the same time.
+
+↳ Together these suggest: the AI infrastructure buildout is hitting resistance on every front simultaneously — financing (Nscale/Anthropic), politics (Hawley's bill), competitive economics (Broadcom vs. Nvidia), and now even internal lab discipline (the NSA/pacing split) — any one of these alone would be noise, but stacked together in a single week they look like the leading edge of a real slowdown, not noise.
+
+### Business & Finance
+
+**[Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO](https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo)** — *SCMP*
+*Signal:* DeepSeek targeting a $250 billion valuation and aiming to file by early February for a Shanghai listing — rather than a US or Hong Kong listing — is Beijing building a domestic AI champion's capital-raising entirely inside its own markets, insulating it from exactly the kind of US export-control and compute-access fights dominating the rest of today's tech coverage.
+
+### Platforms, Creator Economy & Marketing
+
+**[Creators are undervalued by $50 billion, but closing the gap with TV will take time](https://digiday.com/media/creators-are-undervalued-by-50-billion-but-closing-the-gap-with-tv-will-take-time/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Comscore quantifying the creator/TV ad-value gap in dollar terms gives budget holders a concrete number to argue over for the first time — expect this figure to get cited in every upfronts and media-mix pitch next year regardless of methodology debates, because a specific number travels further than a vague "creators are undervalued" claim.
+
+**[Reuters is building a market for its journalism in enterprise AI](https://digiday.com/media/reuters-is-building-a-market-for-its-journalism-in-enterprise-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Reuters trying to turn AI agents themselves into paying customers for its journalism — rather than just suing or licensing to the labs that train on it — is a third business model emerging alongside litigation and bulk licensing, betting that machine consumption of news becomes billable the same way human subscriptions are.
+
+**[Confessions: AI drove my SEO agency out of business, now I'm a pharmacist](https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* One agency closure is an anecdote, but it's a concrete data point on zero-click search's structural effect on the SEO industry's business model — the traffic an SEO agency used to be paid to generate is the same traffic AI answer engines are now absorbing before it ever reaches a client's site.
+
+**[As Vevo shuts down, labels are working with YouTube to secure music video distribution](https://www.tubefilter.com/2026/12/09/vevo-shut-down-music-video-channels-youtube/)** — *Tubefilter*
+*Signal:* A 17-year-old official distribution layer for music videos folding directly into YouTube, rather than being replaced by a new intermediary, confirms YouTube has absorbed enough of the music-video ecosystem that a dedicated distribution business no longer has a reason to exist.
+
+**[Social media ban updates: Australia moves forward with TikTok fine while U.K. enacts its law](https://www.tubefilter.com/2026/12/09/australia-uk-teen-social-media-ban-tiktok-fine/)** — *Tubefilter*
+*Signal:* Australia issuing its first real fine (A$364,000) a year after its under-16 ban took effect, just as the UK's own ban takes legislative shape, shows these laws moving from symbolic passage to actual enforcement — platforms now have two live case studies on what compliance costs actually look like once enforcement starts.
+
+---
+
+### 🔭 Predictions
+
+> 1. **Eisenkot's win tonight is the easy part** — the coalition math (Arab abstention plus UTJ support) that gets him over 50 votes is precisely the combination that will fracture on the first contested policy fight, most likely the ultra-Orthodox draft law or Gaza reconstruction funding; expect a second confidence crisis within 60 days, as flagged in yesterday's digest, but this time with the inquiry commission itself as a plausible trigger.
+> 2. **Nscale's cash crunch is the first of several, not an isolated event** — a neocloud needing $30B in financing it doesn't have, with the Fed signaling more hikes rather than cuts into 2027, means debt-funded AI infrastructure deals priced when money was cheaper are now the weak link; expect at least one more GPU-cloud provider to announce a similar financing pause or delayed IPO before January.
+> 3. **Southeast Asia's chip-curb chokepoint pushes workarounds up the stack, not down** — with physical chip smuggling already under heavy enforcement and now remote-compute access targeted by the pending defense bill, expect the next evasion pattern to move toward equity stakes, joint ventures, or outright acquisition of the data-centre operators themselves, since owning the access layer is harder to regulate than renting it.
+
+---
+*20 items across 10 topics — covering 2026-12-10.*
 
 ## 2026-12-09 — Daily Sweep
 
