@@ -1,7 +1,127 @@
-Last Digest: 2026-12-10
+Last Digest: 2026-12-11
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
+
+## 2026-12-11 — Daily Sweep
+
+### AI Infrastructure & Chip Controls
+
+**[Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China](https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china)** — *SCMP*
+*Signal:* Keeping title to the hardware turns export-control compliance into a property right: Nvidia can recall or audit chips in a way a sale never allowed. It is also a quiet shift from selling picks to owning the asset base, with balance-sheet risk moving to Nvidia.
+*Read:* [What Nvidia's Big Shift Means](https://www.theinformation.com/articles/nvidias-big-shift-means) — *The Information*
+
+**[Nvidia Shift to Renting Out Chips Could Ease Neoclouds' Credit Crisis](https://www.theinformation.com/articles/nvidia-shift-renting-chips-ease-neoclouds-credit-crisis)** — *The Information*
+*Signal:* If regional clouds no longer have to finance purchases, debt-laden neoclouds get relief, but Nvidia takes on the depreciation and residual-value risk they carried. Follow the money: credit stress moves up the stack to the one balance sheet that can absorb it.
+*Read:* [Nscale's Anthropic data center on hold as Nvidia's austerity bites](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/) — *TechCrunch*
+
+**[Congress Moves to Cut Off Chinese Access to U.S.-Based AI Compute](https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-compute)** — *The Information*
+*Signal:* Controls are moving from chips to compute-as-a-service. With more than three-quarters of global AI capacity on US soil, a remote-access ban would close the cloud loophole that chip export rules leave open.
+*Read:* [US chip controls are alienating allies rather than containing China](https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss) — *Al Jazeera*
+
+**[Lawmaker Calls for Jensen Huang to Step Down After Testimony](https://www.theinformation.com/briefings/lawmaker-calls-jensen-huang-step-testimony)** — *The Information*
+*Signal:* Huang's third congressional appearance this month, with harsh reviews from the House Intelligence Committee, shows the diversion issue is now a political liability for the sector's most important company. The lease model reads as a concession made under that pressure.
+
+**[China's use of RISC-V chips set to triple as royalty-free tech takes role in edge AI](https://www.scmp.com/tech/tech-trends/article/3377707/chinas-use-risc-v-chips-set-triple-royalty-free-tech-takes-role-edge-ai)** — *SCMP*
+*Signal:* Each tightening of US controls pushes China toward open instruction sets that no one can license away. This is quiet leverage compounding: a decade of ARM/x86 dependence is being replaced with an architecture outside US jurisdiction.
+*Read:* [Chinese EV makers say tighter US export controls have not hit self-driving chip supply](https://www.scmp.com/business/china-evs/article/3377693/chinese-ev-makers-say-tighter-us-export-controls-have-not-hit-self-driving-chip-supply) — *SCMP*
+
+↳ Together these suggest: the control regime is shifting from "who may buy" to "who controls the asset", with leasing, compute-access limits and open ISAs as the mirror-image responses. The US is tightening the chokepoint just as the other side builds a bypass.
+
+### AI Labs & Safety
+
+**[Anthropic says 'catastrophic' AI risks have grown since last assessment](https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss)** — *Al Jazeera*
+*Signal:* A leading lab saying risk rose since August, citing misalignment and automated AI R&D, is a rare data point from the party with the most to lose from saying so. It is also useful framing ahead of IPO-era scrutiny and regulation.
+*Read:* [Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/) — *Anthropic Alignment*
+
+**[Customers Can Switch Models Easily. They're Choosing Anthropic Anyway](https://www.theinformation.com/articles/customers-can-switch-models-easily-choosing-anthropic-anyway)** — *The Information*
+*Signal:* Harnesses have made model switching cheap, yet enterprise share is sticking to Anthropic. That suggests the moat is trust and quality on long-horizon tasks, not lock-in, which is a healthier and more fragile kind of advantage.
+
+**[DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)** — *Hacker News / Reuters*
+*Signal:* A listing at that valuation would give China a public-market vehicle for frontier AI and a price signal against US labs. It lands just as Washington is trying to cut Chinese firms off from US compute.
+
+### Markets & Macro
+
+**[Asia's stock markets plunge as AI, interest rate fears rattle investors](https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Taiwan and South Korea fell about 5.3%, the two markets most exposed to the AI hardware chain. This is the first clear cross-asset sign that higher rates and doubts about AI financing are now one trade.
+*Read:* [Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters](https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters) — *SCMP*
+
+**[Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks](https://www.bloomberg.com/news/features/2026-12-10/fed-ecb-boe-consider-rate-hikes-to-counter-inflation-supply-shocks)** — *Bloomberg*
+*Signal:* Central banks are hiking into war-driven supply shocks they once looked through. US CPI is at 3.7% and economists now push ECB hikes into 2027, so the 2022 playbook is back with a worse growth backdrop.
+*Read:* [Economists Extend ECB Hike Predictions Into 2027](https://www.bloomberg.com/news/articles/2026-12-11/economists-extend-ecb-hike-predictions-into-2027-on-price-risks) — *Bloomberg*; [Dollar Set for Best Weekly Run Since Trump 2024 Election Win](https://www.bloomberg.com/news/articles/2026-12-11/dollar-set-for-longest-weekly-run-since-trump-2024-election-win) — *Bloomberg*
+
+**[BOJ Is Said to See Conditions for More Hikes After December Move](https://www.bloomberg.com/news/articles/2026-12-11/boj-is-said-to-see-conditions-for-more-hikes-after-december-move)** — *Bloomberg*
+*Signal:* A BOJ hike next week with more to come, with the yen near 161 and Tokyo warning speculators, makes Japan the swing factor for global carry trades. A disorderly yen move would add to the stress already hitting Asian equities.
+*Read:* [Japan's Top Officials Warn Speculators After Yen Slips Past 161](https://www.bloomberg.com/news/articles/2026-12-11/japan-s-mimura-warns-excessive-currency-moves-will-be-corrected) — *Bloomberg*
+
+**[UK Economy Stagnated in October as Consumers Pulled Back](https://www.bloomberg.com/news/articles/2026-12-11/uk-economy-stagnated-in-october-ending-strong-run-of-growth)** — *Bloomberg*
+*Signal:* Flat output plus a pre-emptive wave of layoffs ahead of new dismissal rules is the stagflation pattern the BOE has to hike into. Gilt buyers are already betting that rates come down sooner than the market expects.
+*Read:* [UK Bosses Bring Forward Lay-Off Plans](https://www.bloomberg.com/news/articles/2026-12-11/uk-bosses-bring-forward-lay-off-plans-before-new-rules-start) — *Bloomberg*
+
+**[Fitch Lifts Global Growth Outlook on AI Boom](https://www.wsj.com/economy/fitch-lifts-global-growth-outlook-on-ai-boom-2dabcee6?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* Fitch is crediting AI capex for global growth on the same day markets doubt how it is financed. The growth forecast and the sell-off rest on the same fragile assumption.
+
+↳ Together these suggest: AI investment is now propping up growth, while the rate hikes designed to fight inflation squeeze the credit that funds it. Nvidia moving to a leasing model reads as an early response to that financing squeeze.
+
+### Geopolitics — Israel & Middle East
+
+**[Israeli Lawmakers Vote to Oust Netanyahu From Power](https://www.wsj.com/world/middle-east/israeli-lawmakers-vote-to-oust-netanyahu-from-power-aead8732?mod=rss_worldnews)** — *WSJ*
+*Signal:* Eisenkot, a former general, heads a diverse coalition with a heavy security profile, which makes a quick shift on Gaza less likely than the headline suggests. Triangulate: WSJ's opinion page calls the government shaky, while Al Jazeera asks whether he can match Netanyahu's closeness to Trump. The real test is US-Israel friction in a multifront war.
+*Read:* [Who's who in Eisenkot's new cabinet?](https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss) — *Al Jazeera*
+
+**[US House votes again to end war on Iran, with support of four Republicans](https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Republican defections are growing, but a veto-proof majority is far off. The funding-cut push matters more than the symbolic war-powers votes, and it comes as Houthi attacks on Saudi Arabia widen the war.
+*Read:* [Will the US government shut down?](https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss) — *Al Jazeera*
+
+**[Lebanese army launch flares as pro-Hezbollah protests enter 10th day](https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Ten days of roadblocks that postponed a cabinet meeting show Hezbollah's street power is a live constraint on Beirut's government. This is a trend, not a one-day event.
+
+### Geopolitics — Russia/Ukraine & Asia
+
+**[Putin Says Russia Wants to Capture More of Ukraine](https://www.bloomberg.com/news/videos/2026-12-11/putin-says-russia-wants-to-capture-more-of-ukraine-video)** — *Bloomberg*
+*Signal:* Putin names the rest of Donetsk as the "main objective" while Russian strikes target bridges to split Ukraine in two, so no negotiated settlement is near. Ukraine's central bank governor also resigned amid friction with Zelenskyy, an internal strain worth watching.
+*Read:* [Russian strikes kill six, target key infrastructure across Ukraine](https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss) — *Al Jazeera*
+
+**[Japan puts long-range missiles in Hokkaido as Russia threatens countermeasures](https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures)** — *SCMP*
+*Signal:* Japan fielding counterstrike weapons on its northern flank, plus China's drone gifts to Tonga, shows military competition spreading across the Pacific. Russia's reaction adds a second front to Tokyo's security calculus.
+*Read:* [Pacific power play? China gifts drones to Tonga police](https://www.scmp.com/news/china/diplomacy/article/3377708/pacific-power-play-china-gifts-drones-tonga-police-days-after-japan-fms-visit) — *SCMP*
+
+### US-China
+
+**[Trump Calls China's Xi Jinping as Friction Emerges Ahead of Meeting Next Week](https://www.wsj.com/world/china/trump-calls-chinas-xi-jinping-as-friction-emerges-ahead-of-meeting-week-e45796f4?mod=rss_worldnews)** — *WSJ*
+*Signal:* A leaders' call over the killing of a Chinese chef in New York shows an unrelated criminal case can become a diplomatic flashpoint before the Miami summit. Expect modest outcomes: sources say no consensus is likely on military crisis communication.
+*Read:* [US-China ties face new uncertainty as Trump and Xi prepare to meet in Miami](https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami) — *SCMP*; [China, US unlikely to reach Miami consensus on military crisis communication](https://www.scmp.com/news/china/military/article/3377543/china-us-unlikely-reach-miami-consensus-military-crisis-communication-sources-say) — *SCMP*
+
+**[A European fortress is unlikely even as EU wakes up to 'China shock 2.0'](https://www.scmp.com/opinion/world-opinion/article/3377341/european-fortress-unlikely-even-eu-wakes-china-shock-20)** — *SCMP*
+*Signal:* Chinese framing: Europe will protect itself only partially. Japan fears being caught by EU measures aimed at China, and Beijing is urging negotiation, so the EU is now the contested swing market.
+*Read:* [China urges Europe to negotiate over trade](https://www.scmp.com/news/china/diplomacy/article/3377694/china-urges-europe-negotiate-over-trade-france-warns-unsustainable-deficit) — *SCMP*
+
+### Platforms, Creator Economy & Marketing
+
+**[Google updates its shopping protocol to let users buy directly from YouTube ads](https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/)** — *TechCrunch*
+*Signal:* In-ad checkout on mobile and TV connects YouTube's attention to the agent-commerce protocol stack, which makes ad spend measurable down to the sale and pressures TikTok Shop.
+*Read:* [YouTube is officially rolling out dynamic thumbnails](https://www.tubefilter.com/2026/12/10/youtube-dynamic-thumbnails-launch/) — *Tubefilter*
+
+**[Are agencies retaking control of programmatic just to hand it to AI agents?](https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Agencies are cutting out ad-tech intermediaries while handing buying to agents, so the fee pool shifts from adtech take rates to whoever owns the agent. WPP's CTO says agentic buying is now a commercial problem, not a tech one.
+*Read:* [WPP's CTO: agentic buying is now a commercial problem](https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss) — *Digiday*
+
+**[As Stake.com withdraws U.S. operations, what's next for Kick?](https://www.tubefilter.com/2026/12/10/stake-com-gambling-site-us-shut-down-kick/)** — *Tubefilter*
+*Signal:* Kick's streamer deals were underwritten by gambling money, so a US exit by Stake raises the question of whether its creator payouts can be sustained. This is a monetization-structure risk for the platform.
+
+**[Luxury Briefing: Luxury fashion's new buyers are betting on a market in crisis](https://www.glossy.co/fashion/luxury/luxury-briefing-luxury-fashion-new-owners-frasers-marc-jacobs/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss)** — *Glossy*
+*Signal:* Licensing and retail specialists are buying distressed brands, which usually signals a bottom in brand value but a risk of diluting desirability. Related: Costco's slowing membership growth hints at consumer fatigue.
+
+---
+
+### 🔭 Predictions
+
+> 1. **Nvidia's leasing model spreads to other AI hardware vendors within six months** — export-control politics and neocloud credit stress both reward vendors who keep title to the chips.
+> 2. **The Taiwan/Korea sell-off is followed by a visible repricing of AI debt deals by Q1** — hiking central banks plus capex doubts make cheap AI borrowing harder, and smaller AI startups are already borrowing earlier and bigger.
+> 3. **The Trump-Xi Miami meeting produces a trade headline but no military crisis-communication deal** — sources already see no consensus, and compute-access legislation in Congress points the other way.
+
+---
+*30 items across 8 topics — covering 2026-12-11 (1 day)*
 
 ## 2026-12-10 — Daily Sweep
 
