@@ -1,7 +1,126 @@
-Last Digest: 2026-12-11
+Last Digest: 2026-12-12
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
+
+## 2026-12-12 — Daily Sweep
+
+### Markets & Macro
+
+**[World Economy Latest: Fed Raises Rates, Signals Additional Tightening in 2027](https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027)** — *Bloomberg*
+*Signal:* A unanimous hike (to 4–4.25% per secondary reports) with two more signalled for 2027 confirms the regime change under Chair Warsh: the Fed is tightening into a war-driven supply shock and ignoring open White House pressure. The unanimity matters more than the 25bp, since it removes the "dissent" escape hatch markets had priced.
+*Read:* [Fed's Goolsbee sees risk officials are behind on inflation](https://www.bloomberg.com/news/articles/2026-12-11/fed-s-goolsbee-sees-risk-officials-are-behind-on-inflation) — *Bloomberg*; [Waller read Trump's email and deleted it](https://www.bloomberg.com/news/articles/2026-12-11/fed-s-waller-says-he-read-trump-s-email-deleted-it) — *Bloomberg*
+
+**[Until inflation is beaten, the Fed will be a threat to economic growth](https://www.wsj.com/economy/central-banking/recession-risk-is-rising-heres-when-to-worry-bc968558?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* Greg Ip frames the Fed itself as the main recession channel. Combined with yesterday's AI-financing jitters in Asian equities, the rate path is the variable to watch for credit stress.
+
+**[IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances](https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances)** — *Bloomberg*
+*Signal:* Pakistan is being financed explicitly for the fallout of the Middle East war, and Senegal's $2.2B program is queued. Higher US rates plus an energy shock is the classic setup for a wave of emerging-market IMF rescues.
+*Read:* [IMF board to meet on Senegal loan](https://www.bloomberg.com/news/articles/2026-12-11/imf-board-to-meet-on-senegal-2-2-billion-loan-before-holidays) — *Bloomberg*
+
+**[Lula Weighs Tougher Approach to Trump Over Stalled Trade Talks](https://www.bloomberg.com/news/articles/2026-12-11/lula-weighs-tougher-approach-to-trump-over-stalled-trade-talks)** — *Bloomberg*
+*Signal:* Brazil is considering a tax on the rare earths the US wants, turning critical minerals into a bargaining chip for middle powers. Bloomberg's companion piece says tariffs have eroded US standing in the Global South, which is the opening China is working.
+*Read:* [Trump's Tariffs Undermine US Standing in the Global South](https://www.bloomberg.com/news/newsletters/2026-12-11/trump-s-tariffs-undermine-us-standing-in-the-global-south) — *Bloomberg*
+
+**[US Senate passes bill to avert government shutdown, sending it to Trump](https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Funding runs to March 19, when Democrats will control both chambers, so the next fiscal fight starts under divided power. The outgoing Congress also dropped pro-Israel military-tech clauses from the defence bill, an early sign of how the midterm result changes policy.
+*Read:* [Removal of pro-Israel military tech clauses in US bill](https://www.scmp.com/week-asia/politics/article/3377820/removal-pro-israel-military-tech-clauses-us-bill-signals-midterms-impact) — *SCMP*
+
+### AI & Tech
+
+**[OpenAI Aims for a Rebound With New Astra Model](https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model)** — *The Information*
+*Signal:* GPT-6.3 Astra arrives less than a month after a lukewarm flagship. Artificial Analysis puts it one point behind Claude Fable 5.2 at about 4x lower cost per task, so competition is shifting from capability to price per task.
+*Read:* [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) — *Hacker News / Artificial Analysis*
+
+**[Trump Administration Announces Export Restrictions on Quantum Technologies](https://www.theinformation.com/briefings/trump-administration-announces-export-restrictions-on-quantum-technologies)** — *The Information*
+*Signal:* Licensing now covers helium refrigeration, chip-design software and optics. Quantum joins AI chips and compute access as a controlled sector, and the focus on enabling inputs rather than machines is the quiet part.
+
+**[US 'know your customer' proposal for open models spurs backlash from China's AI sector](https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector)** — *SCMP*
+*Signal:* Real-name checks for downloading Chinese open-weight models would be the first control on model weights as an import. It extends the compute-access push already in Congress and cuts against open-source norms US developers also rely on.
+*Read:* [Open-Source AI Is Quickly Gaining Ground. Safety Efforts Are Far Behind](https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts-far-behind) — *The Information*
+
+↳ Together these suggest: controls are climbing the stack, from chips to compute to quantum inputs to model weights. Each step raises the cost of the openness that US AI itself runs on.
+
+**[Sex, drugs, and security clearances: The trouble with nationalizing AI](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)** — *TechCrunch*
+*Signal:* Officials are exploring "soft nationalization" of frontier AI. Clearance rules (foreign citizenship, lifestyle) would collide with a heavily foreign-born research workforce, so the practical constraint is talent, not law.
+
+**[The bad news years of artificial intelligence](https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes)** — *Exponential View*
+*Signal:* Azhar's thesis is that AI's harms move at machine speed while gains move at the pace of institutions. Pair with the OECD finding that daily work use of generative AI is still a very small share of the world, mostly in rich countries.
+*Read:* [Daily Use of AI For Work Is Limited, OECD Survey Finds](https://www.wsj.com/economy/global/daily-use-of-ai-for-work-is-limited-oecd-survey-finds-49941e53?mod=rss_socialeconomyfeed) — *WSJ*
+
+**[Why dim software factories are the way forward](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/)** — *MIT Technology Review*
+*Signal:* Argues for Lexus-style "quality at the source" instead of fix-at-the-end. With agent-written code, the bottleneck moves to specification and verification.
+
+**[SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)** — *TechCrunch*
+*Signal:* Cooling is a physical bottleneck in the AI buildout, and capital is flowing to it. SpaceX building a 64-foot wall around its Colossus data centers over noise suits shows local opposition becoming a real constraint.
+*Read:* [SpaceX is building a 64-foot wall around its data center](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/) — *TechCrunch*
+
+### Cyber
+
+**[Ryanair confirms data breach affecting 500,000 customers](https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Ryanair, Hong Kong's Pricerite (1.3M members) and Wai Yuen Tong (427,000) were all hit in the same week. Separately, at least 17 US states had unemployment-insurance systems knocked offline (Maryland's BEACON among them) and the Labor Department has opened a criminal inquiry. Al Jazeera says Maryland declared a state of emergency, which I could not corroborate. This looks like a campaign, not isolated incidents.
+*Read:* [MD among states hit by cyberattacks on unemployment sites](https://thedailyrecord.com/2026/12/10/maryland-states-cyberattacks-unemployment-sites/) — *The Daily Record*
+
+### Geopolitics — Europe & Russia/Ukraine
+
+**[Trump Announces Ukraine Ceasefire Over Russia's Christmas After Putin Call](https://www.wsj.com/world/europe/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290?mod=rss_worldnews)** — *WSJ*
+*Signal:* Two holiday truces and a prisoner swap of thousands are humanitarian wins, but Putin said yesterday that Russia wants the rest of Donetsk. Treat this as a pause that gives Trump a headline before the G20, not a path to settlement.
+*Read:* [Trump says Putin agrees to 2 holiday ceasefires](https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine) — *SCMP*
+
+**[Europe Is On the Brink of War. Nobody Wants To Admit It.](https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf?mod=rss_worldnews)** — *WSJ*
+*Signal:* WSJ framing, so discount for alarm, but it fits the pattern: a car bomb killed a Ukrainian commander in Kyiv and both sides are stepping up assassinations. Today's Serbian explosives-factory blast (700+ injured, cause not yet known) will be read through the same lens even if it proves an accident.
+*Read:* [Blasts tear through Serbia explosives factory](https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss) — *Al Jazeera*
+
+### Geopolitics — Middle East
+
+**[Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization](https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027?mod=rss_worldnews)** — *WSJ*
+*Signal:* The US is linking civil nuclear cooperation to the Abraham Accords just as Eisenkot takes office and gets a White House invitation. Riyadh is under Houthi fire, so its bargaining position is weaker than it looks.
+*Read:* [Trump invites new Israel PM Eisenkot to White House](https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house) — *SCMP*; [Israeli attacks on Gaza continue on second day of Eisenkot taking power](https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss) — *Al Jazeera*
+
+**[See How the Gulf's Shimmering Skyscrapers Became a Big Point of Vulnerability](https://www.wsj.com/world/middle-east/see-how-the-gulfs-shimmering-skyscrapers-became-a-big-point-of-vulnerability-6150a4cf?mod=rss_worldnews)** — *WSJ*
+*Signal:* Cheap drones and missiles have made the Gulf's prestige assets a liability. That undercuts the region's role as a finance and logistics hub, which matters for the capital that funds AI data centers there.
+
+**[Houthis cut Taiz communications as siege enters 70th day](https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Hezbollah's street standoff with Beirut also continues, so non-state actors are keeping several fronts open at once and Eisenkot's reset has little room to work.
+*Read:* [Hezbollah supporters close Beirut roads overnight before planned march](https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss) — *Al Jazeera*
+
+### US-China, G20 & India
+
+**[Why Europe faces a high-stakes G20 test as Donald Trump hosts leaders in Miami](https://www.scmp.com/news/china/diplomacy/article/3377791/why-europe-faces-high-stakes-g20-test-as-donald-trump-hosts-leaders-in-miami)** — *SCMP*
+*Signal:* Washington has narrowed the agenda to deregulation, energy supply chains and emerging tech. USTR Greer is attacking China and US allies for trade distortion, while SCMP argues both capitals prefer stability. Expect Europe to be squeezed in the middle.
+*Read:* [Why a US-led push against China's trade machine is unlikely at the G20](https://www.scmp.com/economy/global-economy/article/3377753/why-us-led-push-against-chinas-trade-machine-unlikely-g20) — *SCMP*; [US trade chief accuses China, allies of distorting trade](https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit) — *SCMP*
+
+**[China and Britain hold diplomatic and military talks as ties thaw ahead of G20](https://www.scmp.com/news/china/diplomacy/article/3377832/china-and-britain-hold-diplomatic-and-military-talks-ties-thaw-ahead-g20)** — *SCMP*
+*Signal:* Wang Yi offers a "higher level" of ties and defence dialogue resumes. Beijing is peeling US allies away one at a time, helped by US tariffs and by Chinese firms' falling confidence in the EU (72% say it is more politicised). This is Chinese-state framing via SCMP.
+*Read:* [Chinese Companies' Confidence in EU Declines](https://www.wsj.com/world/europe/chinese-companies-confidence-in-eu-declines-business-group-says-ee744796?mod=rss_worldnews) — *WSJ*
+
+**[Why Niger is targeting China's CNPC with sanctions in US$5 billion oil stand-off](https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand)** — *SCMP*
+*Signal:* A junta squeezing China's biggest African oil investor suggests the resource-for-infrastructure model is losing leverage. Kenya picking a US-led consortium for the Mrima Hill rare earths after two Chinese bidders withdrew points the same way.
+*Read:* [Kenya names US-led consortium for Mrima Hill (in SCMP rare earths report)](https://www.scmp.com/news/china/science/article/3377701/geologists-now-believe-chinas-rare-earth-reserves-are-enough-last-thousands-years) — *SCMP*
+
+**[Modi Eyes Key Trade Deals in Global Trip as US Talks Drag On](https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on)** — *Bloomberg*
+*Signal:* India is hedging against a stalled US deal by signing others, and the Canada reset after years of tension fits that. Sikh protesters at the Toronto rally show the diaspora dispute has not gone away.
+*Read:* [Modi's Feted Canada Trip Represents a Dizzying Diplomatic Reset](https://www.wsj.com/world/americas/indian-prime-ministers-feted-canada-trip-represents-a-dizzying-diplomatic-reset-a5bee5f5?mod=rss_worldnews) — *WSJ*
+
+### Platforms, Creator Economy & Marketing
+
+**[It was another banner Black Friday on TikTok Shop. So why do some sellers lose money?](https://www.tubefilter.com/2026/12/11/tiktok-shop-black-friday-cyber-monday-sales-2026/)** — *Tubefilter*
+*Signal:* Shop sales rose 84% year on year, yet many sellers lose money, which points to margin pressure from fees and discounting. Platform GMV is growing faster than seller profit.
+*Read:* [Gen Z is searching for Christmas gifts on TikTok, not Google](https://www.tubefilter.com/2026/12/11/report-gen-z-holiday-shopping-tiktok-google/) — *Tubefilter*
+
+**[Threads gets its own version of Instagram's 'Close Friends'](https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/)** — *TechCrunch*
+*Signal:* A 50-person private circle moves Threads from public broadcast toward private sharing, the direction that shaped Instagram. It is an engagement play, and it reduces what ad targeting can see.
+
+---
+
+### 🔭 Predictions
+
+> 1. **At least one more US state or major consumer company discloses a breach tied to this week's wave before year-end, and Washington frames it as a coordinated campaign** — Ryanair, two Hong Kong firms and 17 states' unemployment systems in one week is too clustered to be coincidence, and it fits the machine-speed-harm thesis in Azhar's piece.
+> 2. **Export controls reach model weights, with a KYC rule for open-weight downloads in force by mid-2027** — quantum, compute access and now weights follow the same escalation path as the 2026-12-11 compute-access item. No trend notes exist in 07_Context/World-Intelligence/ to build on or contradict.
+> 3. **Hikes plus the Middle East shock produce another emerging-market IMF program beyond Pakistan and Senegal by Q1** — a strong dollar, a tightening Fed and war-hit energy costs squeeze importers, and the IMF queue is already visible.
+
+---
+*29 items across 8 topics — covering 2026-12-12 (1 day)*
 
 ## 2026-12-11 — Daily Sweep
 
