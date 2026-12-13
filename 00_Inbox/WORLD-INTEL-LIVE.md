@@ -1,4 +1,4 @@
-Last Digest: 2026-12-12
+Last Digest: 2026-12-13
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -785,3 +785,63 @@ Last Digest: 2026-12-12
 
 ---
 *31 items across 9 topics — covering 2026-12-07.*
+
+## 2026-12-13 — Daily Sweep
+
+### US-China & Geopolitics
+
+**[Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom](https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom)** — *SCMP*
+*Signal:* Xi arrives with Wang Yi, He Lifeng and Cai Qi, a trade-and-politics delegation for a fourth Trump meeting this year, while the White House says to expect no major announcements. Putin attends only by video and Zelenskyy is not invited, so the summit is shaping up as a bilateral US-China venue more than a multilateral one.
+*Read:* [Trump's Big Move in Central Asia](https://www.wsj.com/opinion/trumps-big-move-in-central-asia-386a8389?mod=rss_worldnews) — *WSJ*
+
+**[Behind Xi's Purge of Shanghai Boss: Clashes Over AI Policy](https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?mod=rss_worldnews)** — *WSJ*
+*Signal:* Investigators questioning AI executives in a party-chief probe suggests AI governance is now a factional fault line in Beijing, not only a tech-policy matter. This is a quiet but important signal for how far China will let its AI champions run.
+
+**["Globalism is over," Vance says as US sets tone for hosting G20](https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20)** — *SCMP*
+*Signal:* Vance's line, paired with his warning that unshared prosperity breeds socialism, is the doctrine statement behind tariffs and rare-earth bargaining. It is also an intra-GOP populist pitch ahead of 2028. Note the spin: it is a political framing as much as an economic description.
+*Read:* [Vance Warns of 'Revolution' if GOP Rejects Populism](https://www.wsj.com/articles/vance-warns-of-revolution-if-gop-rejects-populism-07e37327?mod=rss_worldnews) — *WSJ*
+
+↳ Together these suggest: the US is hosting a G20 while declaring globalism over, and Xi is arriving to deal bilaterally. Expect transactional, bloc-by-bloc outcomes rather than communiqués.
+
+**[Belgium's PM quits after failing to break budget deadlock](https://www.scmp.com/news/world/europe/article/3377850/belgiums-pm-quits-after-failing-break-budget-deadlock)** — *SCMP*
+*Signal:* De Wever's resignation after a year of budget gridlock adds to the European fiscal-political strain visible in Italian cost-of-living protests. Rate hikes make deficit arithmetic harder everywhere.
+*Read:* [These Two Women Are Driving Europe's Rightward Shift](https://www.wsj.com/world/europe/these-two-women-are-driving-europes-rightward-shift-da052af5?mod=rss_worldnews) — *WSJ*
+
+### Markets & Macro
+
+**[ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in Finale of 2026](https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026)** — *Bloomberg Economics*
+*Signal:* If London, Frankfurt and Tokyo all hike this week, the Fed's move becomes part of a synchronised G-7 tightening into an energy shock. This is the trend case: global financial conditions tighten together, which raises the odds of EM stress (see the IMF-Pakistan item in the last digest).
+
+**[China Details Fiscal Priorities, Sets Out to Clear Overdue Bills](https://www.bloomberg.com/news/articles/2026-12-13/china-details-fiscal-priorities-sets-out-to-clear-overdue-bills)** — *Bloomberg Economics*
+*Signal:* Letting local special bonds pay overdue corporate bills is a quiet stimulus aimed at private-sector cash flow, not headline spending. It is the opposite policy direction from the G-7.
+
+**[What's the purpose of banning Chinese cars?](https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese)** — *Noahpinion*
+*Signal:* Smith asks whether bans buy time to compete or just delay the shift. It is a useful test of the "globalism is over" doctrine against consumer and industrial outcomes.
+
+### AI & Tech
+
+**[Nvidia's Unwind: When AI Financing Goes into Reverse](https://www.netinterest.co/p/nvidias-unwind)** — *Net Interest (Marc Rubinstein)*
+*Signal:* Vendor and circular financing that propped up AI demand is now reversing. Higher rates make that reversal more painful.
+*Read:* [Why the AI Growth-Boom Scenario Is a Leap of Faith](https://www.bloomberg.com/news/newsletters/2026-12-12/why-the-ai-growth-boom-scenario-is-a-leap-of-faith-new-economy) — *Bloomberg*
+
+**[OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)** — *TechCrunch*
+*Signal:* Missing most November revenue targets is a single, unconfirmed report, so treat it as signal and not trend. It would matter a great deal if confirmed, because it is the demand side of the financing loop above.
+
+↳ Together these suggest: AI financing is weakening on both the supply side (vendor financing) and the demand side (revenue targets) just as rates rise.
+
+**[Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)** — *TechCrunch*
+*Signal:* Former insiders are lobbying for statutory limits because they think self-governance has failed under competitive pressure. A slowing revenue story would strengthen their hand.
+
+**[Exponential View: Six futures for AI; the cost of computing in space](https://www.exponentialview.co/p/ev-614)** — *Exponential View*
+*Signal:* Scenario framing is a useful counterweight to the single-path AI-boom narrative.
+
+---
+
+### 🔭 Predictions
+
+> 1. **The G20 produces a US-China bilateral understanding but no joint communiqué** — Vance's "globalism is over" framing and Putin's remote attendance make multilateral text unlikely.
+> 2. **At least one of the ECB, BOE or BOJ hikes this week, and a major AI-linked credit or financing wobble follows within a month** — synchronised tightening meets reversing vendor financing (07_Context/World-Intelligence has no trend note to build on or contradict).
+> 3. **OpenAI's revenue shortfall is confirmed or partly confirmed before year-end, and it becomes the main argument for AI safety legislation** — the demand-side weakness and insider lobbying reinforce each other.
+
+---
+*13 items across 4 topics — covering 2026-12-13.*
