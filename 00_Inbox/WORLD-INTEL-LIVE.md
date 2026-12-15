@@ -1,4 +1,4 @@
-Last Digest: 2026-12-14
+Last Digest: 2026-12-15
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -121,3 +121,103 @@ Last Digest: 2026-12-14
 
 ---
 *27 items across 5 topics — covering 2026-12-14*
+
+## 2026-12-15 — Daily Sweep
+
+### US-China / G20 Miami
+
+**[China's Economy Sputters Further, Leaving Exports as the Only Plus](https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f?mod=rss_worldnews)** — *WSJ*
+*Signal:* Industrial output slowed, property investment is worsening and home prices fell again despite a support pledge. Trend: demand depends on exports, which feeds the overcapacity fight Brazil and China are fending off at the G20.
+*Read:* [Bloomberg on industrial output](https://www.bloomberg.com/news/articles/2026-12-15/china-s-industrial-output-unexpectedly-slows-as-growth-woes-bite)
+
+**[Trump gives Xi VIP treatment on opening day of divided G20](https://www.scmp.com/news/us/diplomacy/article/3378089/trump-gives-xi-vip-treatment-opening-day-divided-g20-our-takeaways)** — *SCMP*
+*Signal:* Trump is hosting Xi warmly while defending tariffs. SCMP is Beijing-adjacent, so weigh its read of the tone against substance: nothing concrete on trade yet.
+
+**[Burnham seeks to draw era of cold relations with China to an end as he meets Xi](https://www.scmp.com/news/china/diplomacy/article/3378080/burnham-seeks-draw-era-cold-relations-china-end-he-meets-xi)** — *SCMP*
+*Signal:* After Merz and the EU leaders, the UK is the next Western government to open a bilateral channel to Beijing. Signal, but it points to a pattern of hedging against Washington.
+
+↳ Together these suggest: Beijing is trading access for selective Western realignment while its domestic economy weakens, which gives Xi a reason to want deals and Europe leverage to ask for them.
+
+**[Nvidia CEO Jensen Huang skips Trump's Mar-a-Lago G20 dinner amid China export scrutiny](https://www.scmp.com/tech/big-tech/article/3378085/nvidia-ceo-jensen-huang-skips-trumps-mar-lago-g20-dinner-amid-china-export-scrutiny)** — *SCMP*
+*Signal:* Avoiding the room suggests chip export policy is politically toxic for Nvidia right now. Quiet but important: Huang's exposure is both Washington and Beijing.
+
+**[Huawei's surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura](https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura)** — *SCMP*
+*Signal:* Together with Hygon's new DCU-4G chip, domestic substitution is now a production story, not just a policy one. Controls are building a parallel Chinese AI stack.
+*Read:* [Hygon's DCU-4G launch](https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia)
+
+**[U.S. and India Sign Trade Deal, With Tariff Details Still Unclear](https://www.wsj.com/economy/trade/u-s-and-india-sign-trade-deal-with-tariff-details-still-unclear-6c647b45?mod=rss_worldnews)** — *WSJ*
+*Signal:* India plans to buy $500bn of US goods over five years, but its commerce minister calls that an intention, not a pledge. Expect the headline number to be cited by Washington and discounted by Delhi. A rare India-China-adjacent hedge: India is paying for access, not alignment.
+*Read:* [Bloomberg on Goyal's pushback](https://www.bloomberg.com/news/articles/2026-12-15/india-commerce-minister-piyush-goyal-us-purchases-intention-not-pledge)
+
+### Geopolitics
+
+**[Full speech: Putin tells G20 Ukraine war was not an 'invasion'](https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Putin framed sanctions as the cause of "deindustrialisation to Europe". It is a narrative aimed at the Global South and at European industrial anxiety, and a G20 platform gives it reach.
+
+**[Israel strikes Lebanon in first attack under new Eisenkot government](https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The Israeli military says the target was weapons production in eastern Lebanon. Continuity of policy under a new PM, days before the Mar-a-Lago meeting, tells you the reset is about style more than operations.
+
+**[The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran](https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3?mod=rss_worldnews)** — *WSJ*
+*Signal:* Repeat attacks on shipping raise crew, insurance and freight costs. Quiet leverage: the cost shows up in war-risk premiums before it shows up in oil prices.
+
+**[North Korea sets nuclear programme goals, defying calls to denuclearise](https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Pyongyang is resetting its posture and blaming the US, South Korea and Japan, while Seoul pursues its own nuclear-powered submarines. Signal for now, but it adds to the Pacific arms-race pattern.
+
+### Macro & Central Banks
+
+**[UK Jobless Rate Edges Up and Wages Slow Before BOE Decision](https://www.bloomberg.com/news/articles/2026-12-15/uk-jobless-rate-rises-wages-slow-before-boe-rates-decision)** — *Bloomberg*
+*Signal:* Softer labour data raises the odds of a dovish BOE on Thursday, a contrast with the Fed, where markets are pricing more hikes.
+*Read:* [WSJ](https://www.wsj.com/economy/u-k-unemployment-rises-as-boe-mulls-rate-decision-ad49e1f0?mod=rss_socialeconomyfeed)
+
+**[U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes](https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* A flattening curve on hike expectations signals the market doubts that growth can absorb tightening. Watch for inversion as the recession tell.
+
+**[Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves](https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-sells-nearly-half-of-its-gold-reserves-316bca0a?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* The first sale since 1997 raised US$4.65bn from about 36 tonnes. It runs against the central-bank gold-buying trend (the Bank of Korea just bought gold from a domestic refiner), so reserve strategies are diverging.
+
+### AI & Tech
+
+**[Oracle thumbs its nose at AI bears, says it's 'fully funded' through 2030](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)** — *TechCrunch*
+*Signal:* The company says it is funded, yet it burned a record $24.4bn in the quarter and its backlog is far ahead of revenue. Follow the money: the debt market, not demand, is the constraint.
+*Read:* [Microsoft's abandoned GPUs](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/)
+
+**[Cloudflare Announces $8.6 Billion Deal With Unnamed Customer](https://www.theinformation.com/briefings/cloudflare-announces-8-6-billion-deal-unnamed-customer)** — *The Information*
+*Signal:* A seven-year deal, $7.9bn of it for CPU compute, from an unnamed US AI lab. Agent workloads are lifting demand for general compute and edge, not just GPUs.
+
+↳ Together these suggest: AI infrastructure demand is real but unevenly financed. Contract-backed providers like Cloudflare look sturdier than leverage-driven builders, and Microsoft's retreat shows hyperscalers will walk away from capacity.
+
+**[Senators Introduce Bipartisan Bill to Regulate Advanced AI](https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai)** — *The Information*
+*Signal:* Developers would have to give Commerce their cybersecurity-threat information and internal model evaluations. A bipartisan proposal is a signal, not a trend, but pre-deployment disclosure is the direction of travel.
+
+**[Perplexity raises at $35B valuation with participation from Nvidia](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)** — *TechCrunch*
+*Signal:* Nvidia is again funding a customer, a circular-capital pattern. The enterprise pivot is the story.
+*Read:* [Sequoia in talks to move Stripe stakes into a continuation vehicle](https://www.theinformation.com/briefings/sequoia-talks-shift-stripe-stakes-new-continuation-vehicle)
+
+**[Antares Nuclear has raised $935M in less than 5 months](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/)** — *TechCrunch*
+*Signal:* Small modular reactors for the US military are being funded on AI-power-demand logic. Defence procurement is becoming the on-ramp for fission.
+
+### Digital Marketing, Platforms & Creators
+
+**[Dow Jones tests ChatGPT ads to reach new audiences](https://digiday.com/media/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Publishers are now buying audiences inside the chatbot that is taking their search traffic. Structural shift: ChatGPT is becoming an ad channel.
+*Read:* [People Inc.'s Imprint AI-visibility business](https://digiday.com/media/people-inc-is-turning-its-publisher-authority-into-an-ai-visibility-business/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+**[Why Zoom is betting creator partnerships can lift its standing in AI search](https://digiday.com/podcasts/why-zoom-is-betting-creator-partnerships-can-lift-its-standing-in-ai-search/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Brands are paying creators to raise chatbot citations, with metrics beyond clicks. If it works, sponsorship budgets move toward whoever AI systems cite.
+
+↳ Together these suggest: "AI visibility" is becoming a budget line that pulls money from both search ads and influencer deals.
+
+**[Ad Tech Briefing: Ad tech consolidation in 2027 is shaping up to be a buyer's market](https://digiday.com/media/ad-tech-briefing-ad-tech-consolidation-in-2027-is-shaping-up-to-be-a-buyers-market/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Magnite-Yospace and Zeta-Tealium point to margin pressure driving deals. Expect small ad-tech vendors to sell cheaply.
+
+**[TikTok Creator Fund shutdown and YouTube Partner Program threshold changes](https://www.emarketer.com/content/youtube-s-creator-partner-rules-favor-scale-shorts-payouts-stricter)** — *eMarketer (via web search, secondary sources, unverified against official announcements)*
+*Signal:* Reported: TikTok's Creator Fund ends in the US, UK, France and Germany from December 16, and new YouTube partners from February 2027 need 8,000 watch hours or 20m Shorts views. Platforms are moving payouts toward scale and longer formats, which squeezes small creators and raises the value of mid-tier partnerships to brands.
+
+### 🔭 Predictions
+
+> 1. **China's 2027 growth target will be set at or below 4.5% with a stimulus push on consumption** — Property, investment and industry are all slowing, and exports can't carry it while overcapacity pressure grows. No existing trend note in 07_Context/World-Intelligence/ (the folder was empty).
+> 2. **A major AI infrastructure borrower will be forced to restructure financing or cut a data-centre commitment by mid-2027** — Oracle's record cash burn and Microsoft's exit from a contract show the weak link is financing.
+> 3. **Publishers will shift measurable ad budget into chatbot ads in Q1 2027** — Dow Jones's ChatGPT test follows falling search traffic, and AI-visibility products like Imprint are being pitched at CES.
+
+---
+*24 items across 6 topics — covering 2026-12-15*
