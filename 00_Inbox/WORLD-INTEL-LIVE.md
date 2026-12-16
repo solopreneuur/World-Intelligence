@@ -1,4 +1,4 @@
-Last Digest: 2026-12-15
+Last Digest: 2026-12-16
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -221,3 +221,108 @@ Last Digest: 2026-12-15
 
 ---
 *24 items across 6 topics — covering 2026-12-15*
+## 2026-12-16 — Daily Sweep
+
+### US-China / G20 Miami
+
+**[Beijing says Trump offers Xi more chips, affirms Taiwan stance at private dinner](https://www.scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends)** — *SCMP*
+*Signal:* Xi and Trump agreed on "chip cooperation" over a 2.5-hour dinner, and Trump signalled more export latitude. The source is Chinese state media, so the readout is Beijing's framing and nothing is binding. The leverage is in the export-licence pen, not the summit. Chips are now a bargaining chip rather than a security line.
+*Read:* WSJ, "As Trump and Xi Draw Closer, the U.S. and China Are Drifting Farther Apart" (2026-12-16)
+
+**[The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips](https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d)** — *WSJ*
+*Signal:* New research shows PLA orders for US hardware despite export controls. This is the counter-narrative to the dinner: it strengthens congressional hawks. Related: Nvidia paused shipments of four export-compliant chips to China, and the Megaspeed smuggling case continues.
+
+↳ Together these suggest: Executive-branch warmth toward Beijing on chips is running into a Congress, an intelligence community (Huang's classified testimony) and Nvidia's own caution that all point the other way. Expect policy whiplash rather than a settled regime.
+
+**[Nvidia halts China shipment of export-compliant AI chips](https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips)** — *The Information*
+*Signal:* Nvidia is pausing sales it is legally allowed to make, which signals political risk now outweighs licence risk. The revenue hit is China-specific, and the pause was announced the day before the dinner.
+
+**[China's holdings of US Treasuries hit 18-year low](https://www.scmp.com/economy/economic-indicators/article/3378234/chinas-holdings-us-treasuries-hit-18-year-low-amid-american-debt-concerns)** — *SCMP*
+*Signal:* Fifth straight monthly decline. This is slow, quiet de-dollarisation of reserves. Paired with record-low Chinese 10-year yields and BofA's renewed "China recession" warning, Beijing is both selling the US and hoarding domestic safety.
+
+### Geopolitics
+
+**[Miami's G-20 Was Big on Glamour, Low on Cooperation](https://www.wsj.com/economy/global/g20-summit-2026-global-relationships-631b950b)** — *WSJ*
+*Signal:* The "Doral Declaration" went through without Brazil, with China endorsing it anyway. Lula brushed that off, and Canada, Mexico and Brazil are exploring closer ties to hedge against Washington. Trend: middle powers are hedging, and the G20 is being used for bilateral deals, such as an interim US-India trade pact, rather than multilateral ones.
+*Read:* [SCMP on the Global South being sidelined](https://www.scmp.com/week-asia/economics/article/3378332/global-south-voice-fades-g20-summit-us-focus-energy-trade)
+
+**[Trump Defends Putin Relationship as G-20 Summit Ends](https://www.wsj.com/politics/policy/trump-holds-press-conference-as-g-20-summit-wraps-up-042c5cda)** — *WSJ*
+*Signal:* Vance, Rubio, Musk and Witkoff socialised with Lavrov while Europe shuns him. WSJ's opinion pages are hostile and Lavrov is naturally upbeat, so triangulate: the optics are real, the policy shift is unproven. Meanwhile Russia struck Ukraine during a 3,000-prisoner swap with talks stalled.
+
+**[UK accuses Russia of cyberattack on energy](https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy)** — *Al Jazeera*
+*Signal:* Burnham promises a "robust" response. Hybrid warfare against infrastructure is escalating while diplomacy normalises at the top.
+
+### AI & Cyber
+
+**[A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)** — *TechCrunch*
+*Signal:* A self-replicating attack modifies the configuration files agents read at session start. This is the first worm-like attack aimed at the agent layer. Quiet but important: agent config files are the new trusted-input attack surface.
+*Read:* [Krebs: AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+
+**[Allstate admits tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)** — *TechCrunch*
+*Signal:* Together with the MetLife breach, the Australian corporate attacks, Mercor's second hack and Burnham warning AI attacks could block cash withdrawals, this is a trend: AI-assisted offence is hitting finance and insurance. Aon expects cyber premiums to rise, so insurers will push security costs onto buyers.
+
+↳ Together these suggest: Cyber risk is becoming a financial-stability and insurance-pricing problem, with governments (UK, Australia) now framing it as a systemic threat.
+
+**[Argentina's Milei rejects AI regulation at G20, backs Trump's stance](https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20)** — *Al Jazeera*
+*Signal:* The US-led bloc is anti-regulation, while Xi offered a joint AI governance research centre. China gets to play the responsible steward. Note that OpenAI simultaneously proposed a new federal AI safety agency, so industry is trying to shape the regulator before one arrives.
+*Read:* SCMP, "Xi Jinping offers to work with other G20 countries to improve global AI safeguards" (2026-12-15)
+
+**[We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/)** — *Hacker News*
+*Signal:* Open-weight advocacy is mobilising as the federal-agency idea gains ground. Interconnects reports steady growth in local model adoption through 2026, so the constituency is real. Open weights are the key regulatory fault line to watch.
+
+**[Fireworks nears $32B valuation](https://www.theinformation.com/briefings/exclusive-fireworks-nears-32-billion-valuation-round-led-atreides-valor)** — *The Information*
+*Signal:* Capital is flowing to inference infrastructure for open models. Exa doubling monthly revenue says the same: agents create demand for tooling. Counter-signal: Nvidia's plan to rent chips would cut near-term cash and raise depreciation, and "AI was cheap until we couldn't work without it" captures the pricing power shift.
+
+### Tech & Platforms
+
+**[UK's CMA orders WhatsApp to allow other AI agents](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents/)** — *TechCrunch*
+*Signal:* The first interim regulatory intervention against a messaging platform acting as an AI distribution gatekeeper. Meta had blocked the Instinct assistant while launching its own Muse app in India. Platform control of agent access is the new antitrust battleground.
+
+**[YouTube's latest ecom move: instant-buy product cards next to ads](https://www.tubefilter.com/2026/12/15/youtube-ads-universal-commerce-protocol-buying-from-videos/)** — *Tubefilter*
+*Signal:* YouTube is shortening the path from view to purchase. Also relevant: Google AI referrals are citing more small creators, which is a quiet shift in discovery that could redirect creator traffic.
+
+**TikTok's China ties back in the spotlight** — *The Information*
+*Signal:* The TikTok US chief security officer was grilled by Congress, and lawmakers question independence from ByteDance a year after the joint venture. The "resolved" TikTok deal remains politically open.
+
+**[Tesla wins EU approval for assisted driving rollout](https://www.wsj.com/business/autos/european-union-votes-to-approve-teslas-assisted-driving-software-17c47da0)** — *WSJ*
+*Signal:* The EU vote lets Tesla sell FSD (Supervised) subscriptions in 27 states, a key milestone for its subscription thesis and Musk's pay targets. Europe is less restrictive than expected.
+
+### Global Macro
+
+**[Europe Falters as Asia Prospers, Business Surveys Show](https://www.wsj.com/economy/global/europe-falters-as-asia-prospers-business-surveys-show-b7bf1176)** — *WSJ*
+*Signal:* The eurozone PMI unexpectedly eased, with France in its worst slump since May on election uncertainty ahead of the spring presidential vote. Germany is soft but optimistic. UK firms are expanding at the weakest pace in six months. Asia is lifted by AI investment: Japan's exports have risen for 15 straight months. Energy costs are the common drag, tied to the Middle East war.
+*Read:* [Bloomberg: Eurozone activity slows](https://www.bloomberg.com/news/articles/2026-12-16/eurozone-business-activity-slows-as-top-economies-disappoint)
+
+**[UK inflation holds steady as BOE decides](https://www.wsj.com/world/uk/u-k-inflation-holds-steady-raising-chances-of-boe-rate-hold-c09e11b3)** — *WSJ*
+*Signal:* Weak data complicates the case for a hike. Burnham's slow follow-through is also testing bond markets. Sweden's Riksbank held and dialled back an early-2027 hike, so the hiking cycle is being questioned elsewhere in Europe.
+
+**[Bank Indonesia tightens again as Fed rates, dollar pressure rupiah](https://www.wsj.com/economy/central-banking/bank-indonesia-tightens-again-as-fed-rates-dollar-pressure-rupiah-f5c5b728)** — *WSJ*
+*Signal:* A fifth hike this year, and more are signalled. With NY Fed's Williams saying more tightening will likely be appropriate in 2027, the Fed is the global price-setter. Japan's yen below 162 per dollar is near the level that triggered joint intervention. A hawkish Fed plus a strong dollar means pressure on emerging markets and Japan, which is a classic setup for intervention.
+*Read:* [Al Jazeera on the yen](https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide)
+
+**[Why India's new US trade deal is sparking warnings of a 'one-sided' bargain](https://www.scmp.com/week-asia/politics/article/3378182/why-indias-new-us-trade-deal-sparking-warnings-one-sided-bargain)** — *SCMP*
+*Signal:* An interim pact targets $500B in trade by 2030, while Modi is in Brussels to finalise an EU-India deal after talks that began in 2007. India is hedging across blocs. Indonesia's US tariff dropped to 18%, so tariff terms are now bilateral and graded by alignment.
+
+↳ Together these suggest: Trade is reorganising around bilateral deals, which fits the G20 pattern of middle powers hedging.
+
+### Business / Finance / Startups
+
+**[Sequoia raises massive new Stripe-only fund valuing Stripe at $159B](https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/)** — *TechCrunch*
+*Signal:* There is no IPO in sight, and private-market liquidity is being built through continuation-style funds instead. Capital is concentrating in a few winners. Three ex-Sequoia partners raised $335M for Indian founders, and Halter hit $5.3B, both consistent with the barbell.
+
+### Marketing & Creator Economy
+
+**[Why Dentsu's iProspect sees PMPs taking 70% of programmatic spend for some clients](https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/)** — *Digiday*
+*Signal:* Programmatic spend is moving to curated private marketplaces, away from the open exchange. That is a structural shift in ad-tech margins and supply-path control.
+*Read:* [Digiday: Brands pay more for creator-led ads](https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/)
+
+---
+
+### 🔭 Predictions
+
+> 1. **Nvidia's China licence regime will be formalised as a transactional, revenue-share-style deal within a quarter** — the dinner signals, the shipment pause and congressional resistance mean Trump will trade chips for concessions while Congress tries to constrain it. No existing trend note covers this.
+> 2. **A major AI-agent supply-chain or config-file worm will force at least one large insurer to exclude or reprice AI-agent cyber coverage by Q2 2027** — the agent-layer attack, Allstate and MetLife, and Aon's premium warning all point the same way.
+> 3. **Yen intervention by Japan, likely joint with the US, will happen before the BOJ's next hike** — the yen is at 162, near the previous trigger, and a hawkish Fed keeps the dollar bid.
+
+---
+*22 items across 7 topics — covering 2026-12-16*
