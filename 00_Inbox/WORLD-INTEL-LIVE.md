@@ -1,4 +1,4 @@
-Last Digest: 2026-12-16
+Last Digest: 2026-12-17
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -326,3 +326,77 @@ Last Digest: 2026-12-16
 
 ---
 *22 items across 7 topics — covering 2026-12-16*
+
+## 2026-12-17 — Daily Sweep
+
+### Geopolitics / Middle East
+
+**[Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats](https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b)** — *WSJ*
+*Signal:* The Iran war has moved from targeting energy assets to attacking all shipping, yet US-backed oil flows continue. Insurance and freight rates, not barrels, are now the transmission channel into the inflation that is driving central banks. Canada also attributed a shooting at the US consulate to Iranian tradecraft, so the conflict is reaching Western homeland security.
+*Read:* [WSJ: Canada says consulate shooting bears 'hallmarks of Iranian tradecraft'](https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9)
+
+**[US House rejects $1.15 trillion defence bill for third time](https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time)** — *Al Jazeera*
+*Signal:* A row over funding the US-Iran war could block the NDAA for the first time in 65 years. The bill also carries the chip-export tightening that WSJ's editorial board backs, so the war and the China-AI fight are tied together in one must-pass vehicle. Quiet but important: it is a rare point where Congress actually constrains the executive.
+
+**[Strike on UN peacekeepers: Why are Israeli troops in Syria?](https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria)** — *Al Jazeera*
+*Signal:* Four peacekeepers were killed and Nepal is demanding a probe. Israeli forces hold positions inside the 1974 UNDOF buffer zone, so the Golan arrangement has effectively lapsed. This is Al Jazeera's framing, and Israel's account of the incident has not been triangulated.
+
+### US-China / AI Chips
+
+**[Missed Warnings and Lax Oversight Put Lutnick in the Hot Seat](https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db)** — *WSJ*
+*Signal:* Lutnick testifies today on Nvidia export enforcement. After yesterday's Trump-Xi "chip cooperation" dinner, Congress is trying to hold the line against executive trade-offs. $200M of stolen Nvidia chips recovered after a California freeway chase shows a grey market worth physically stealing.
+*Read:* [Al Jazeera: Why is Lutnick testifying?](https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports)
+
+**[Beijing confirms further extension of US-China trade truce](https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce)** — *SCMP*
+*Signal:* The truce is rolled over rather than resolved, which is a pattern. Beijing gets stability while chip policy remains the bargaining chip. The source is Chinese media, so this is Beijing's framing.
+
+↳ Together these suggest: Detente at the leader level is coexisting with a hardening Congress, and chip controls are the contested variable.
+
+### Global Macro / Central Banks
+
+**[ECB Will Hike Again to Tame Iran War Inflation: Decision Guide](https://www.bloomberg.com/news/articles/2026-12-17/ecb-interest-rates-iran-war-inflation-decision-guide)** — *Bloomberg*
+*Signal:* A third hike this year, while Germany's outlook dims and Germany plans record €596B of 2027 debt issuance. Tightening into weak growth, with record sovereign supply, is a stagflation-lite squeeze on Europe. Taiwan (first hike in two years), the Philippines (fifth), Norway (hawkish hold) and Swiss inflation forecasts point the same way; Sweden and the UK are the dissenters.
+*Read:* [Bloomberg: Germany plans record €596B debt issuance](https://www.bloomberg.com/news/articles/2026-12-17/germany-plans-record-596-billion-in-debt-issuance-next-year)
+
+**[Japan Said to Expect About ¥40 Trillion of New Bonds in FY27](https://www.bloomberg.com/news/articles/2026-12-17/japan-said-to-expect-around-40-trillion-yen-of-new-bonds-in-fy27)** — *Bloomberg*
+*Signal:* Heavy JGB supply with the yen near 162 raises the odds that fiscal and currency stress converge. Germany and Japan are both issuing at records, so global term premia face a supply shock.
+
+**[India, EU Sign Landmark Trade Agreement](https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video)** — *Bloomberg*
+*Signal:* This follows India's US interim deal, so India is hedging across blocs. Middle-power bilateralism is replacing multilateral trade rules.
+
+### AI / Tech
+
+**[Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)** — *TechCrunch*
+*Signal:* Sworn statements, rather than blog posts, move this into legal territory. Four state attorneys general say they can use negligence and public-nuisance law against dangerous frontier AI without waiting for new legislation, and House Democrats released an "AI Bill of Rights". Regulation is arriving through courts and states first.
+*Read:* [TechCrunch: State AGs say they don't need new laws](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/)
+
+**[Google launches Titanium, its first dedicated frontier cyber model](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)** — *TechCrunch*
+*Signal:* Cyber-specialised frontier models are becoming a product category, with offence and defence advantages both in play. The HN thread worrying about a Christmas attack surge, the SCMP report on AI-supercharged attacks in Asia, and a Linux privilege escalation affecting every kernel since 4.20 all fit. The security-cost curve is steepening.
+*Read:* [SCMP: Cyberattacks surge across Asia as AI supercharges hacks](https://www.scmp.com/week-asia/politics/article/3378395/cyberattacks-surge-across-asia-ai-supercharges-hacks)
+
+**[Anthropic's Rally and OpenAI's IPO Timing](https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing)** — *The Information*
+*Signal:* Anthropic's stock is up 60% in three weeks while Nvidia has slumped, which suggests capital is rotating from chips toward model labs. Anthropic is also backstopping TeraWulf bond interest, and Apollo and Goldman are building a financing structure for $500B of Nvidia chip purchases. AI capex is now financed through credit engineering, which is a fragility to watch.
+*Read:* [The Information: Apollo, Goldman craft novel structure](https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work)
+
+**[Meta to Roll Out AI Token Budgets in January to Rein In Costs](https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs)** — *The Information*
+*Signal:* Even the best-capitalised buyer is rationing inference internally. This is a first sign that AI cost discipline is becoming an enterprise practice, which matters for lab revenue growth.
+
+### Marketing & Creator Economy
+
+**[Dentsu is automating YouTube campaign set-up to lay the groundwork for agentic buying](https://digiday.com/media-buying/dentsu-is-automating-youtube-campaign-set-up-to-lay-the-groundwork-for-agentic-buying/)** — *Digiday*
+*Signal:* Holdco media buying is being automated on platform rails, which squeezes agency margins and strengthens Google's control of the buy. Together with yesterday's PMP shift, supply-path power is consolidating.
+*Read:* [Digiday: Google Zero, AI licensing, consolidation, 2026 in review](https://digiday.com/media/media-briefing-google-zero-ai-licensing-consolidation-2026-in-review/)
+
+**[Meta is putting more pressure on YouTube and TikTok to adopt its "new standards for teens"](https://www.tubefilter.com/2026/12/16/meta-teen-safety-settlement-youtube-tiktok/)** — *Tubefilter*
+*Signal:* Meta's $18B state AG settlement is being turned into an industry standard, which raises compliance costs for rivals. Teen reach and ad targeting rules will be set through settlements, not statutes.
+
+---
+
+### 🔭 Predictions
+
+> 1. **The NDAA will pass only after a chip-export amendment is attached, and the Commerce Department will be forced to adopt licence-audit rules by Q1 2027** — the House has rejected the bill three times and Lutnick is under fire, so Congress is using the must-pass vehicle to constrain Trump's chip diplomacy (builds on yesterday's Nvidia-China prediction).
+> 2. **At least one AI lab will face a state-AG negligence or public-nuisance action over frontier-model safety by mid-2027** — sworn researcher statements and the AGs' stated willingness make the legal route the first real regulation.
+> 3. **A euro-area sovereign or Japan's JGB market will see a disorderly auction or spread spike in H1 2027** — record German and Japanese issuance meets ECB tightening and a 162 yen.
+
+---
+*15 items across 6 topics, covering 2026-12-17*
