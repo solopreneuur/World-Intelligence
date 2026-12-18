@@ -1,4 +1,4 @@
-Last Digest: 2026-12-17
+Last Digest: 2026-12-18
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -400,3 +400,97 @@ Last Digest: 2026-12-17
 
 ---
 *15 items across 6 topics, covering 2026-12-17*
+
+## 2026-12-18 — Daily Sweep
+
+### Geopolitics / Middle East & Russia
+
+**[Ukraine strikes key bridge that connects Russia with Crimea](https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Kerch is hit again while Russia claims 341 drones intercepted overnight. Repeated logistics strikes on Crimea's land link are a trend, not a one-off: Ukraine is competing on Russia's supply lines rather than on territory.
+
+**[A Gas Crisis Is Keeping Schools Closed and Turning Lights Out in Iran](https://www.wsj.com/world/middle-east/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran-94d11ddd?mod=rss_worldnews)** — *WSJ*
+*Signal:* The delayed effect of Israel's early strike on a major gas field is now a winter domestic-stability problem for Tehran. Quiet but important: it raises the regime's incentive either to escalate externally or to accept the Qatar-brokered talks.
+*Read:* [Qatar continuing mediation between US and Iran](https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says) (Al Jazeera)
+
+**[Right-wing pro-Netanyahu protests turn violent; Israel arrests 11](https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Follows the Netanyahu call for street protests against the new Eisenkot coalition. The government blames the former PM for the violence, while his camp will call it repression. Treat both framings as partisan. The structural question is whether the new coalition can hold long enough to move the stalled Gaza plan (Lieberman is meeting the Board of Peace).
+
+**[UN envoys demand accountability over Israeli killing of peacekeepers](https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Four Nepalese peacekeepers died in an errant Israeli artillery strike in Syria. WSJ reports the Syria buffer zone is now questioned even inside Israel, which makes this a test of the new government's posture.
+*Read:* [WSJ on the buffer-zone debate](https://www.wsj.com/world/middle-east/israel-debates-its-position-in-syria-after-errant-strike-kills-u-n-troops-a85934ff?mod=rss_worldnews)
+
+**[Why U.S. Allies Want Nuclear-Powered Subs](https://www.wsj.com/world/asia/why-u-s-allies-want-nuclear-powered-subs-c6a1ce11?mod=rss_worldnews)** — *WSJ*
+*Signal:* Japan joins the nuclear-sub aspirants, and North Korea is already denouncing it as building a "war state". Trend: Asia-Pacific deterrence is moving toward long-range, hard-to-detect platforms, a slow arms race that Beijing and Pyongyang will cite as justification.
+*Read:* [North Korea blasts Japan](https://www.scmp.com/news/asia/east-asia/article/3378626/north-korea-blasts-japans-conspiratorial-way-build-nuclear-submarines) (SCMP)
+
+### US-China / AI Chips
+
+**[Rift erupts in Washington over decision to spare China's DeepSeek, CXMT from blacklist](https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist)** — *SCMP*
+*Signal:* Lutnick told the Senate that the trade team blocked listing DeepSeek and CXMT during last year's talks. Export controls were traded as a bargaining chip, which is what bipartisan senators object to. He also floated requiring software to "brick" smuggled chips.
+*Read:* [Lutnick stands by Jensen Huang](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/) (TechCrunch)
+
+**[US State Department rejects Beijing account of Trump's Taiwan remarks as 'inaccurate'](https://www.scmp.com/news/china/diplomacy/article/3378546/us-state-department-rejects-beijing-account-trumps-taiwan-remarks-inaccurate)** — *SCMP*
+*Signal:* Nearly 48 hours after the Xi-Trump private dinner in Miami, the two sides are already disputing what was said on Taiwan. Each side is spinning the readout for its domestic audience. Watch for what Trump himself says (I could not fetch the full article, so the detail is from the summary only).
+
+↳ Together these suggest: Washington is split between using export controls as leverage and using them as a security wall, while Beijing's AI buyers are already trimming memory-chip orders (The Information). The G20 détente is fragile and rests on contested readouts.
+
+**[Beijing wants to exclude some investment from EU rules targeting foreign subsidies](https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source)** — *SCMP*
+*Signal:* China is asking the EU to narrow the foreign-subsidies tool in the current round of trade talks. That would make Chinese factories in Europe easier to build. BYD is also in a UK court over a JLR-linked sales ban on its Ti7 SUV. Chinese EV market access is being fought over in courts and rulebooks, not tariffs.
+
+### Global Macro / Central Banks
+
+**[BOJ Hikes Rate to Highest Since 1995, Signals More Coming](https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989)** — *Bloomberg*
+*Signal:* The policy rate goes to 1.5%, the third hike of 2026, with more signalled. The yen is weak and the Fed hawkish, so Japan is tightening into a headwind. A rising JGB yield pulls Japanese money home from global bonds, which is a quiet channel for higher yields elsewhere.
+*Read:* [Al Jazeera](https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss)
+
+**[ECB's Moulin Says Rates Are Still Very Moderate Despite Hike](https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-moulin-says-rates-are-still-very-moderate-despite-hike)** — *Bloomberg*
+*Signal:* ECB officials (Moulin, Kaasik) are hinting at more tightening because the Middle East conflict is worsening inflation. Meanwhile, German consumer confidence is at an eight-month low and the Bank of France cut its growth forecast. This is stagflation-lite: tightening into weakening demand. Also, de Cos leaves the BIS for the ECB presidency in February.
+
+**[John Williams' possible departure would let Warsh shape the New York Fed succession](https://www.wsj.com/economy/central-banking/ambiguous-retirement-rule-clouds-new-york-fed-chiefs-future-08c4c39e?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* The New York Fed president is the Fed's market-facing voice. A year-early vacancy gives Chair Warsh an early chance to place a loyalist. Institutional change at the Fed rarely makes headlines but sets the next cycle.
+
+**[More people leave US than arrive for first time in 72 years](https://www.scmp.com/news/world/united-states-canada/article/3378555/more-people-leave-us-arrive-first-time-72-years-amid-immigration-crackdown)** — *SCMP*
+*Signal:* US population growth is the slowest on record, with Texas at its slowest since 1988 (Bloomberg). Structural: a smaller labour inflow limits growth capacity and housing demand, and it keeps wage pressure up alongside sticky inflation.
+
+### AI / Tech
+
+**[Alibaba's AI revenue run-rate tops $4.5 billion](https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion)** — *The Information*
+*Signal:* Annualized AI ARR passed 30B yuan three months ahead of target, driven by a video model (HappyWan). Chinese AI is monetising even as US chips are cut off. Compare with the AI-bubble worry in SCMP's 2027 outlook.
+*Read:* [SCMP](https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target)
+
+**[How Anthropic is Eating IT Services and Niche AI Apps](https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps)** — *The Information*
+*Signal:* Zip procurement data shows corporate AI budgets taking spend from services and niche apps. Software incumbents are squeezing Glean-style AI search startups at the same time. Value is concentrating in model providers and the largest suites, which is bad for thin application layers.
+
+**[The shocking methane math of the data center development boom](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/)** — *MIT Technology Review*
+*Signal:* Some of the biggest tech firms are relying on gas engines for AI power, which raises methane emissions. Compute demand is outrunning grid supply, so climate targets lose to speed.
+
+**[Mistral takes aim at China's open AI dominance with two new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)** — *TechCrunch*
+*Signal:* Open-weight models from Europe rival Chinese ones on efficiency. Open-weight leadership is a geopolitical contest, and Thinking Machines' limited preview of its real-time model shows the frontier is also moving toward interaction, not just scale.
+
+**[Can AI Break the Locks Protecting Your Data?](https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss)** — *Al Jazeera*
+*Signal:* AI labs say they have found weaknesses in some internet cryptography. Quiet but important if confirmed. North Korean hackers took a record $8B in crypto this year (SCMP), so AI-assisted offence is rising faster than defence.
+
+### Platforms, Creators & Marketing
+
+**[The EU just fined TikTok $2 billion](https://www.tubefilter.com/2026/12/17/european-commission-tiktok-two-billion-dollar-fine/)** — *Tubefilter*
+*Signal:* A fine over "addictive design" would be the first major DSA penalty aimed at core engagement mechanics such as infinite scroll. TikTok calls it "political". Caveat: my web search found only the February preliminary findings and no confirmation of the amount, so the figure rests on Tubefilter and Venture Daily Digest. Every recommender-driven platform now carries design-level legal risk in Europe.
+
+**[As sponsored post rates rose in 2026, the biggest creators got the biggest raises](https://www.tubefilter.com/2026/12/17/sponsored-post-rates-influencer-marketing-upfluence/)** — *Tubefilter*
+*Signal:* Brand budgets are concentrating in top-tier creators, so mid-tier creators lose negotiating power. Fox Creator Studios is also turning brands into show "co-stars" (Tubefilter), which moves the sponsorship budget into studio-style deals.
+
+**[New York City Council passes Delivery Protection Act](https://www.theinformation.com/briefings/new-york-city-council-passes-law-regulating-amazon-deliveries)** — *The Information*
+*Signal:* The law restricts how Amazon uses subcontracted delivery firms, and Jassy has warned of consequences. Local labour rules on gig logistics could spread to other cities.
+
+**[FIFA confirms Netflix wins US rights for 2030, 2034 World Cups](https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Netflix beat Fox in a bidding war, so streamers now take the biggest live-rights tier from broadcasters. That is a structural ad-market and attention shift despite the sports subject.
+
+---
+
+### 🔭 Predictions
+
+> 1. **The Senate will attach a hard export-control audit or "kill-switch" chip provision to a must-pass bill by Q1 2027** — Lutnick's admission that DeepSeek and CXMT were spared as a bargaining chip, plus bipartisan anger, builds on yesterday's NDAA-amendment call. No trend note in 07_Context/World-Intelligence/ yet (the folder is empty).
+> 2. **At least one more large platform will receive an EU design-level (not content-level) DSA penalty by end of 2027** — the TikTok decision, if confirmed, sets the template for Meta and YouTube, and US-EU friction will rise as a result.
+> 3. **The BOJ's next hike will arrive before mid-2027 and trigger a global bond-yield spike** — the yen is weak, the ECB is tightening and Japanese inflation is sticky, which extends yesterday's JGB-stress prediction.
+
+---
+*21 items across 5 topics — covering 2026-12-18*
