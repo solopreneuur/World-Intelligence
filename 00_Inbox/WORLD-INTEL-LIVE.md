@@ -1,4 +1,4 @@
-Last Digest: 2026-12-18
+Last Digest: 2026-12-19
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -494,3 +494,114 @@ Last Digest: 2026-12-18
 
 ---
 *21 items across 5 topics — covering 2026-12-18*
+## 2026-12-19 — Daily Sweep
+
+### Global Macro / Central Banks
+
+**[ECB, BOJ Deliver Yearend Interest-Rate Hikes](https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes)** — *Bloomberg Economics*
+*Signal:* The ECB and BOJ hiking a week after the Fed means the three big central banks are tightening in sync into 2027, an inflation-persistence story rather than a one-off. The cost lands on the most indebted sovereigns and on rate-sensitive sectors such as housing.
+*Read:* [Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up](https://www.bloomberg.com/news/articles/2026-12-18/central-banks-end-2026-treading-carefully-as-2027-risks-stack-up)
+
+**[Russia's Central Bank Warns of Rate Rises in 2027](https://www.wsj.com/pro/central-banking/russias-central-bank-warns-of-rate-rises-in-2027-e4788d6f?mod=rss_worldnews)** — *WSJ*
+*Signal:* Moscow is holding at a high rate and signalling more, which suggests war-economy overheating is still unresolved. Colombia's surprise hike to 12.5% fits the same pattern of sticky inflation outside the G7.
+
+**[Merz Is Piling Debt Onto World's Last Big Top-Rated Sovereign](https://www.bloomberg.com/news/articles/2026-12-19/merz-is-piling-debt-onto-world-s-last-big-top-rated-sovereign)** — *Bloomberg Economics*
+*Signal:* Germany's AAA rating is the last big one standing, and rising rates make it more expensive to defend. Berlin's fiscal expansion is partly a defence and industrial bet, and it competes with France's austerity budget for bond-market confidence.
+
+**[France's Government Survives No-Confidence Votes, Clearing Path for Budget](https://www.wsj.com/world/europe/frances-government-survives-no-confidence-votes-clearing-path-for-budget-5bbe2f22?mod=rss_worldnews)** — *WSJ*
+*Signal:* Le Pen's party let the government survive, so the €47bn of cuts and tax rises passes. That is tactical positioning ahead of the presidential race, and the cuts feed the street pressure behind today's 70,000-police deployment.
+*Read:* [France deploys 70,000 police](https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots)
+
+↳ Together these suggest: Europe's two biggest economies are choosing opposite fiscal paths (Germany borrowing, France cutting) as the ECB tightens. Watch the Bund-OAT spread in 2027 as the real verdict.
+
+### US Macro / Fed
+
+**[Trump says he would "like to" fire Fed governor Lisa Cook](https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed)** — *WSJ Economy*
+*Signal:* A White House committee hearing on mortgage-fraud allegations is building a process to justify removal. If that sticks, the Fed's independence premium erodes just as it is tightening.
+*Read:* [Atlanta Fed candidate drops out, bank may lose 2027 rate vote](https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote)
+
+**[CBO boosts U.S. growth forecast on consumer spending and AI build-out](https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_socialeconomyfeed)** — *WSJ Economy*
+*Signal:* Growth is leaning on AI capex, so the economy is more exposed to an AI-sentiment reversal. Micron's soft outlook this week is a small early crack in that story.
+
+### Geopolitics / US-China
+
+**[Trump ties future of US troops in South Korea to trade deficit](https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit)** — *SCMP*
+*Signal:* Troop presence is now openly a trade bargaining chip, which pushes allies toward hedging. That fits WSJ's reporting that Japan and others want nuclear-powered subs as their own deterrent.
+*Read:* [Why U.S. Allies Want Nuclear-Powered Subs](https://www.wsj.com/world/asia/why-u-s-allies-want-nuclear-powered-subs-c6a1ce11?mod=rss_worldnews)
+
+**[US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys](https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys)** — *SCMP*
+*Signal:* China hawkishness is one of the few durable bipartisan positions in Washington. Yet the NDAA is stalled over the Iran war, which puts the chip-curb provisions at risk, so the executive-branch exports blacklist (Megaspeed unit) is carrying the weight.
+*Read:* [US defence bill stalls over Iran war](https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy)
+
+**[Trump administration blacklists Megaspeed unit amid Nvidia scandal](https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit)** — *SCMP*
+*Signal:* Enforcement is shifting from chip makers to third-country cloud intermediaries. Second-order effect: Qatar's Ooredoo has already paused an Indonesian data-center deal over the new restrictions.
+*Read:* [How New U.S. Chip Restrictions Stalled a Qatari Firm's Data Center Deal](https://www.theinformation.com/articles/new-u-s-chip-restrictions-stalled-qatari-firms-data-center-deal-talks)
+
+**[China issues first rules for joint military training with foreign forces](https://www.scmp.com/news/china/military/article/3378715/china-issues-first-rules-joint-military-training-foreign-forces)** — *SCMP*
+*Signal:* Codifying joint-training rules is quiet institution-building for a network of military partners, a counter to US alliance-building. Pair it with Beijing's governance-research funding in Africa as soft-power infrastructure.
+
+**[Japan overhauls defence strategy a year early](https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china)** — *SCMP*
+*Signal:* Accelerated Japanese rearmament plus US transactionalism is the structural story in East Asia. Expect more regional spending and a more security-driven Japan-China relationship.
+
+**[Why Turkey and Central Asia are joining a US-backed route around Russia and Iran](https://www.scmp.com/week-asia/politics/article/3378694/why-turkey-and-central-asia-are-joining-us-backed-route-around-russia-and-iran)** — *SCMP*
+*Signal:* The South Caucasus corridor is a quiet but important shift in Eurasian trade routes. It is a rare case of the US building infrastructure rather than imposing sanctions, and it comes as Iran's Hormuz attacks make Gulf logistics costly.
+
+### Middle East / Iran War
+
+**[Israel launches large-scale military operation in occupied West Bank](https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss)** — *Al Jazeera*
+*Signal:* About 50 checkpoints were closed, with "unspecified security threats" given as the reason, so the framing comes only from the Israeli side. The $6bn US arms sale approved without Congress points to Washington's continued backing and to Democrats' growing resistance.
+*Read:* [White House accused of bypassing Congress on $6bn arms sale](https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss)
+
+**[Dubai goes to extremes to get Christmas trees and turkeys in wartime](https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=rss_worldnews)** — *WSJ*
+*Signal:* The festive framing hides the real point: Iranian pressure on the Strait of Hormuz is raising Gulf logistics costs, and it is already visible in airfares (Hong Kong travellers are rerouting holiday plans).
+
+### Western Hemisphere / Rule of Law
+
+**[U.S. sending Marines to Guantanamo as Trump hangs military threat over Havana](https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd?mod=rss_worldnews)** — *WSJ*
+*Signal:* Signalling-by-exercise toward Cuba is deliberate ambiguity. The same day, a US judge barred use of Guantanamo to hold immigrants, which limits one of the administration's detention options.
+*Read:* [US judge bars use of Guantanamo for immigrant detention](https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss)
+
+### AI
+
+**[Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)** — *TechCrunch*
+*Signal:* The gap between safety rhetoric and capital-market incentives is the central tension in AI governance. Trillion-dollar revenue projections make any voluntary slowdown costly.
+
+**[Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)** — *TechCrunch*
+*Signal:* CISOs report a sharp rise in AI-driven attacks; the same week saw the AdvancedMD outage (65,000 providers) and a Redis signing-key breach. Offence is scaling faster than defence for now, though a16z's Casado argues the apocalypse framing is overblown.
+*Read:* [Martin Casado on why we shouldn't fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+
+**[OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)** — *TechCrunch*
+*Signal:* Camera-based assistants move AI from typed queries to continuous ambient context. Combined with Stripe testing commissions for shopping agents, the commerce layer is forming fast.
+*Read:* [Stripe Tests a Way for Shopping Agents to Earn Commissions](https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions)
+
+**[DOJ and FTC issue new guidance on "reverse acquihire" deals](https://www.theinformation.com/briefings/doj-ftc-issue-new-guidance-reverse-acquihire-deals)** — *The Information*
+*Signal:* Regulators are formally closing the hire-and-license route that big AI players have used to absorb startups. This raises the price of exits for AI founders and VCs.
+
+### Platforms & Ad Spend
+
+**[Meta to share Muse data across apps to improve ad targeting](https://www.theinformation.com/briefings/meta-share-muse-data-across-apps-improve-ad-targeting)** — *The Information*
+*Signal:* Conversational AI is being turned into an ad-signal source, so interest and shopping data from chats become targeting inputs. This is a privacy and regulatory flashpoint, and it pairs with EFF pushing for an AI-off switch in Google Search.
+*Read:* [EFF calls on Google to let everyone turn off AI in Search](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
+
+↳ Together these suggest: AI assistants are becoming both the shopping interface and the ad-data pipeline, and that tightens the case for regulators to treat chat data differently from search data.
+
+### Antitrust / Quiet Leverage
+
+**[BOOM! The Fertilizer Mafia Gets Slapped With A Major Antitrust Lawsuit](https://www.thebignewsletter.com/p/boom-the-fertilizer-mafia-gets-slapped)** — *BIG (Stoller)*
+*Signal:* Missouri's suit over a fertilizer cartel with record profits shows state attorneys general doing the antitrust work federal agencies are not. Input-cost concentration feeds food inflation, a quiet driver behind central-bank stubbornness.
+
+### Society
+
+**[The internet failed as a social technology](https://www.noahpinion.blog/p/the-internet-failed-as-a-social-technology)** — *Noahpinion*
+*Signal:* The argument is that giving everyone a voice produced distrust rather than a better public square. It is one data point, but it is in line with the structural pressure on platforms (and on regulation of them) to curb unfiltered reach.
+
+---
+
+### 🔭 Predictions
+
+> 1. **Germany's AAA rating will be put on negative outlook by at least one major agency by end of 2027** — the ECB is tightening while Berlin is borrowing heavily, and rising yields hurt the "last top-rated sovereign" argument. No existing trend note yet in 07_Context/World-Intelligence/ (only a .gitkeep).
+> 2. **The Fed will face a formal legal fight over removing a governor by Q2 2027** — the Cook hearing process looks like groundwork for a "for cause" removal, and the Atlanta Fed vacancy shows the institution is already strained. No existing trend note to build on.
+> 3. **A US ally will announce an indigenous or jointly funded nuclear-submarine or equivalent deterrent program within 12 months** — Trump's troop-for-trade linkage plus Japan's accelerated rearmament push allies to hedge rather than rely on the US umbrella. No existing trend note to contradict.
+
+---
+*22 items across 9 topics — covering 2026-12-19*
