@@ -1,4 +1,4 @@
-Last Digest: 2026-12-19
+Last Digest: 2026-12-20
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -605,3 +605,92 @@ Last Digest: 2026-12-19
 
 ---
 *22 items across 9 topics — covering 2026-12-19*
+
+## 2026-12-20 — Daily Sweep
+
+### Geopolitics / Russia-Europe
+
+**[Putin Loves Trump's Latest Peace Gambit—and Europe Is Spooked](https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=rss_worldnews)** — *WSJ*
+*Signal:* US envoys floated a rethink of continental security architecture to the Kremlin, and the Kremlin welcomed it. When the party being constrained likes the plan, allies ask whose security is being traded. This is the political side of the troops-for-trade-deficit linkage seen yesterday.
+
+**[Romania accuses Russia over Black Sea drone attacks on 3 ships](https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships)** — *SCMP*
+*Signal:* A NATO member is calling this "Russian aggression against commercial vessels" while Washington courts Moscow. The gap between frontline and US framing is widening.
+*Read:* [US believes Russia's GRU was behind Serbia explosives factory blast](https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says)
+
+↳ Together these suggest: Hybrid pressure on Europe (shipping, sabotage at arms-linked sites) is rising just as Washington signals flexibility. Europe will have to price in a security gap, which adds to the fiscal strain seen in Germany and France.
+
+### Middle East / Iran War
+
+**[Saudi-led coalition says Houthi drone hits Jeddah gas facility](https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The Houthis had warned they would target Saudi Red Sea ports hours earlier, so this is a signalled escalation against Gulf energy infrastructure, not a stray strike. The Red Sea and Hormuz logistics premium is likely to rise. Note the source is the coalition's claim.
+
+**[Dozens injured at Israel's biggest protest yet against new government](https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Police report 43 officers injured and 45 arrests. SCMP says Netanyahu is encouraging the protests and calling for the Eisenkot government to be toppled. The new coalition is already contested in the streets, which limits its room on war and West Bank policy.
+*Read:* [Israel protests turn violent, as Netanyahu calls for toppling Eisenkot's government](https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government)
+
+### US Politics / Defense
+
+**[US breaks 65-year streak, does not approve US$1 trillion defence budget](https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget)** — *SCMP*
+*Signal:* The Senate failed to advance the NDAA, ending the longest-running bipartisan ritual in Congress. The Iran war is the wedge, and the China chip-curb provisions go down with it, so executive-branch blacklists carry the load.
+
+**[Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war](https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war)** — *SCMP*
+*Signal:* Young conservatives chanting "End the war" at the VP is the clearest sign that the war is splitting the coalition after the midterm losses. It is one event, but it fits the stalled NDAA, so treat it as an emerging trend.
+
+↳ Together these suggest: The Iran war is now a domestic constraint on both defence legislation and the GOP's base. Expect pressure for a settlement, and Europe worries about what the US trades away to get one.
+
+### Western Hemisphere
+
+**[Cuba fires back at Trump's toppling threats with 'hell on Earth' warning](https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning)** — *SCMP*
+*Signal:* Havana is publicly preparing for a confrontation after Marines were sent to Guantanamo. Escalation by rhetoric is cheap, but the pattern of military signalling in the Caribbean is consistent.
+*Read:* [Three people rescued after US strike on suspected drug boat](https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=rss_worldnews)
+
+**[Trump Family's Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine](https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews)** — *WSJ*
+*Signal:* Follow the money: a site worth potentially over $100bn in gold, a UAE-royal-linked firm and the Trump family business. This is the allegation of a mining firm, so check it against the administration's response. It suggests resource access in post-Maduro Venezuela is being allocated by connections.
+
+### AI
+
+**[Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)** — *TechCrunch*
+*Signal:* Anthropic further limited Claude's help with research on training LLMs, and researchers and investors are angry. Whether this is safety or moat-building, the dispute shows closed frontier labs becoming gatekeepers of AI R&D knowledge. Open-weight communities and Chinese labs gain from the backlash. Anthropic is a party here, so weigh each side's framing.
+*Read:* [Interconnects: Anthropic's guardrails against open science will rapidly increase AI risk](https://www.interconnects.ai/p/anthropics-guardrails-against-open)
+
+**[Wang Yi calls for joint AI guard rails as China-led body holds first plenary session](https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session)** — *SCMP*
+*Signal:* Beijing's Waico presents itself as the alternative venue for AI governance to US-led efforts. The "safety" label is a bid for rule-setting influence among the Global South. It matters more if US labs are seen as restricting access.
+
+**[Google confirms sign-in requirement for extensive search results](https://www.androidauthority.com/google-search-account-comment-3747661/)** — *Hacker News*
+*Signal:* Deeper search results behind an account login is quiet leverage over users: identity attached to queries feeds ad targeting. It fits yesterday's Meta cross-app AI-data story, and one data point is not yet a trend. The title is all I read, so detail is unverified.
+
+**[FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)** — *TechCrunch*
+*Signal:* Haste to deploy AI in safety-critical public systems is where failures will be costly. Watch for this at other agencies under efficiency pressure.
+
+### Macro / China
+
+**[Fed to Look Beyond Moderation in Preferred Inflation Gauge](https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge)** — *Bloomberg Economics*
+*Signal:* Even if the PCE gauge cooled, the Fed's path remains toward higher rates. This matches the synchronized ECB, BOJ and Fed tightening, so rate-sensitive housing and heavily indebted sovereigns stay under pressure.
+
+**[China Plans More Proactive Fiscal Policy for 2027, CCTV Says](https://www.bloomberg.com/news/articles/2026-12-20/china-plans-more-proactive-fiscal-policy-for-2027-cctv-says)** — *Bloomberg Economics*
+*Signal:* Beijing is leaning on fiscal stimulus while the West tightens, and "orderly yuan appreciation" is an unusual endorsement. A stronger yuan would ease trade friction at the cost of export competitiveness.
+
+↳ Together these suggest: Policy divergence is growing: the West tightens, China stimulates and allows its currency to rise. This is a setup for capital-flow and commodity shifts in 2027.
+
+**[Why African traders are pushing back against Chinese discount retailers](https://www.scmp.com/news/china/diplomacy/article/3378663/why-african-traders-are-pushing-back-against-chinese-discount-retailers)** — *SCMP*
+*Signal:* Chinese retail chains going direct (everything for 1,900 naira) threaten Nigerian middlemen who built businesses on Chinese goods. It is a quiet case of China's overcapacity export model turning into a local political cost.
+
+### Cyber / Markets Structure
+
+**[Cyberattack hits Australia's Home Affairs Department](https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The department says only "non-core" services were affected, which is a typical early framing. With Malaysian banks capping digital payments at RM10,000 and Hong Kong data leaks at 7.5m people in two months, the pattern is rising cyber pressure across Asia-Pacific.
+*Read:* [Malaysian banks limit digital payments amid cybercrime](https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime)
+
+**[US soldier convicted of wire fraud involving bets on Maduro's ousting](https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduro-ousting)** — *SCMP*
+*Signal:* The first major conviction over insider use of classified information on a prediction market (over $400,000 on Polymarket). Prediction markets are now treated as venues where insider information has legal consequences, which will shape their regulation. It also implies that market odds can reflect insider knowledge.
+
+---
+
+### 🔭 Predictions
+
+> 1. **The Iran war will be the issue that blocks a full-year NDAA into 2027, and a war-powers or funding-limit vote will come by March** — the Senate failure plus the GOP youth backlash suggests the coalition can no longer hold. No trend note in 07_Context/World-Intelligence/ (folder empty) to build on.
+> 2. **At least one more major US lab will tighten access to AI-research assistance, and a prominent open-weight lab will use it as a marketing point within six months** — Anthropic's move and the angry response shows demand for open science, which Waico-style Chinese framing can exploit. No existing trend note.
+> 3. **A US-Russia security "framework" will be publicly floated, and at least three European governments will openly reject it by Q1 2027** — Putin welcoming the plan while Romania accuses Russia of attacks sets up a clean split. No existing trend note to contradict.
+
+---
+*17 items across 7 topics — covering 2026-12-20*
