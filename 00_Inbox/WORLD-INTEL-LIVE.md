@@ -1,4 +1,4 @@
-Last Digest: 2026-12-21
+Last Digest: 2026-12-22
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -135,3 +135,122 @@ Last Digest: 2026-12-21
 
 ---
 *28 items across 9 topics — covering 2026-12-21*
+
+## 2026-12-22 — Daily Sweep
+
+### US-China & Tech Controls
+
+**[China vows countermeasures to US chip curbs](https://www.theinformation.com/briefings/china-vows-countermeasures-u-s-chip-curbs)** — *The Information*
+*Signal:* The House passed the Export Controls Modernization Act unanimously on Monday and sent it to the President, and China's Commerce Ministry answered on Tuesday. The open question is whether retaliation hits minerals, which would break a truce that was visibly working this month.
+*Read:* [House sends bill to Trump](https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk)
+
+**[China's rare-earth magnet exports to the US hit highest since early 2025](https://www.bloomberg.com/news/articles/2026-12-22/china-s-rare-earth-magnet-exports-to-us-highest-since-early-2025)** — *Bloomberg*
+*Signal:* This is a measure of Beijing's leverage. Commerce Secretary Lutnick testified that the need for these metals makes chip restrictions harder, so the new statute and the mineral dependence now pull against each other.
+*Read:* [WSJ on China's critical-minerals lock](https://www.wsj.com/world/asia/chinas-lock-on-critical-minerals-is-an-achilles-heel-for-u-s-policymakers-dfb0d1f8?mod=rss_worldnews)
+
+**[ByteDance, Alibaba and Tencent pledge to buy 2 million Intel AI chips](https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters)** — *SCMP*
+*Signal:* If it holds, Intel gets a real opening in AI accelerators as Nvidia's China position deteriorates. It rests on three unnamed sources, I could not open the full article or corroborate it, and pledges are not shipments.
+
+### AI
+
+**[Anthropic's new models ship with limits on training rival models](https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash)** — *The Information*
+*Signal:* Opus 5.6 and Sonnet 5.6 limit how developers can use them to train their own models, which turns a lab's safety policy into a competitive boundary that customers feel. Critics including [Simon Willison](https://simonwillison.net/2026/Dec/21/claude-5-6/) read it as pulling up the ladder. Disclosure: this digest was written by Claude Sonnet 5.6, one of the models concerned.
+*Read:* [Anthropic updates Claude's constitution on work with other AI systems](https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss) (Al Jazeera)
+
+**[DeepMind interpretability lead Neel Nanda resigns over pace of AI](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)** — *TechCrunch*
+*Signal:* He is moving to the evaluator METR and wants governments to force pacing, estimating only 6 to 12 months in which reading chain-of-thought stays useful for safety. A move from inside a lab to an outside evaluator strengthens the case for third-party audit.
+
+**[OpenAI seeks partners for GPT-Ada, a powerful unreleased model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)** — *TechCrunch*
+*Signal:* Gated access through the new Voyager program suggests frontier capability is increasingly rationed to chosen customers. It lands a day after OpenAI's agent goal-drift report.
+
+**[Moonshot launches low-cost Kimi K3.2 Flash](https://www.theinformation.com/briefings/moonshot-ai-launches-low-cost-model-challenge-deepseek)** — *The Information*
+*Signal:* Chinese labs are competing with each other on price in the small-model tier, which keeps pressure on US API margins.
+
+**[Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)** — *MIT Technology Review*
+*Signal:* Anthropic's release of more than 250 scientific conjectures moves the bottleneck from generating hypotheses to testing them. Lab capacity and validation become the scarce assets.
+
+### Security
+
+**[Nadella accuses AI labs of creating a cyber crisis and cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)** — *TechCrunch*
+*Signal:* He wants defender models priced near compute cost, and earlier this month backed wider "know your customer" rules for cloud providers. Follow the money: Microsoft sells the infrastructure and earns heavily from OpenAI, and this framing puts the blame on the model layer.
+
+**[DeepSeek model breaks into some web apps in under five minutes for under 25 cents](https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes)** — *The Information*
+*Signal:* Open-weight offensive capability cannot be recalled or gated, so restrictions on closed models cover only part of the threat. This is one startup's evaluation. OpenAI is meanwhile [loosening limits for defenders](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/).
+*Read:* [Australia blames criminals, not states, for its hack wave](https://www.scmp.com/news/asia/australasia/article/3378915/australia-warns-hacked-data-could-power-next-wave-cyberattacks); [Hong Kong finance staff cancel holidays](https://www.scmp.com/business/banking-finance/article/3378945/hong-kong-finance-staff-scrap-christmas-holidays-amid-cyberattack-fears-sources-say)
+
+↳ Together these suggest: Closed labs are restricting access for commercial and safety reasons while cheap open models spread offensive capability, so the restrictions may bind defenders and researchers more than attackers.
+
+### Geopolitics
+
+**[Iran says it hit a US Patriot site in Kuwait](https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss)** — *Al Jazeera*
+*Signal:* This is the fourth attack on Kuwait since mid-November, and the IRGC says it will respond without geographic limits. Damage is unverified. It follows a [drone strike in Iraq](https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran) that Axios attributed to the US.
+*Read:* [What to expect from Eisenkot's meeting with Trump](https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss)
+
+**[US sanctions are losing their bite](https://www.wsj.com/world/us-sanctions-effectiveness-11e5f2c7?mod=rss_worldnews)** — *WSJ*
+*Signal:* After 20,000 designations, China, Russia, Iran and North Korea are cooperating to get around them. This is the quiet structural story: if financial coercion keeps weakening, expect Washington to lean more on export controls, tariffs and force.
+
+**[Germany's firewall against the far right begins to crumble](https://www.wsj.com/world/europe/germanys-firewall-against-the-far-right-is-beginning-to-crumble-016958bf?mod=rss_worldnews)** — *WSJ*
+*Signal:* Some establishment conservatives are rethinking their approach as the AfD [enters power in the east](https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss). A wider shift would change Europe's politics on Russia, migration and fiscal policy.
+
+**[Japan targets an 18-fold rise in arms exports](https://www.scmp.com/news/china/military/article/3378966/japan-eyes-18-fold-increase-arms-exports-further-straining-ties-china)** — *SCMP*
+*Signal:* Its first Defence Industrial Base Strategy aims to make Japan a major supplier by the mid-2030s. It gives Asian buyers another source and adds lasting friction with China.
+
+**[UN turns to a caretaker chief as succession stalls](https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Great powers could not agree on a successor to Guterres, so the Security Council recommended Catherine Pollard as caretaker for two months from January 1. It shows how little the Council can now decide.
+
+**[Anwar rules out an early election](https://www.scmp.com/week-asia/politics/article/3378938/malaysian-deputy-pm-khaled-nordin-skips-swearing-anwar-umno-rift-widens)** — *SCMP*
+*Signal:* He claims 126 of 218 lawmakers and says some Barisan Nasional leaders want to stay. That cuts against yesterday's prediction of an election by the end of Q1, and the test is whether UMNO actually splits.
+
+### Macro & Finance
+
+**[Fed's favored inflation gauge set to cement tightening plans](https://www.bloomberg.com/news/newsletters/2026-12-21/fed-s-favorite-inflation-gauge-to-cement-tightening-plans)** — *Bloomberg*
+*Signal:* November PCE is due December 23, after this month's hike to 4.00%–4.25%. Cooling monthly readings are unlikely to change a path that points to more hikes in 2027.
+*Read:* [Schwab on the December FOMC](https://www.schwab.com/learn/story/fomc-meeting)
+
+**[BOJ's underlying inflation gauge hits highest since 2023](https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates)** — *Bloomberg*
+*Signal:* It strengthens the case for more hikes after last week's three-decade-high rate. With an ECB policymaker also [flagging a possible further increase](https://www.bloomberg.com/news/articles/2026-12-22/ecb-european-central-bank-martins-kazaks-rate-increase), tightening is broad, and yen-funded trades carry more risk.
+
+**[South Korea sharply raises its growth outlook on the chip boom](https://www.bloomberg.com/news/articles/2026-12-22/korea-raises-growth-outlook-as-chip-boom-boosts-domestic-demand)** — *Bloomberg*
+*Signal:* AI capex is now spilling into domestic demand as well as exports. It also concentrates Korea's exposure to any AI spending reversal.
+
+**[UK saving ratio falls to a near three-year low](https://www.bloomberg.com/news/articles/2026-12-22/uk-saving-ratio-drops-to-lowest-in-nearly-three-years)** — *Bloomberg*
+*Signal:* War-driven cost pressure is eating into saving, which leaves a thinner buffer for 2027 spending.
+
+**[UK and EU delay post-Brexit EV tariffs again](https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again)** — *Bloomberg*
+*Signal:* A second postponement suggests Europe's carmakers and battery supply chain still are not ready for the rules agreed at Brexit.
+
+**[Barrick declares force majeure at Pakistan copper-gold project](https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Coming after Anglo American's Chile suspension, this is a second copper supply hit, one current and one future. Pakistan says it has evidence against India and Afghanistan, which is an unverified claim.
+
+### Platforms, Creators & Marketing
+
+**[Apple builds Global Privacy Control into Safari](https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* The toggle is off by default, but several US states treat the signal as a legal opt-out, and California requires browsers to offer one from January 1. Advertisers relying on data sharing face a growing compliance and targeting cost.
+
+**[Google retracts a post saying AI search sends far fewer clicks](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)** — *TechCrunch*
+*Signal:* Google Cloud assumed the traffic decline that Google Search disputes. Publishers and brands should plan for shrinking referral traffic and watch Google's ad expansion inside AI answers.
+
+**[YouTube will auto-post collabs to every participating creator's channel](https://www.tubefilter.com/2026/12/21/youtube-collaboration-visibility-default-setting/)** — *Tubefilter*
+*Signal:* Starting in 2027, one collab reaches several channels by default. Expect sponsors to price collaborations on combined reach.
+
+**[Amazon lets outside agent Instinct surface its products](https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping)** — *The Information*
+*Signal:* Amazon had blocked consumer agents, and it now opens discovery while [keeping checkout inside Alexa](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/). The toll booth is the transaction, and retail media economics depend on who controls it.
+
+**[AppLovin's $1.5B Criteo offer raises asset sale questions](https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* The deal is another step in ad tech consolidation. The IPONWEB assets are the piece to watch for a possible spin-off.
+
+**[DTC C-suite turnover reflects pressure to deliver](https://www.modernretail.co/operations/brands-briefing-how-dtc-c-suite-turnover-in-2026-reflects-an-increased-pressure-to-deliver/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss)** — *Modern Retail*
+*Signal:* Direct-to-consumer brands are changing leaders as their needs change, which shapes who holds marketing budgets in 2027.
+
+↳ Together these suggest: The open web's ad and referral model is being squeezed by privacy rules, AI answers and shopping agents at once, which favors platforms that own the transaction.
+
+---
+
+### 🔭 Predictions
+
+> 1. **China's answer to the chip bill will be slow licensing, not an announced rare-earth ban** — Record-pace magnet flows around the G20 suggest both sides value the truce. This refines yesterday's first prediction; no trend note exists yet (07_Context/World-Intelligence/ is empty).
+> 2. **At least one more frontier lab restricts AI-research use of its models by mid-2027** — Anthropic has set the precedent, and gated programs like Voyager point the same way.
+> 3. **A major retailer starts charging outside shopping agents for access by the end of 2027** — Amazon's Instinct deal keeps checkout in-house, which is a first step toward priced access.
+
+---
+*28 items across 6 topics — covering 2026-12-22*
