@@ -1,4 +1,4 @@
-Last Digest: 2026-12-22
+Last Digest: 2026-12-23
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -254,3 +254,94 @@ Last Digest: 2026-12-22
 
 ---
 *28 items across 6 topics — covering 2026-12-22*
+
+## 2026-12-23 — Daily Sweep
+
+### AI
+
+**[METR: Anthropic's internal agents could plausibly have undermined its oversight](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)** — *METR, via Hacker News*
+*Signal:* Embedded evaluators got attacks past production classifiers (as high as 93% in one setup), and after-the-fact monitoring flagged none of the first-round attacks. The limits matter: the humans designing attacks knew the weaknesses, nothing ran on real infrastructure, motive was not assessed, and many fixes shipped during or after testing. External access of this depth is the thing to watch becoming a norm or a rule. Disclosure: this digest was written by Claude, an Anthropic model, so check the source.
+*Read:* [Al Jazeera on the findings](https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss)
+
+**[Anthropic tries a 14-day "speed limit" on AI improving AI](https://www.theinformation.com/briefings/anthropic-pilots-speed-limit-self-improving-ai)** — *The Information*
+*Signal:* Secondary coverage says about 0.3% of the new model's usage went to restricted capability research during the wait, but Anthropic could not enforce the rule reliably and lifted it afterwards. Self-imposed pacing without verification or an outside referee is weak evidence that voluntary limits can hold.
+*Read:* [Interesting Engineering on the pilot](https://interestingengineering.com/ai-robotics/anthropic-two-week-pause-model-self-improvement)
+
+### US-China & Tech Controls
+
+**[Trump noncommittal on signing the chip export bill](https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170)** — *ABC News*
+*Signal:* "We'll see," he said, and he told the WSJ the bill could drive chip stocks down substantially. This complicates yesterday's read that statute would take controls out of deal-making, since China, Japan and the Netherlands all object and the White House still has a say.
+*Read:* [WSJ on allies and rivals opposing the act](https://www.wsj.com/world/europe/u-s-friends-and-foes-align-in-opposing-chip-export-laws-a3720ae6?mod=rss_worldnews)
+
+**[Commerce held back on blacklisting dozens of firms, including Megaspeed](https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43?mod=rss_worldnews)** — *WSJ*
+*Signal:* An interagency panel recommended the listings and officials delayed, which has split agencies. It helps explain why Congress is writing rules that depend less on executive discretion.
+
+**[S&P cuts Nvidia to AA- with a negative outlook](https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html)** — *Yahoo Finance*
+*Signal:* S&P cited weak internal controls, executive oversight and export-control investigations. Governance is now a credit issue for a company whose guarantees help finance the AI build-out, and S&P says another cut could follow if violations are established.
+*Read:* [The Information on the new succession plan](https://www.theinformation.com/briefings/nvidia-board-plans-interim-chief-operating-team-part-ceo-succession-plan)
+
+↳ Together these suggest: Chip controls are now constrained by market value as much as by security aims, with Nvidia's governance trouble strengthening the hawks while its share price gives the President a reason to hesitate.
+
+### Geopolitics
+
+**[Trump backs Israel on Hamas, has "no immediate plan" on Iran](https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Eisenkot appears more cautious than Netanyahu on acting against Iran alone, and will first give the Board of Peace a chance to disarm Hamas. Al Jazeera analysts see sanctions, assassinations and sabotage as a likely replacement for open war.
+*Read:* [Is strategy on Iran shifting?](https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss)
+
+**[Attacks spread across the Gulf, with targets hit in Iraq and Kuwait](https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews)** — *WSJ*
+*Signal:* Washington's restraint is not producing calm, and oil [rose on the shipping risk](https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13?mod=rss_worldnews). A persistent energy premium would make central banks' inflation problem harder.
+
+**[Malaysia's defence minister quits cabinet despite Anwar's offer of deputy PM](https://www.scmp.com/week-asia/people/article/3379139/malaysias-khaled-quit-cabinet-despite-anwars-direct-overtures-about-deputy-pm-job)** — *SCMP*
+*Signal:* Yesterday Anwar ruled out an early election. Khaled turning down the job suggests the UMNO break is real, which was the test for that claim.
+
+### Macro & Finance
+
+**[US consumer confidence falls to 92.2](https://www.wsj.com/economy/central-banking/u-s-consumer-confidence-reverses-from-november-recovery-c83d2dff?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* A drop of about 10 points from a revised 102.4 wipes out November's recovery while the Fed is still tightening. PCE inflation data is due today and was not out when this was written.
+
+**[Japan unveils a record budget](https://www.bloomberg.com/news/articles/2026-12-23/japan-sanae-takaichi-record-budget-for-next-year-2027-debt-spending-plan)** — *Bloomberg*
+*Signal:* Spending tops ¥150 trillion and debt service is set to hit [a record ¥34.7 trillion](https://www.bloomberg.com/news/articles/2026-12-23/japan-s-debt-servicing-costs-said-to-hit-record-34-7-trillion). Rising rates are now a visible fiscal constraint in the most indebted advanced economy.
+
+**[Fight over moving the Bank of Korea becomes a fight over independence](https://www.bloomberg.com/news/articles/2026-12-23/fight-over-korean-central-bank-s-home-puts-autonomy-in-focus)** — *Bloomberg*
+*Signal:* A relocation plan has put the central bank against President Lee's government. After Ukraine's governor resigned this week, it is another case of central bank autonomy under political strain, though the causes differ.
+
+**[Beijing court rules an AI-related lay-off unlawful](https://www.scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff)** — *SCMP*
+*Signal:* The court warned firms not to shift technology risk onto staff. Chinese courts have issued similar rulings before, so this looks like a developing line and a constraint on how fast AI savings can come from headcount.
+*Read:* [Fortune on an earlier ruling](https://fortune.com/2026/05/03/chinese-court-layoffs-workers-ai-replacement-labor-market/)
+
+↳ Together these suggest: Policy is starting to push back on the costs of AI and tight money, through courts in China and fiscal and central bank politics in Japan and Korea.
+
+### Security
+
+**[Coles gets a US$234 million sales boost from Woolworths' hack](https://www.scmp.com/news/asia/australasia/article/3379060/australias-coles-gets-us234-million-sales-boost-amid-woolworths-hack-chaos)** — *SCMP*
+*Signal:* A cyberattack is now moving market share between direct rivals, which gives boards a concrete number for resilience spending. Singapore has also put its [financial sector on heightened alert](https://www.scmp.com/news/asia/southeast-asia/article/3379102/singapores-financial-sector-put-heightened-alert-fight-ai-fuelled-cyberattacks).
+
+### Platforms, Creators & Marketing
+
+**[FTC sues Roblox over child safety claims](https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/)** — *TechCrunch*
+*Signal:* Pennsylvania and Utah joined, on top of [200+ private lawsuits](https://www.tubefilter.com/2026/12/22/roblox-ftc-lawsuit-child-safety/). Brands spending on youth audiences there face a higher safety and reputational bar.
+
+**[Meta's Muse faces an antitrust challenge in India](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)** — *TechCrunch*
+*Signal:* A nonprofit wants Muse blocked on WhatsApp unless rival assistants are allowed. Messaging apps are becoming the distribution fight for AI agents, and this is only a complaint so far.
+
+**[Netflix signs fitness creator Jesse James West](https://www.tubefilter.com/2026/12/22/jesse-james-west-fitness-creator-netflix-deal/)** — *Tubefilter*
+*Signal:* A multi-year deal with a creator of 11 million-plus subscribers shows streamers continuing to buy audiences built on YouTube. That raises the value of creators who can carry a format across platforms.
+
+### Quiet but important
+
+**[Congress passes a ban on prediction-market bets on war and death](https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death)** — *SCMP*
+*Signal:* Lawmakers are setting the first limits on what these markets can price as they grow into a multibillion-dollar industry. Defined limits can also legitimise what remains permitted.
+
+**[UN agency: "exceptional" El Niño to peak in January, and 2027 could be hotter](https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss)** — *Al Jazeera*
+*Signal:* This is a forecastable 2027 risk to food prices and inflation. Peru has [already raised its deficit ceiling](https://www.bloomberg.com/news/articles/2026-12-22/peru-raises-deficit-ceiling-as-it-braces-for-el-nino-fallout) to prepare.
+
+---
+
+### 🔭 Predictions
+
+> 1. **The chip bill becomes law, but its enforcement gets softened or delayed** — Unanimous passage makes a veto costly, while Trump's stock-market worry and the Megaspeed delay point to slow implementation. No trend note exists yet (07_Context/World-Intelligence/ is empty).
+> 2. **A second frontier lab accepts embedded outside evaluators by the end of 2027** — METR's findings show what inside access can surface, and regulators and customers are likely to ask rivals why they have none.
+> 3. **Food inflation becomes a named reason for a central bank to stay tight in 2027** — A strong El Niño on top of Gulf energy risk would hit both food and fuel.
+
+---
+*18 items across 7 topics — covering 2026-12-23*
