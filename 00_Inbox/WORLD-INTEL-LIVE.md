@@ -1,4 +1,4 @@
-Last Digest: 2026-12-23
+Last Digest: 2026-12-24
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -345,3 +345,138 @@ Last Digest: 2026-12-23
 
 ---
 *18 items across 7 topics — covering 2026-12-23*
+
+## 2026-12-24 — Daily Sweep
+
+### US-China & Tech Controls
+
+**[US extends the China trade truce to July](https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews)** — *WSJ*
+*Signal:* The US puts the new end date at July 10, 2027, but China had not confirmed it when [ABC (Australia)](https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346) reported. I found no Chinese notice moving the January 10 expiry of its suspended rare-earth controls, so that date is still the one to watch.
+
+**[China weighs broader rare-earth curbs if the chip bill becomes law](https://www.theinformation.com/briefings/china-weighs-new-rare-earth-export-controls-u-s-chip-curbs)** — *The Information*
+*Signal:* Reuters' sources say options include an outright ban, and possibly reach over foreign-made chipmaking equipment containing Chinese rare earths. The bill passed both chambers without opposition, and Trump has not said he will sign it. Yesterday's signature question is now tied directly to the truce.
+*Read:* [Reuters report via MINING.COM](https://www.mining.com/web/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/)
+
+**[Parts shortages stall China's top DUV lithography maker](https://www.scmp.com/tech/tech-war/article/3379256/component-shortages-stall-chinas-top-duv-toolmaker-it-lags-far-behind-asml-report)** — *SCMP*
+*Signal:* SemiAnalysis finds China's home-grown lithography still far behind ASML. This tempers the week's "parallel Chinese stack" story: software adapts faster than tooling, which is why equipment controls on Japan and the Netherlands matter.
+
+↳ Together these suggest: Each side holds a chokepoint the other cannot quickly replace (tools for the US, rare earths for China), which favours repeated short extensions over a settlement.
+
+### AI
+
+**[Altman proposes a federal agency that would cap frontier AI capability](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)** — *TechCrunch*
+*Signal:* It would cover only the most capable labs, with "safety case" requirements before systems pass set limits. A leading lab asking for this is significant, but follow the money: rules scoped to the frontier can also protect incumbents.
+*Read:* [The Information on the proposal](https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can)
+
+**[Inside Anthropic, agents far outnumber the humans overseeing them](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)** — *TechCrunch*
+*Signal:* New detail from METR: in late October only 3% of agent directions came straight from people and 45% came from other agents. About 85% of 861 simulated escape attempts were not blocked. Anthropic says it will update its controls, and a co-founder called a full rogue deployment unlikely. Disclosure: this digest was written by Claude, an Anthropic model.
+
+**[OpenAI's compute bills may force it to go public](https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand)** — *The Information*
+*Signal:* About $90B in compute bills is coming due against a $750B plan through 2030, and The Information reports revenue growth is not matching the earlier forecast. A listing would put frontier-lab economics, and safety spending, in front of public investors.
+
+**[The riskiest corner of the neocloud market](https://www.theinformation.com/articles/meet-riskiest-corner-neocloud-world)** — *The Information*
+*Signal:* Small GPU-cloud providers are borrowing at very high rates to buy Nvidia chips. With the 10-year Treasury briefly above 5% yesterday, this is where stress in AI financing would likely show first.
+
+**[AI companies are putting up walls](https://every.to/context-window/ai-companies-are-putting-up-walls)** — *Every*
+*Signal:* New OpenAI and Anthropic models ship with new limits, which raises switching and lock-in risk for people who have built workflows on them. The walls run both ways: a Chinese audio platform has blocked Anthropic's crawlers, alleging aggressive scraping.
+*Read:* [SCMP on the WavPub complaint](https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping)
+
+↳ Together these suggest: The labs are asking for outside limits just as their financing needs rise, so watch whether any proposal would actually slow spending.
+
+### Security
+
+**[Suspected AI-assisted hack exposes data on 1.1 million Singapore residents](https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed)** — *SCMP*
+*Signal:* The target is public healthcare group NHG Health. The AI role is suspected and not proven, but it follows Singapore putting its financial sector on alert this week.
+
+**[Cloudflare reports a 3,000% jump in incident-response calls](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)** — *TechCrunch*
+*Signal:* This is a vendor's own figure with no baseline, from a team launched in 2025. The direction fits the week's pattern, and buyers are consolidating: [Palo Alto is acquiring Terra Security](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/).
+
+### Geopolitics
+
+**[SpaceX confirms it throttled Starlink for Ukrainian drones](https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be?mod=rss_worldnews)** — *WSJ*
+*Signal:* A private supplier limited a warfighting capability in October. SpaceX says Ukraine breached the contract; Ukraine says drone use was covered and it was not warned. Allies will price this dependence into procurement, and Democrats may investigate in January.
+*Read:* [Al Jazeera on both accounts](https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss)
+
+**[Russia and Ukraine begin a 48-hour Christmas ceasefire](https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss)** — *Al Jazeera*
+*Signal:* It started hours after Russian strikes killed at least 20. Treat it as a test of whether either side will accept a monitored pause, not yet as progress toward peace.
+
+**[Trump weighs strikes on Cuba as advisers urge caution](https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews)** — *WSJ*
+*Signal:* No decision has been made, but planning and troop movements to Guantánamo are reported. A second front while the Iran conflict continues would be a major escalation; watch for a weapons-manufacturing claim as the stated trigger.
+*Read:* [NYT reporting via Seattle Times](https://www.seattletimes.com/nation-world/u-s-ramps-up-planning-for-possible-strikes-on-cuba/)
+
+**[Houthis claim hits on Saudi energy sites](https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The hits are a Houthi claim, while Saudi forces report downing a missile and drones. It extends the spread of attacks beyond Hormuz toward the region's energy infrastructure.
+
+**[Serbia's student movement names an ex-central bank chief to lead the government](https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss)** — *Al Jazeera*
+*Signal:* A protest movement that won October's election is now taking power through institutions. Dejan Soskic's technocratic profile suggests reassurance to markets and the EU.
+
+### Asia Politics
+
+**[Malaysia's king orders resigned ministers to stay on](https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The palace wants the government to serve its full term, which puts it at odds with UMNO. This undercuts the 12-21 prediction of an election by the end of Q1 2027.
+
+**[Beijing runs a law-enforcement operation east of Taiwan](https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks)** — *SCMP*
+*Signal:* The second such operation answers Japan-Philippines boundary talks. Using civilian maritime agencies builds a claim to jurisdiction without a military move.
+
+**[India eases investment disclosure rules for China and other neighbours](https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors)** — *Bloomberg*
+*Signal:* A quiet India-China thaw driven by manufacturing need. India's export ambitions still depend on Chinese inputs and capital.
+
+### Macro & Finance
+
+**[Core PCE inflation reaches 3.4%, a three-year high](https://www.wsj.com/economy/central-banking/key-inflation-measure-hits-3-year-high-259a9994?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* Headline eased to 3.8% from 3.9% and core rose 0.2% on the month, so both "cooling" and "three-year high" framings are true. With Q3 GDP at 4.3% and jobless claims flat at 181,000, the Fed has little reason to stop tightening.
+*Read:* [Advisor Perspectives on the release](https://www.advisorperspectives.com/dshort/updates/2026/12/23/inflation-pce-price-index-november-2026)
+
+**[US new-home sales fall to the lowest since September 2022](https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022)** — *Bloomberg*
+*Signal:* Housing is where high rates are biting while the AI and defence economy runs hot. Relief on fuel is arriving, with diesel [below $5 for the first time since July](https://www.bloomberg.com/news/articles/2026-12-24/us-diesel-falls-below-5-a-gallon-for-first-time-since-july).
+
+**[US durable-goods manufacturing is expanding in 49 states](https://www.bloomberg.com/news/articles/2026-12-23/us-durable-goods-manufacturing-is-now-expanding-in-49-states)** — *Bloomberg*
+*Signal:* AI investment and defence orders are spreading gains widely. The flip side is that a pullback in AI capex would now be felt well beyond tech hubs.
+
+**[BOJ's Ueda names the AI boom as a factor in rate timing](https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes)** — *Bloomberg*
+*Signal:* A major central bank is putting AI demand explicitly into its reaction function. That links any AI slowdown to the path of Japanese rates.
+
+**[Mexico's inflation hits a two-year high](https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico)** — *Bloomberg*
+*Signal:* It tests Banxico's commitment to hold, and Brazil is also back above 5% on food. This is broadening from one data point into a regional pattern.
+
+**[El Niño threatens Thai rice planting even as prices surge](https://www.bloomberg.com/news/articles/2026-12-24/thai-rice-farmers-face-planting-cuts-despite-surging-prices)** — *Bloomberg*
+*Signal:* The food-inflation channel flagged yesterday is showing up in supply. Peru's deadly [rain-linked mudslide](https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60) shows the physical side.
+
+### Platforms, Creators & Marketing
+
+**[YouTube's redefined "view" is hitting creator deal pricing](https://www.tubefilter.com/2026/12/23/public-views-inflation-youtube-marketing/)** — *Tubefilter*
+*Signal:* Agentio data show public-view CPMs down about 40% since August while creator rates held roughly flat, so buyers are paying the same for counts that mean less. Expect renewals to be priced on engaged views and conversions.
+
+**[Walmart extends its creator network to advertisers](https://www.tubefilter.com/2026/12/23/walmart-creator-for-advertisers-retail-network/)** — *Tubefilter*
+*Signal:* Procter & Gamble is first: creator content runs as paid media on Meta and TikTok, with Walmart tying it to sales. Retail media is moving into the middle of the creator market; how creators will be paid is not yet disclosed.
+
+**[1% of TikTok Live gifters drive over 90% of gift value](https://www.tubefilter.com/2026/12/23/tiktok-live-gift-percentage-tik-monitor/)** — *Tubefilter*
+*Signal:* The data are from a third-party tracker. Live income resting on a tiny group of heavy spenders is fragile and likely to draw consumer-protection attention.
+
+**[Lowe's restarts a venture capital arm](https://www.modernretail.co/retailers/lowes-breaks-into-venture-capital-investing-again/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss)** — *Modern Retail*
+*Signal:* It joins Walmart and Home Depot in buying early access to commerce, loyalty and supply-chain tools. Big retailers are becoming a funding source and a first customer for startups.
+
+### Quiet but important
+
+**[Core processors and the decline of community banks](https://www.thebignewsletter.com/p/the-rotting-cores-of-the-us-banking)** — *BIG by Matt Stoller*
+*Signal:* Stoller argues that a concentrated market for core banking software has coincided with the collapse of community banks. It is an advocate's case, but vendor concentration is also a resilience risk as attacks rise.
+
+**[Border surveillance footage rarely reaches death investigators](https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/)** — *MIT Technology Review*
+*Signal:* Advanced surveillance collects evidence that local medical examiners do not see. The wider issue is who gets access to state surveillance data, and for what.
+
+**[The limits of crop-based jet fuel](https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/)** — *MIT Technology Review*
+*Signal:* Jet fuel has roughly doubled in a year, which strengthens the case for alternatives, but crop feedstocks carry environmental costs and compete with food in an El Niño year.
+
+**[Online scams have become a $500 billion industry](https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0?mod=rss_worldnews)** — *WSJ*
+*Signal:* The figure is an upper-end estimate. At that scale, fraud is a structural cost on platforms, banks and ad networks, and pressure to make them liable should grow.
+
+---
+
+### 🔭 Predictions
+
+> 1. **Trump neither vetoes the chip bill cleanly nor lets it bite before July** — A signature with waivers or slow rulemaking, or a negotiated rewrite, would protect the truce. This builds on yesterday's softened-enforcement call; no trend note exists yet (07_Context/World-Intelligence/ is empty).
+> 2. **A federal frontier-AI bill with a capability or safety-case threshold is introduced by mid-2027** — Altman's proposal, METR's findings and the incident reports give Congress a template, though passage is far less likely.
+> 3. **A major Western military or government moves to reduce single-vendor dependence on Starlink in 2027** — The October throttling turned a theoretical risk into a documented one.
+
+---
+*32 items across 8 topics — covering 2026-12-24*
