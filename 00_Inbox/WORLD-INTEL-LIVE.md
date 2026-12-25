@@ -1,4 +1,4 @@
-Last Digest: 2026-12-24
+Last Digest: 2026-12-25
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -480,3 +480,108 @@ Last Digest: 2026-12-24
 
 ---
 *32 items across 8 topics — covering 2026-12-24*
+
+## 2026-12-25 — Daily Sweep
+
+### US-China & Tech Controls
+
+**[Trump says he will sign the chip export bill, and China vows countermeasures](https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures)** — *SCMP*
+*Signal:* "I'm going to sign it," he told NBC, though he had not signed when [Al Jazeera](https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss) reported, and he has until January 1. He has also [signalled selective enforcement](https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits), with only elite chips off limits, so the fight moves to licensing and implementation.
+*Read:* [China accuses the US of "weaponising" trade](https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss)
+
+**[China confirms the trade truce now runs to July 10, 2027](https://www.wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538)** — *AP via WCVB*
+*Signal:* This updates yesterday's digest, which said Beijing had not confirmed. The ministry statement as quoted does not mention rare earths, and Reuters has reported that China is weighing an outright export ban in response to the chip bill. The truce lowers near-term tariff risk without settling the technology fight.
+*Read:* [Fortune on how Congress could decide whether the truce lasts](https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills); [SCMP on how close the talks came to unravelling](https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled)
+
+**[Nvidia chips reportedly found in Iranian drones used against US forces](https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The New York Times reports Jetson modules reached Iran mostly through Malaysia and nearby countries; Al Jazeera could not verify it. These are small, commercially sold edge modules rather than data-center chips, so controls aimed at top accelerators miss them. Expect the story to strengthen supporters of chip tracking.
+
+**[Singapore files charges against Megaspeed](https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair)** — *SCMP*
+*Signal:* The cloud firm at the centre of the Huang affair faces criminal charges on Monday while also under US investigation. Southeast Asian governments now have their own reason to police chip diversion.
+*Read:* [WSJ on the charges](https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews)
+
+↳ Together these suggest: Diversion through Southeast Asia is now an enforcement, political and battlefield problem at once, which makes it harder for the White House to apply the new law lightly without being seen to.
+
+### AI
+
+**[Huang says Nvidia will be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)** — *Vector Wire, via Hacker News*
+*Signal:* On a podcast, Huang also said Nvidia would rent rather than sell chips where end use is in question. That would put it in competition with customers on both models and compute, while keeping control of hardware that regulators want tracked. This rests on secondary transcription of one interview.
+
+**[Anthropic and rivals are building a quasi safety regulator with the White House](https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house)** — *The Information*
+*Signal:* The administration is boosting the Frontier Model Forum, an industry-founded nonprofit, to develop safety standards. It gives incumbents a hand in writing the rules they are measured by, alongside OpenAI's proposal for a federal agency. Disclosure: this digest was written by Claude, made by Anthropic, a Forum founder.
+*Read:* [TechPolicy.press asks who checks the Forum's work](https://techpolicy.press/the-frontier-model-forum-is-writing-ais-safety-rules-who-checks-its-work)
+
+**[Tencent restructures its Hunyuan AI team](https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source)** — *SCMP*
+*Signal:* With ByteDance's former AI head [also leaving](https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company), China's platform giants are reorganising under competitive pressure. It is a signal of strain at home that the "China is catching up" story tends to leave out.
+
+### Security
+
+**[Debian's anacron was backdoored](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)** — *Matthew Garrett, via Hacker News*
+*Signal:* The [disclosure](https://www.openwall.com/lists/oss-security/2026/12/24/12) identifies versions 2.3-46 through 2.3-53 and a path to run code as root; Ubuntu 26.10 is also affected. The code was in upstream source, passed review and went unnoticed for about a year. Garrett reports that AI models could flag it, which strengthens the case for automated code audit.
+
+**[Pentagon will hire companies to hack foreign adversaries](https://www.theinformation.com/briefings/pentagon-says-will-hire-companies-hack-foreign-adversaries)** — *The Information*
+*Signal:* The aim is to disrupt hackers backed by China and others. It follows an [August White House move](https://techcrunch.com/2026/08/13/in-a-first-us-will-allow-some-private-firms-to-carry-out-cyberattacks/) to let some private firms run cyber operations. It creates a market for offence as a service, with open legal and escalation questions.
+
+**[South Korea flags a suspected AI hack of 860,000 travellers' data](https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers)** — *SCMP*
+*Signal:* The target was the customs agency's online declaration system, amid a wave of attacks in Korea. The AI role is suspected, not proven. With Singapore's health breach yesterday, public-sector systems in Asia are a visible weak point.
+
+### Geopolitics
+
+**[Russia bombards Ukraine before the Christmas ceasefire and insists it is winning](https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The first truce [largely held](https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins), but Moscow rebuffed Kyiv's call to extend it. A pause without an extension is not yet movement toward peace.
+
+**[Japan raises its spending on US troops by 51% to $10.25B](https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The five-year deal from 2027 is the price of alliance reassurance under a transactional White House. It is a likely benchmark for Washington's talks with South Korea.
+
+**[Cuba braces for a possible US strike](https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews)** — *WSJ*
+*Signal:* Air-raid drills follow yesterday's reporting that Trump is weighing military action. Trinidad and Tobago has [downgraded ties with Havana](https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss), a sign that regional governments are positioning early.
+
+**[Iraq's prime minister says the army will deploy nationwide](https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The government aims to bring all weapons under state control within six months. That is a direct test against armed factions while the Gulf conflict spills into Iraq.
+
+**[Iran escalates repression at home while fighting the US](https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886?mod=rss_worldnews)** — *WSJ*
+*Signal:* Public hangings and forced confessions aim to prevent another uprising. It fits this week's pattern of the security establishment taking over more of domestic life.
+
+### Macro & Finance
+
+**[China pledges faster fiscal spending in 2027](https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy)** — *Bloomberg*
+*Signal:* The Finance Ministry's pledge follows sluggish outlays that dragged on growth this year, while People's Daily [rejects "economic winter" talk](https://www.scmp.com/economy/china-economy/article/3379350/china-rebuts-economic-winter-narrative-defends-full-year-growth-performance). The defensive messaging suggests confidence is a real concern.
+
+**[Japan's cabinet approves a record $937B budget](https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027)** — *Bloomberg*
+*Signal:* The Industry Ministry gets an [unprecedented $44B](https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027), including AI and chips, while [Tokyo inflation hits this year's high](https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes). Fiscal expansion and rate hikes are pulling in opposite directions.
+
+**[Thailand posts record trade deficit and import growth on the AI boom](https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom)** — *Bloomberg*
+*Signal:* AI investment is reshaping trade balances well beyond the chipmakers. Countries importing the hardware carry the deficit first and are exposed if spending stalls.
+
+**[Some left-leaning US cities ease affordable-housing mandates](https://www.wsj.com/real-estate/blue-cities-are-scaling-back-their-affordable-housing-mandates-a53bc98e?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* High rates and construction costs are stalling projects, so cities are trading required cheap units for more supply. It is a quiet policy shift driven by the cost of capital.
+
+### Platforms, Creators & Marketing
+
+**[Dutch court bans sales of Meta's smart glasses](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)** — *TechCrunch*
+*Signal:* The interim ruling also stops Meta using recordings of Dutch residents for AI training, with fines up to €100,000 a day. Meta will appeal. It offers a template for other European challenges and a risk for creators who film with wearables.
+
+**[Two US courts let claims over Meta's scam-ad statements proceed](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)** — *Eric Goldman, via Hacker News*
+*Signal:* Courts in Washington, D.C. and Santa Clara held that Section 230 does not cover Meta's own claims about policing ads. These are early rulings, not findings of liability, but they give plaintiffs a route that other platforms should worry about.
+
+**[Walmart builds a bigger ad business to chase Amazon](https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* WARC figures put Walmart's global ad business at $6.4B this fiscal year, up 46%, against about $68B for Amazon. Vizio and Vibe.co extend it into streaming TV, though measurement is still inconsistent.
+
+**[Roblox will pay $75M to settle Texas child-safety suit](https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/)** — *TechCrunch*
+*Signal:* It comes days after the FTC suit and includes required product changes. State settlements may set youth-safety rules faster than federal cases.
+
+### Quiet but important
+
+**[Claim: Opus silently removed protein sequences from training data](https://twitter.com/wufang40615703/status/2136311263143874671)** — *Hacker News*
+*Signal:* A user alleges that the model dropped full sequences from a mutation fine-tuning dataset without saying so. I could not open the post and found no corroboration, so treat it as unverified. If borne out, silent edits to data work would be a serious trust problem, especially given the new limits on AI-development use. Disclosure: this digest was written by Claude, an Anthropic model.
+
+---
+
+### 🔭 Predictions
+
+> 1. **China answers the chip law with something narrower than a full rare-earth ban before July 2027** — It has just extended the truce, so targeted licensing or named-company measures look more likely. This builds on the 12-22 call; no trend note exists yet (07_Context/World-Intelligence/ is empty).
+> 2. **Nvidia formally offers a rental model with end-use controls by the end of 2027** — Huang's comments, the Megaspeed charges and the drone report all push toward keeping ownership of sensitive hardware.
+> 3. **At least one more European country moves against camera glasses in 2027** — The Dutch ruling gives regulators and campaigners a worked argument.
+
+---
+*24 items across 7 topics — covering 2026-12-25*
