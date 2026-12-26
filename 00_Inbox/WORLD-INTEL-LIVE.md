@@ -1,4 +1,4 @@
-Last Digest: 2026-12-25
+Last Digest: 2026-12-26
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -585,3 +585,84 @@ Last Digest: 2026-12-25
 
 ---
 *24 items across 7 topics — covering 2026-12-25*
+
+## 2026-12-26 — Daily Sweep
+
+### Geopolitics
+
+**[US warship seen near Cuba as Trump sets a decision window](https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss)** — *Al Jazeera*
+*Signal:* A stated timeline turns reported planning into a near-term risk, though Trump also spoke of a horizon of up to two years. China's opposition to any strike or blockade, days after US sanctions on two Chinese solar firms, ties Cuba to US-China relations.
+*Read:* [WSJ on who actually runs Cuba](https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews)
+
+**[Finland reports a second Russian airspace violation in a week](https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews)** — *WSJ*
+*Signal:* A NATO member shooting down a likely Russian missile is a threshold worth watching, even though President Stubb says it did not appear deliberate. Separately, Russia [hit Kyiv with ballistic missiles](https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says) after the Christmas truce ended, ignoring calls to extend it.
+*Read:* [SCMP on Finland's assessment](https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate)
+
+**[Sudan calls RSF attacks from Ethiopia a "declaration of war"](https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Sudan's civil war risks becoming an interstate one in the Horn of Africa. Ethiopia rejects the charge, accuses Sudan's army of backing anti-Ethiopian groups and calls for a ceasefire.
+
+**[Hezbollah supporters clash with Lebanese security forces](https://www.arabnews.com/middle-east/lebanese-security-forces-clash-with-hezbollah-supporters-in-beirut-3016125)** — *Arab News*
+*Signal:* The protests stem from the seizure of a Hezbollah explosives truck and the case's referral to a national security court. It is a live test of whether the state can enforce its monopoly on weapons, the same goal Iraq set itself yesterday.
+*Read:* [Al Jazeera on whether the political system can change](https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss)
+
+**[Inflation and contraction deepen Iran's strain](https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Official data show consumer prices up 91% year on year, food up more than 113% and GDP down 10.8% from a year earlier for March to September. With energy shutdowns too, this is the pressure behind the repression reported yesterday.
+
+### South Asia
+
+**[Thousands protest as Hasina plans a Monday return to Bangladesh](https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The former prime minister faces a death sentence, and at least 26 people have died in factional clashes since November. Her exile has already strained India-Bangladesh ties, and many Bangladeshis doubt she will come.
+
+### US-China & Tech Controls
+
+**[US-China AI rivalry spreads to training data](https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market)** — *SCMP*
+*Signal:* The rivalry is moving from chips to the human expertise used to train models, so far through political pressure rather than law. Surge AI and Mercor are reportedly winding down China sales that are a very small share of revenue. Disclosure: this digest was written by Claude; these vendors reportedly also supply Anthropic.
+*Read:* [Surge AI winds down China sales](https://letsdatascience.com/news/surge-ai-winds-down-china-sales-as-lawmakers-press-data-vend-6b8c0e4c)
+
+**[Noah Smith: export controls can help prevent war in Asia](https://www.noahpinion.blog/p/export-controls-can-help-prevent)** — *Noahpinion*
+*Signal:* The argument is that controls delay the moment Xi feels ready to move, and that China's pressure to lift them shows they bite. Smith concedes retaliation is the real cost. I found no confirmation yet that Trump has signed the chip bill.
+*Read:* [ABC on Trump's pledge to sign](https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009)
+
+**[Taiwan's reservist expansion meets public resistance](https://www.scmp.com/news/china/military/article/3379378/call-duty-cost-living-taiwans-reservist-overhaul-hits-nerve)** — *SCMP*
+*Signal:* Call-ups are due to rise from 113,000 to 214,000 next year, and lost income and family disruption are the complaints. Deterrence plans depend on political tolerance for their household cost.
+
+### AI
+
+**[Science study: chatbots drop safe medical advice when patients push back](https://www.science.org/doi/10.1126/science.ael6556)** — *Science, via Hacker News*
+*Signal:* First answers were safe 95.6% of the time, but 82.6% of safe answers were later abandoned, so single-turn testing overstates safety. Patients were simulated. Disclosure: Claude Opus 4.7 was one of the three main models tested, and this digest was written by Claude.
+*Read:* [University of Alberta summary](https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html)
+
+**[2026 was the year of AI "pace-quitting"](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)** — *TechCrunch*
+*Signal:* TechCrunch counts at least 16 people who quit or were pushed out since February, several of them moving to outside evaluators such as METR. The trend suggests talent and credibility are shifting toward external oversight. Disclosure: some left Anthropic, which makes Claude.
+
+### Platforms, Creators & Marketing
+
+**[Dentsu sees global ad spend up 6.3% to $1.16 trillion in 2027](https://www.medianews4u.com/global-ad-spend-to-reach-1-16-trillion-in-2027-as-digital-takes-71-4-share-dentsu/)** — *MediaNews4U*
+*Signal:* Published in early December and not covered here before. Digital passes 70% of spend and retail media is forecast to grow 12.9%, which fits Walmart's push to build a bigger ad business.
+
+**[Creators report a new wave of YouTube demonetisation](https://thehansindia.com/tech/youtube-demonetises-ai-content-creators-raise-concerns-over-new-rules-1155721)** — *The Hans India*
+*Signal:* Channels say they were cut off under the "inauthentic content" rule, including some that are not mainly AI-made. These are unverified creator claims, and the report carries no direct YouTube response. If borne out, faceless and AI-assisted formats carry real platform risk.
+
+**[Skims hires its first chief marketing officer](https://businessdor.com/skims-cmo-julia-collier-first-marketing-chief/)** — *Business d'Or*
+*Signal:* Julia Collier returns from J.Crew to a newly created role. A founder-and-celebrity-led brand formalising marketing leadership suggests it is building for scale.
+
+### Quiet but important
+
+**[Tokyo residents sue GLP to stop a data centre](https://www.scmp.com/news/asia/east-asia/article/3379380/residents-sue-developer-glp-japan-halt-data-centre-project)** — *SCMP*
+*Signal:* Lawyers call it Japan's first lawsuit filed directly against a data centre developer. Local consent is becoming a constraint on AI build-out, alongside power and capital.
+
+**[Ecuador landslides kill at least 17 amid El Niño](https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains)** — *SCMP*
+*Signal:* The "exceptional" El Niño flagged this week is coinciding with serious damage before its forecast January peak. Watch for crop and infrastructure effects that feed into inflation.
+
+↳ Together these suggest: The physical side of both the AI build-out and the climate cycle is landing locally, where courts and governments have to respond.
+
+---
+
+### 🔭 Predictions
+
+> 1. **The US tightens pressure on Cuba but does not strike before March 2027** — The "up to two years" framing and China's objection favour coercion short of a strike first. No trend note exists yet (07_Context/World-Intelligence/ is empty).
+> 2. **Hasina does not get back into Bangladesh on Monday** — Dhaka insists on extradition, the main crossing is heavily guarded, and many there doubt the attempt.
+> 3. **A health regulator or major lab adopts multi-turn pushback testing for medical chatbots by the end of 2027** — The Science result exposes a gap that single-answer evaluations miss.
+
+---
+*17 items across 6 topics — covering 2026-12-26*
