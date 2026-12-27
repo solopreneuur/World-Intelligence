@@ -1,4 +1,4 @@
-Last Digest: 2026-12-26
+Last Digest: 2026-12-27
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -666,3 +666,90 @@ Last Digest: 2026-12-26
 
 ---
 *17 items across 6 topics — covering 2026-12-26*
+
+## 2026-12-27 — Daily Sweep
+
+### Geopolitics
+
+**[Israel kills Hezbollah's chief of staff near Beirut](https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know)** — *Al Jazeera*
+*Signal:* Hezbollah confirmed the death of Abu Issa, whom Israel describes as leading the group's military rebuilding. This complicates disarmament, since Hezbollah can now argue it cannot give up weapons while under attack. It has suspended its airport sit-in for the funeral, not ended its campaign.
+
+**[US military aircraft and a warship close in on Cuba](https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast)** — *SCMP*
+*Signal:* A review of flight data showed at least 22 tankers repositioned to Florida over a day. Together with the [seizure of a Cuba-bound diesel shipment](https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss) by Dominican authorities with US agency help, this shows coercion tightening on fuel as well as force. It does not show a decision to strike.
+
+**[Falling debris from a Houthi missile kills two in Riyadh](https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh)** — *The National*
+*Signal:* Two women died and 24 people were hurt after Saudi air defences intercepted a cruise missile. These are reported as the first conflict deaths in Riyadh since October. The Houthis say they targeted power stations, so the war is now testing the Saudi capital's infrastructure.
+*Read:* [WSJ on the escalation](https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews)
+
+**[Thousands flee Sudan's Gallabat as fighting nears Ethiopia](https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The UN migration agency counts 5,000 people leaving in a single day. This follows yesterday's "declaration of war" language and moves the risk of an interstate conflict from rhetoric toward the border itself.
+
+**[The clue linking a chain of European disasters to sabotage](https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b?mod=rss_worldnews)** — *WSJ*
+*Signal:* Many explosions and fires that officials link to Russia happened before dawn, an unusual time for industrial accidents. The timing is circumstantial evidence, not proof. Alongside a [Russian drone crashing in Poland](https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory), it keeps pressure on NATO's definition of an attack.
+
+**[Serbia votes for president in the shadow of factory blasts](https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The student-backed candidate is seen as the frontrunner. A win would extend the protest movement's transfer of power from parliament to the presidency. Watch whether the losing side accepts the result.
+
+**[Trump's right-wing allies in South America hit a wall of discontent](https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4?mod=rss_worldnews)** — *WSJ*
+*Signal:* Falling polls, protests and election setbacks threaten a coalition Washington relies on for trade, migration and countering China. The alignment may prove shorter-lived than the election wins that built it.
+*Read:* [Colombia's president targets a 40% cut in bureaucratic costs](https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut)
+
+### Macro & Finance
+
+**[China's industrial profits rise 14.8% on AI demand](https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai)** — *Bloomberg*
+*Signal:* The figure covers January to November, while the [WSJ reports growth slowed in November](https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c?mod=rss_worldnews). The strong total leans on AI equipment, which fits the week's picture of weak consumer spending beside a hot AI supply chain.
+
+**[Bank of Korea drops its reference to further hikes](https://www.bloomberg.com/news/articles/2026-12-27/bok-drops-reference-to-rate-direction-in-annual-statement)** — *Bloomberg*
+*Signal:* The bank now ties next year's path to inflation, growth and financial stability without signalling a direction. It is a small break from the tightening tone elsewhere, including Canada, where Macklem says [every move "is live"](https://www.bloomberg.com/news/articles/2026-12-26/every-canada-rate-move-is-live-macklem-tells-globe-and-mail).
+
+**[US holiday retail sales rose 5.7%](https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html)** — *Mastercard SpendingPulse*
+*Signal:* Published December 22 and not covered here before. The preliminary figure runs to December 20, excludes gas and autos and is not adjusted for inflation, so real growth is much thinner than it looks. Electronics (up 18.4%) and online (up 13.7%) did the work, while in-store rose 2.9%.
+
+### AI
+
+**[Chinese developers adopt a "No Claude" licence](https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models)** — *SCMP*
+*Signal:* Ant Group's inclusionAI released a model that anyone except Anthropic may use, in protest at Claude's new limits on AI development work. The direct effect is small (one niche tabular model and at least one other project), but licences that exclude a named company could fragment open source. Disclosure: this digest was written by Claude, made by Anthropic, the target of the licence.
+*Read:* [Let's Data Science on the licence](https://letsdatascience.com/news/ant-groups-inclusionai-bars-anthropic-from-refineicl-2-with-17bcbe26)
+
+**[Laptop-sized open models trail the frontier by about 11 months](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** — *Epoch AI, via Hacker News*
+*Signal:* The average hides a widening gap, from 6.3 months in early 2024 to 16.2 now. Capability still reaches local hardware with a delay, so any limit enforced only by hosted providers has a shelf life.
+
+**[Why AI might reverse the science slowdown](https://www.exponentialview.co/p/three-ways-ai-unjams-science)** — *Exponential View*
+*Signal:* Azhar's team names silos, slow experiments and complexity as what holds discovery back. It is an argument rather than evidence, and it pairs with this week's point that lab testing is becoming the bottleneck.
+
+### Security
+
+**[AI-assisted hackers target Chinese corporate payment links to banks](https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report)** — *SCMP*
+*Signal:* The weak point is the connection between business software and banks, and at least one company reportedly lost millions of yuan. I could only read the summary of a second-hand report. Hong Kong's Livi Bank has also [suspended transfers over "unusual activity"](https://www.scmp.com/news/hong-kong/society/article/3379431/hong-kongs-livi-bank-suspends-fps-transfers-app-after-detecting-unusual-activity), with no stated link to AI.
+
+**[North Korea's crypto theft is reportedly powered by AI](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)** — *TechCrunch*
+*Signal:* Citing the WSJ, AI tools from Google, Anthropic, OpenAI and xAI were used in nearly every stage, while social engineering still opened the door. Provider safeguards did not stop a sanctioned state actor. Disclosure: Claude is one of the tools named.
+
+**[Critical Proxmox flaw gives container console users root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)** — *StepSecurity, via Hacker News*
+*Signal:* It is rated 9.9 and fixed for version 9, but no fixed package was found for versions 7 or 8. No exploitation had been reported as of December 25. Shared virtualisation hosts on older versions are the exposure.
+
+### Platforms, Creators & Marketing
+
+**[It's a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)** — *TechCrunch*
+*Signal:* Summarising a feature in The Cut: influencer budgets are reportedly rising, but more goes to platforms such as Meta and TikTok, and creators with 100,000 to 500,000 followers are squeezed. The evidence is anecdotal, though it fits the drop in YouTube view-based pricing covered this week.
+
+**[Amazon is in talks with Meta and OpenAI on agent access](https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says)** — *The Information*
+*Signal:* The FT report follows last week's Instinct deal. Amazon appears to be moving from blocking shopping agents to negotiating terms, which would decide who owns product discovery and the ad revenue attached to it.
+
+↳ Together these suggest: Marketing money and shopping discovery are both pooling at platforms, leaving mid-sized creators and independent intermediaries with less bargaining power.
+
+### Quiet but important
+
+**[Japan's word of the year is a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)** — *Nippon.com, via Hacker News*
+*Signal:* "Gyurareru" entering the national vocabulary suggests AI displacement is now a mainstream worry, even in a country short of workers. Expect it to shape politics as well as corporate messaging.
+
+---
+
+### 🔭 Predictions
+
+> 1. **Hezbollah does not answer the killing with a sustained campaign against Israel before February** — Its fight with the Lebanese government is the more pressing front, and a wider war would weaken its case at home.
+> 2. **Amazon agrees agent access with Meta or OpenAI by mid-2027 and keeps control of checkout** — This builds on the 12-22 call about charging outside agents; no trend note exists yet (07_Context/World-Intelligence/ is empty).
+> 3. **Saudi Arabia seeks a mediated off-ramp with the Houthis before July 2027** — Deaths in the capital and claimed strikes on power stations raise the cost of continuing.
+
+---
+*19 items across 6 topics — covering 2026-12-27*
