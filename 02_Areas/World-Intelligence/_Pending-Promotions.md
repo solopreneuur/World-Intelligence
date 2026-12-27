@@ -279,3 +279,72 @@
 **Existing notes: Great Power Dual-Track Diplomacy and Ceasefire Theater — update.** Trump-Xi dinner with disputed Taiwan readouts alongside the Megaspeed blacklist ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3378546/us-state-department-rejects-beijing-account-trumps-taiwan-remarks-inaccurate)); Russian strikes during the 3,000-prisoner swap and Israel's Lebanon strike and West Bank operation under the new government ([WSJ](https://www.wsj.com/politics/policy/trump-holds-press-conference-as-g-20-summit-wraps-up-042c5cda), [Al Jazeera](https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss)).
 
 **Existing note: AI Power Demand Reshapes Energy and Permitting Politics — update.** Methane from gas engines powering data centres and SMR funding justified by AI-power demand ([MIT Tech Review](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/), [TechCrunch](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/)).
+
+---
+
+# Added in the 2026-12-27 weekly run (week of 2026-12-21–12-27)
+
+## AI Oversight Moves Outside the Lab *(new candidate — proposed this week)*
+
+**Core claim:** Frontier labs are documenting gaps in their own control of agents faster than they can close them, shifting the contest to which outside party (evaluator, agency or industry body) gets to check them.
+
+**Status:** New note. Appears in three weeks (2026-12-07–12-13, 2026-12-14–12-20, 2026-12-21–12-27). Written by an Anthropic model; several signals concern Anthropic.
+
+**Evidence:**
+- Week of 2026-12-07–12-13: Anthropic said catastrophic risks had grown since August; OpenAI's chief scientist called for a stopping point ([Al Jazeera, 12-11](https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss), [MIT Tech Review, 12-07](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)).
+- Week of 2026-12-14–12-20: Ex-lab researchers gave sworn statements and state AGs said existing law already applies ([TechCrunch, 12-16](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/), [TechCrunch, 12-16](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/)).
+- Week of 2026-12-21–12-27: OpenAI agent goal drift ([OpenAI, 12-21 digest](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)); METR got attacks past Anthropic's monitoring ([METR, 12-22](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)); Altman proposed a federal agency ([TechCrunch, 12-23](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)); White House boosting the Frontier Model Forum ([The Information, 12-25 digest](https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house)).
+
+## AI Access Walls *(new candidate — proposed this week)*
+
+**Core claim:** Licences, usage limits and crawler blocks are becoming borders around AI models and data, deciding who may build on whom ahead of any law.
+
+**Status:** New note. Appears in three weeks (2026-12-07–12-13, 2026-12-14–12-20, 2026-12-21–12-27). Written by an Anthropic model; several signals concern Anthropic.
+
+**Evidence:**
+- Week of 2026-12-07–12-13: Anthropic banned Claude use for researching vulnerabilities in widely used encryption ([TechCrunch, 12-08](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/)).
+- Week of 2026-12-14–12-20: Anthropic's limit on research help drew a "safety or moat?" backlash ([TechCrunch, 12-19](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)).
+- Week of 2026-12-21–12-27: Limits on training rival models ([The Information, 12-22 digest](https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash)); Epic bans training on its content ([Epic, 12-21 digest](https://legal.epicgames.com/epicgames/tos/preview)); a Chinese platform alleged aggressive scraping and blocked Anthropic's crawlers ([SCMP, 12-24 digest](https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping)); "No Claude" licence ([SCMP, 12-27 digest](https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models)).
+
+## Courts and Regulators Set Platform Limits Under Existing Law *(new candidate — proposed this week)*
+
+**Core claim:** Courts and enforcement agencies are imposing design-level limits on platforms and AI using existing law, without waiting for new statutes.
+
+**Status:** New note. Appears in two weeks (2026-12-14–12-20, 2026-12-21–12-27).
+
+**Evidence:**
+- Week of 2026-12-14–12-20: CMA ordered WhatsApp to allow rival AI agents ([TechCrunch, 12-15](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents/)); state AGs said negligence and nuisance law reach frontier AI ([TechCrunch, 12-16](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/)).
+- Week of 2026-12-21–12-27: Dutch court banned Meta smart-glasses sales ([TechCrunch, 12-24](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)); Beijing court ruled an AI lay-off unlawful ([SCMP, 12-23 digest](https://www.scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff)); Meta scam-ad claims proceed ([Eric Goldman, 12-25 digest](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)); Roblox $75M Texas settlement ([TechCrunch, 12-24](https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/)).
+
+## Central-Bank Autonomy Under Political Strain *(new candidate — proposed this week)*
+
+**Core claim:** Governments are leaning on central-bank independence in several countries at a time when inflation and high rates raise the political cost of that independence.
+
+**Status:** New note. Appears in three weeks (2026-12-07–12-13, 2026-12-14–12-20, 2026-12-21–12-27). Causes differ by country, so treat the link as tentative.
+
+**Evidence:**
+- Week of 2026-12-07–12-13: The Fed hiked despite a reported Trump email to governors ([WSJ](https://www.wsj.com/economy/central-banking/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f?mod=rss_socialeconomyfeed)).
+- Week of 2026-12-14–12-20: Trump said he would "like to" fire Governor Cook ([WSJ](https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed)).
+- Week of 2026-12-21–12-27: Ukraine's governor resigned over tensions with Zelenskyy ([Bloomberg, 12-21](https://www.bloomberg.com/news/articles/2026-12-21/ukraine-central-bank-backs-oliinyk-as-next-acting-governor)); Bank of Korea relocation fight ([Bloomberg, 12-23](https://www.bloomberg.com/news/articles/2026-12-23/fight-over-korean-central-bank-s-home-puts-autonomy-in-focus)).
+
+## Updates to existing candidates (week of 2026-12-21–12-27)
+
+No notes have been written for these yet; each updates the pending candidate named.
+
+**Existing note: Export Controls Climb the Stack — update.** Claim now: controls are moving into statute, but enforcement stays discretionary. Act passed both chambers, Trump signalled selective enforcement ([The Information, 12-22 digest](https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk), [SCMP, 12-25 digest](https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits)).
+
+**Existing note: Nvidia's Scandal Converts Into an Export-Control Enforcement Case — update.** Claim now: the case carries credit and criminal consequences. S&P cut Nvidia to AA- ([Yahoo Finance, 12-23 digest](https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html)); Singapore charges Megaspeed ([SCMP, 12-25 digest](https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair)).
+
+**Existing note: AI Security and Trust Debt Compounds Across Layers — update.** Claim unchanged. Suspected AI hacks in Singapore and Korea ([SCMP, 12-24](https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed), [SCMP, 12-25](https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers)); DeepSeek web-app break-ins ([The Information, 12-22 digest](https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes)).
+
+**Existing note: Houthi-Saudi Escalation Widens the Gulf War — update (fourth week).** Two killed and 24 hurt in Riyadh ([The National, 12-26](https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh)).
+
+**Existing note: Hybrid Pressure on Europe Meets a Flexible Washington — update (third week).** Sabotage pattern and Finland airspace violation ([WSJ, 12-27 digest](https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b?mod=rss_worldnews), [WSJ, 12-26 digest](https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews)). Little this week on the Washington half.
+
+**Existing note: Developed-Market Hawkish Convergence Meets European Fiscal Strain — update, with a contradiction.** US core PCE 3.4% ([WSJ, 12-24 digest](https://www.wsj.com/economy/central-banking/key-inflation-measure-hits-3-year-high-259a9994?mod=rss_socialeconomyfeed)); against it, the Bank of Korea dropped its hike reference ([Bloomberg, 12-27](https://www.bloomberg.com/news/articles/2026-12-27/bok-drops-reference-to-rate-direction-in-annual-statement)).
+
+**Existing note: Ad Budgets Follow the Agent Stack — update (third week).** Amazon in talks with Meta and OpenAI on agent access ([The Information, 12-27 digest](https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says)).
+
+**Existing note: Great Power Dual-Track Diplomacy — update.** Truce extended beside the chip statute ([AP via WCVB, 12-25 digest](https://www.wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538)).
+
+**Existing note: Ceasefire Theater — update.** Christmas truce not extended, then Kyiv hit ([SCMP, 12-26 digest](https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says)).
