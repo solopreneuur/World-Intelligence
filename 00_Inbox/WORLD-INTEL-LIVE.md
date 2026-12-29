@@ -1,4 +1,4 @@
-Last Digest: 2026-12-28
+Last Digest: 2026-12-29
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -135,3 +135,122 @@ No trend notes exist yet in 07_Context/World-Intelligence, so these have nothing
 
 ---
 *25 items across 9 topics — covering December 27-28, 2026*
+
+## 2026-12-29 — Daily Sweep
+
+### Geopolitics
+
+**[Trump calls the Cuba strike "Phase One"](https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709)** — *NBC News*
+*Signal:* This is a looser frame than the "limited operation" in yesterday's digest. Cuba has cut diplomatic ties, Trump has threatened more strikes if it retaliates or refuses unspecified demands, and he has acknowledged no explicit sign of a planned attack on the US. He also said he does not expect another round for now. Some analysts read it as pressure for regime change or economic concessions, which is interpretation, not established fact.
+*Read:* [Motives and doubts](https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba) · [Analysts question the drone threat](https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure)
+
+**[China backs Cuba while calling 2026 a "historic" year for US ties](https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity)** — *SCMP*
+*Signal:* Wang Yi condemned the strike but kept the door to Washington open, and his speech did not mention the chip export law. Beijing appears to value the trade truce, now running to July, above a costly defence of a partner.
+*Read:* [Wang's year-end speech](https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties)
+
+**[Iran rejects a US bid for direct talks](https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db?mod=rss_worldnews)** — *WSJ*
+*Signal:* A December 5 letter from Vance and Bessent sought talks "to avoid escalation" but offered no upfront relief from sanctions or the blockade. Iranian officials call it propaganda. With the offer now public and rebuffed, the risk of renewed escalation looks higher.
+*Read:* [Axios on the letter](https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks)
+
+**[Another Qatari gas carrier is hit in the Strait of Hormuz](https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz)** — *Al Jazeera*
+*Signal:* The fourth such incident involving a Qatari carrier in Gulf waters this month. No one has been named for this one, though Qatar called Iran's targeting of a carrier on December 22 a hostile act. Repeated hits on LNG shipping are a structural energy risk, and South Korea has just widened its naval mission toward the strait.
+*Read:* [South Korea's deployment vote](https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push)
+
+**[Thousands flee as the Sudan-Ethiopia border heats up](https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise)** — *Al Jazeera*
+*Signal:* Fighting near Gallabat has closed the crossing, and the UN, AU and several other governments are warning of regional spillover. Ethiopia's side denies Friday's attack was launched from its territory. The interstate risk flagged yesterday is building.
+
+---
+
+### US-China
+
+**[Pentagon drops memory maker CXMT from its Chinese military list](https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows)** — *SCMP*
+*Signal:* Reporting ties this to a court ruling on due process rather than a new finding, and the Pentagon can relist. It still cuts against the hardening seen in Congress and helps a leading Chinese DRAM maker.
+*Read:* [What restrictions remain](https://geekradar.co/article/cxmt-pentagon-list-section-5949-memory-procurement)
+
+---
+
+### US Macro
+
+**[Goods trade deficit hits a record $162.7 billion](https://www.bloomberg.com/news/articles/2026-12-28/us-merchandise-trade-deficit-unexpectedly-widens-to-record)** — *Bloomberg*
+*Signal:* Capital goods imports reached $181.5 billion, up 76.9% on a year earlier and nearly half of all goods imports. Commentators attribute the surge largely to AI infrastructure. The buildout is sending demand abroad, which may weigh on Q4 GDP estimates and sits awkwardly with trade policy aimed at shrinking the gap.
+*Read:* [Breakdown of the advance data](https://leprivatebanker.com/2026/12/28/u-s-goods-trade-deficit-widens-to-a-record-162-7-billion-in-november-as-capital-goods-imports-hit-181-5-billion/)
+
+---
+
+### Global Macro
+
+**[How Germany came to import more machinery from China than it exports](https://www.scmp.com/economy/global-economy/article/3379563/how-did-germany-end-importing-more-machinery-china-it-exports)** — *SCMP*
+*Signal:* Quiet but important. Machinery was a pillar of the German model, so this shift is likely to strengthen the case inside the EU for trade defences.
+
+---
+
+### AI
+
+**[Anthropic confirms and removes a hidden device check in Claude Desktop](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)** — *Anthropic (via Hacker News)*
+*Signal:* This settles what yesterday's digest could not confirm. From December 15 to 27, the app collected hashed hardware identifiers and device and network details from under 10% of consumer accounts, to catch account abuse. Anthropic says it read no chats or files, admits the code was broader than needed, and says it is deleting the data except where legally required to keep it. Undisclosed collection by a lab that sells on trust will invite privacy questions. (Disclosure: this digest is written by Claude, an Anthropic model.)
+*Read:* [The Information](https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling)
+
+**[Anthropic's new model blocks are pushing away some safety researchers](https://www.theinformation.com/articles/anthropic-alienates-safety-researchers-latest-blocks)** — *The Information*
+*Signal:* Based on the teaser; the article is paywalled. Some researchers are reportedly moving to other providers, which shows a cost of broad restrictions: the people studying risks can lose access too.
+
+**[UK regulator warns against giving AI agents bank logins](https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents)** — *Al Jazeera*
+*Signal:* The FCA also told tech firms they could face action if their agents provide regulated services, and HSBC already bans agent access. Who may act on a customer's behalf is becoming a regulatory fight.
+
+**[Matt Stoller predicts the Fed pops the AI bubble in 2027](https://www.thebignewsletter.com/p/predictions-for-2027-trump-will-resign)** — *BIG*
+*Signal:* A deliberately bold forecast (it also has Trump resigning), judged here from its summary only. The useful part is the mechanism to watch: rate rises meeting an expensive buildout.
+
+**[Ant Group's robotics arm raises 6 billion yuan in its first round](https://www.theinformation.com/briefings/ant-groups-robotics-arm-raises-840-million)** — *The Information*
+*Signal:* More than 20 investors backed a developer of models for humanoid robots. It adds to yesterday's signal about China's robotics base.
+
+↳ Together these suggest: the AI buildout now appears large enough to show up in trade data, so its sensitivity to interest rates is the thing to watch.
+
+---
+
+### Tech and Cyber
+
+**[Attacker compromised Ansible Galaxy, a widely used automation registry](https://lava.security/blog/ansible-galaxy-compromise)** — *Lava (via Hacker News)*
+*Signal:* The security firm dates the attack to December 7, almost three weeks before it was found, and the registry is offline. Automation content often runs with high privileges, so anyone who pulled from it since then should verify what they installed. How much was altered is not yet known.
+
+**[Four cybersecurity predictions for 2027](https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/)** — *MIT Technology Review*
+*Signal:* The sharpest one: rushed patching of AI-discovered bugs will itself cause outages. Software-maker liability is likely to become a bigger argument.
+
+---
+
+### Energy
+
+**[Cheap batteries extend solar into the night](https://www.exponentialview.co/p/solar-after-sunset)** — *Exponential View*
+*Signal:* Azhar's model has AI data centres running nearly around the clock on solar plus batteries at about $82/MWh. Grid queues and transformer waits are real constraints, and the cost figure is a model output, not a market result.
+
+---
+
+### Platforms and Marketing
+
+**[Senate Democrats say a $300M TikTok settlement was routed to Trump projects](https://www.theinformation.com/briefings/300-million-tiktok-settlement-payment-routed-commerce-department-fund-trump-projects)** — *The Information*
+*Signal:* An allegation of a potential breach of federal law, based on the teaser. With Democrats taking Congress on January 3, expect oversight questions.
+
+**[Dentsu sees global ad spend up 6.3% to $1.16 trillion in 2027](https://www.dentsu.com/news-releases/global-ad-market-set-to-outperform-as-growth-forecast-to-surge-to-6-3-percent-in-2027)** — *Dentsu (released December 2, background)*
+*Signal:* Digital passes 70% of spend, and retail media is the fastest-growing channel (+12.9%). WARC forecasts faster 7.9% growth but calls it a slowdown, so compare direction rather than totals.
+*Read:* [WARC forecast](https://www.adnews.com.au/news/warc-global-ad-spend-growth-to-slow-to-7-9-in-2027)
+
+---
+
+### Consumer Brands
+
+**[Fashion startups test whether shoppers can spot AI ads](https://www.modernretail.co/operations/consumers-hate-ai-ads-what-if-they-cant-tell/)** — *Modern Retail*
+*Signal:* If AI imagery passes unnoticed, the pressure moves from consumer taste to disclosure rules, and budgets for models and shoots are exposed.
+
+**[Uniqlo grew its North American business 35% in 2026](https://www.glossy.co/fashion/how-uniqlo-grew-its-north-american-business-by-35-in-2026/)** — *Glossy*
+*Signal:* One data point that affordable, quality basics are winning budget-conscious shoppers.
+
+---
+
+### 🔭 Predictions
+
+No trend notes exist yet in 07_Context/World-Intelligence, so these have nothing there to build on or contradict.
+
+> 1. **AI hardware imports become a trade-policy fight in Q1 2027** — a record deficit driven by capital goods is hard for a tariff-minded White House to ignore.
+> 2. **Congress fails to bind the president on Cuba before April** — hearings are likely, a veto-proof war powers measure is not. Yesterday's call for talks still stands, but "Phase One" weakens it.
+> 3. **At least one victim of tampered Ansible content surfaces by the end of January** — a window of nearly three weeks in privileged automation is long enough to be used.
+
+---
+*20 items across 9 topics — covering December 28-29, 2026*
