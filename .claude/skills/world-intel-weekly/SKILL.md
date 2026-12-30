@@ -16,6 +16,10 @@ happens only through the two promote skills, never here.
 - Full read of 00_Inbox/WORLD-INTEL-LIVE.md.
 - Scan every existing trend note in 07_Context/World-Intelligence/ to check for
   continuations or contradictions.
+- Scan every candidate evidence file in
+  02_Areas/World-Intelligence/_Promotions/. Those files hold the running
+  history. Do not treat 02_Areas/World-Intelligence/_Pending-Promotions.md as
+  the archive.
 - Read the last 3 briefings in 02_Areas/World-Intelligence/_Briefings/ so you
   can tell which patterns have appeared across 2 or more weeks.
 - If the live file holds no digests, write a short note saying so to
@@ -51,12 +55,29 @@ Patterns with staying power, meaning they appear across 2 or more weeks, are
 candidates for permanent trend notes in 07_Context/World-Intelligence/.
 One-week stories stay in the briefing.
 
-Do not write the notes. Instead, append each candidate to
-02_Areas/World-Intelligence/_Pending-Promotions.md with:
-- Proposed trend name
-- One sharp sentence stating the core claim
-- The evidence: dated signals with source URLs, and which weeks it appeared in
-- Whether it is a new note or an update to an existing one (name the note)
+Do not write the Context notes. Keep the running evidence in one markdown file
+per trend under 02_Areas/World-Intelligence/_Promotions/, using
+02_Areas/World-Intelligence/_Templates/promotion-evidence-template.md.
+
+For each candidate or promoted trend that moved this week:
+- Create the evidence file if it is a new candidate.
+- Append this week's dated signals, with source URLs, to that file.
+- Update the core claim or status in the file if the week's evidence changed
+  them.
+- If the pattern is already a Context note, still record the week's evidence
+  in the matching _Promotions file and mark the pending entry as an update to
+  that note. Do not edit 07_Context/.
+
+Then rewrite 02_Areas/World-Intelligence/_Pending-Promotions.md from scratch.
+Do not append last week's full history. The pending file, and the GitHub issue
+copied from it, may contain only:
+- This week's new evidence and status changes
+- One short line per remaining candidate or proposed update, linking to its
+  evidence file
+- Held candidates, if any, as one line each
+
+Keep that pending file well under 20,000 characters. Full history stays in the
+per-trend files.
 
 ## Step 5: Your takes, tested
 
