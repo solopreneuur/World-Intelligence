@@ -26,7 +26,6 @@ jobs:
     env:
       TZ: America/New_York
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-      PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
       GMAIL_USER: ${{ secrets.GMAIL_USER }}
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
       EMAIL_TO: ${{ secrets.EMAIL_TO }}
@@ -39,6 +38,7 @@ jobs:
         env:
           FORCE: ${{ inputs.force }}
         run: |
+          echo "RUN_DATE=$(date +%F)" >> "$GITHUB_ENV"
           if [ "$FORCE" != "true" ] && ls "02_Areas/World-Intelligence/_Briefings/$(date +%F)"* >/dev/null 2>&1; then
             echo "already_done=true" >> "$GITHUB_OUTPUT"
             echo "Today's briefing already exists. Skipping the rest of this run."
@@ -68,7 +68,7 @@ jobs:
         run: |
           if [ -f 00_Inbox/WORLD-INTEL-LIVE.md ]; then
             mkdir -p 02_Areas/World-Intelligence/_Archive
-            cp 00_Inbox/WORLD-INTEL-LIVE.md "02_Areas/World-Intelligence/_Archive/LIVE-$(date +%F).md"
+            cp 00_Inbox/WORLD-INTEL-LIVE.md "02_Areas/World-Intelligence/_Archive/LIVE-$RUN_DATE.md"
           else
             echo "No live file found, skipping archive"
           fi
@@ -93,41 +93,67 @@ jobs:
           set +e
           claude -p "/world-intel-weekly" \
             --permission-mode acceptEdits \
-            --allowedTools "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(python3 .claude/scripts/rss_ingest.py *),Bash(date *),mcp__perplexity" > _run/run.log 2>&1
-          echo "CLAUDE_EXIT=$?" >> "$GITHUB_ENV"
-          exit 0
+            --allowedTools "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(python3 .claude/scripts/rss_ingest.py *),Bash(date *),Bash(TZ=America/New_York date *),Bash(python3 .claude/scripts/validate_run.py *)" > _run/run.log 2>&1
+          code=$?
+          echo "CLAUDE_EXIT=$code" >> "$GITHUB_ENV"
+          exit "$code"
+
+      - name: Validate
+        if: steps.check.outputs.already_done != 'true'
+        run: |
+          python .claude/scripts/validate_run.py weekly --date "$RUN_DATE" > _run/validation.txt 2>&1 ||
+            { cat _run/validation.txt; exit 1; }
+          cat _run/validation.txt
 
       - name: Commit results to the vault
+        id: commit
         if: steps.check.outputs.already_done != 'true'
         run: |
           git config user.name "world-intel-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A
-          git diff --cached --quiet || git commit -m "World Intel weekly $(date +%F)"
-          git pull --rebase
+          # Only the files a weekly run may write. Never logs, never 07_Context/.
+          git add 00_Inbox/WORLD-INTEL-LIVE.md 02_Areas/World-Intelligence
+          git diff --cached --quiet || git commit -m "World Intel weekly $RUN_DATE"
+          git pull --rebase --autostash
           git push
+
+      - name: Explain the failure
+        if: (failure() || cancelled()) && steps.check.outputs.already_done != 'true'
+        run: |
+          mkdir -p _run
+          {
+            echo "# Weekly compression failed - ${RUN_DATE:-$(date +%F)}"
+            echo
+            echo "## What failed"
+            echo
+            if [ -z "${CLAUDE_EXIT:-}" ]; then
+              echo "Claude Code did not finish: an earlier step failed, or the run timed out or was cancelled."
+            elif [ "$CLAUDE_EXIT" != "0" ]; then
+              echo "Claude Code exited with code $CLAUDE_EXIT."
+            elif [ -s _run/validation.txt ] && ! grep -q '^OK:' _run/validation.txt; then
+              echo "The output did not pass validation:"
+              echo
+              cat _run/validation.txt
+            else
+              echo "A step after validation failed. Open the run to see which one."
+            fi
+            echo
+            echo "Nothing from this run should be on main, and the live file was not reset there."
+            echo
+            echo "## Full run on GitHub"
+            echo
+            echo "$RUN_URL"
+          } > _run/failure.md
+          cat _run/failure.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Email
         if: always() && steps.check.outputs.already_done != 'true'
         run: |
-          mkdir -p _run
-          if [ -s _run/last-weekly.md ]; then
-            python .claude/scripts/send_email.py "Weekly Briefing - week ending $(date '+%b %-d')" _run/last-weekly.md
+          if [ ! -f _run/failure.md ]; then
+            python .claude/scripts/send_email.py "Weekly Briefing - week ending $(date '+%b %-d')" \
+              "02_Areas/World-Intelligence/_Briefings/$RUN_DATE Weekly Briefing.md"
           else
             {
-              echo "# Weekly compression did not produce a briefing"
-              echo
-              echo "## What failed"
-              echo
-              if [ -n "${CLAUDE_EXIT:-}" ]; then
-                echo "Claude Code ran but wrote no output (exit code $CLAUDE_EXIT)"
-              else
-                echo "Claude Code never started; an earlier step (checkout or install) failed"
-              fi
-              echo
-              echo "## Full run on GitHub"
-              echo
-              echo "$RUN_URL"
               echo
               echo "## Last 30 lines of the log"
               echo
@@ -136,22 +162,37 @@ jobs:
               else
                 echo "(no log was written)"
               fi
-            } > _run/failure.md
+            } >> _run/failure.md
             python .claude/scripts/send_email.py "Weekly Briefing FAILED - $(date +%F)" _run/failure.md
           fi
 
       - name: Open approval issue
-        if: always() && steps.check.outputs.already_done != 'true'
+        # Only when the briefing was validated and saved, even if the email failed.
+        if: ${{ !cancelled() && steps.commit.outcome == 'success' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           F="02_Areas/World-Intelligence/_Pending-Promotions.md"
-          if [ -s "$F" ]; then
-            mkdir -p _run
-            python3 .claude/scripts/promotions_issue.py --out _run/promotions-issue.md
+          [ -s "$F" ] || exit 0
+          trap 'echo "The briefing was saved, but the approval issue could not be opened or updated." >> "$GITHUB_STEP_SUMMARY"' ERR
+          python3 .claude/scripts/promotions_issue.py --out _run/promotions-issue.md
+          # One issue per week, named for the Sunday the week ends on, so a late
+          # or forced run finds the issue that is already there.
+          WEEK=$(date -d "$RUN_DATE -$(date -d "$RUN_DATE" +%w) days" +%F)
+          TITLE="Trend promotions - $WEEK"
+          gh issue list --label promotions --state all --limit 200 --json number,state,title \
+            --jq '.[] | [.number, .state, .title] | @tsv' > _run/issues.tsv
+          FOUND=$(awk -F'\t' -v t="$TITLE" '$3 == t { print $1, $2; exit }' _run/issues.tsv)
+          read -r NUMBER STATE <<< "$FOUND" || true
+          if [ -z "$NUMBER" ]; then
             gh issue create \
-              --title "Trend promotions - $(date +%F)" \
+              --title "$TITLE" \
               --label promotions \
               --assignee "${{ github.repository_owner }}" \
               --body-file _run/promotions-issue.md
+          elif [ "$STATE" = "OPEN" ]; then
+            echo "Issue #$NUMBER is already open for this week. Refreshing its text."
+            gh issue edit "$NUMBER" --body-file _run/promotions-issue.md
+          else
+            echo "Issue #$NUMBER for this week is already closed. Not opening another."
           fi
