@@ -147,9 +147,11 @@ jobs:
         run: |
           F="02_Areas/World-Intelligence/_Pending-Promotions.md"
           if [ -s "$F" ]; then
+            mkdir -p _run
+            python3 .claude/scripts/promotions_issue.py --out _run/promotions-issue.md
             gh issue create \
               --title "Trend promotions - $(date +%F)" \
               --label promotions \
               --assignee "${{ github.repository_owner }}" \
-              --body-file "$F"
+              --body-file _run/promotions-issue.md
           fi
