@@ -39,6 +39,15 @@ Trump-Xi dinner with disputed Taiwan readouts alongside the Megaspeed blacklist 
 
 Christmas truce not extended, then Kyiv hit ([SCMP, 12-26 digest](https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says)).
 
+### Gulf war widening: Houthi-Saudi escalation
+
+Folded in from the rejected standalone candidate "Houthi-Saudi Escalation Widens the Gulf War". The candidate's claim was that the Houthi campaign moved to symbolic targets in Riyadh and drew a much heavier Saudi response as Iran's control over its partners weakened.
+
+- Week of 2026-11-30–12-06: Houthi missile debris hit an office tower in central Riyadh while Doha talks called for "intensified diplomacy" ([SCMP](https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack)).
+- Week of 2026-12-07–12-13: Kingdom Tower strike with 13 wounded ([WSJ](https://www.wsj.com/world/middle-east/houthis-strike-landmark-skyscraper-in-riyadh-wounding-13-efd0ad27?mod=rss_worldnews)); fifth Houthi strike on a Riyadh tower since November plus a Red Sea power plant ([SCMP](https://www.scmp.com/news/world/middle-east/article/3377049/houthis-strike-landmark-saudi-skyscraper-power-plant-yemen-conflict-escalates)); 133 Saudi-led strikes on Sanaa in 24 hours ([Al Jazeera](https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss)); Taiz siege day 70 ([Al Jazeera](https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss)).
+- Week of 2026-12-14–12-20: The Saudi-led coalition said a Houthi drone hit a Jeddah gas facility after a warning about Saudi Red Sea ports ([Al Jazeera](https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss)).
+- Week of 2026-12-21–12-27: Two killed and 24 hurt in Riyadh ([The National, 12-26](https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh)).
+
 ## Significance
 If announcements stop predicting behavior, every later truce is discounted on arrival. Humanitarian pauses, energy ceasefires and summit language then lose their power to change planning.
 

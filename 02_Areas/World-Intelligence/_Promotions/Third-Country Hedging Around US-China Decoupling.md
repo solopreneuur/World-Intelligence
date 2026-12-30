@@ -1,5 +1,5 @@
 ---
-status: candidate            # candidate | held | promoted
+status: promoted            # candidate | held | promoted
 updated: 2026-12-30
 para: area
 tags: [world-intel, promotion]
