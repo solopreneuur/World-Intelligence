@@ -59,6 +59,7 @@ jobs:
       - name: Promote approved trends
         run: |
           claude -p "/world-intel-promote-auto" \
+            --model opus \
             --permission-mode acceptEdits \
             --allowedTools "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(python3 .claude/scripts/rss_ingest.py *),Bash(date *),Bash(TZ=America/New_York date *)" > _run/run.log 2>&1
 

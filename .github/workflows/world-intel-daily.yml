@@ -83,6 +83,7 @@ jobs:
           mkdir -p _run
           set +e
           claude -p "/world-intel-daily$MODE" \
+            --model opus \
             --permission-mode acceptEdits \
             --allowedTools "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(python3 .claude/scripts/rss_ingest.py *),Bash(date *),Bash(TZ=America/New_York date *),Bash(python3 .claude/scripts/publish_daily.py *),Bash(python3 .claude/scripts/validate_run.py *)" > _run/run.log 2>&1
           code=$?

@@ -162,6 +162,7 @@ This allows file work in the vault, web fetch and search, the date command, and 
 How the scheduled runs call Claude Code, per the [official headless docs](https://code.claude.com/docs/en/headless):
 
 - `claude -p "/world-intel-daily"` runs a skill non-interactively. Skills invoked by slash command work in `-p` mode.
+- `--model opus` runs the latest Opus. Without it, a run uses whatever the account's default model is that day.
 - `--permission-mode acceptEdits` lets it write files without asking.
 - `--allowedTools "..."` passes the same allow list as `settings.json` on the command line, so the headless run has its tools without a prompt.
 - Before `claude -p`, each workflow runs a "Trust the workspace" step that sets `hasTrustDialogAccepted` for the checkout in `~/.claude.json`, so the first-run trust prompt never blocks the run.
@@ -1076,6 +1077,7 @@ jobs:
           mkdir -p _run
           set +e
           claude -p "/world-intel-daily$MODE" \
+            --model opus \
             --permission-mode acceptEdits \
             --allowedTools "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(python3 .claude/scripts/rss_ingest.py *),Bash(date *),Bash(TZ=America/New_York date *),Bash(python3 .claude/scripts/publish_daily.py *),Bash(python3 .claude/scripts/validate_run.py *)" > _run/run.log 2>&1
           code=$?
@@ -1258,6 +1260,7 @@ jobs:
           mkdir -p _run
           set +e
           claude -p "/world-intel-weekly" \
+            --model opus \
             --permission-mode acceptEdits \
             --allowedTools "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(python3 .claude/scripts/rss_ingest.py *),Bash(date *),Bash(TZ=America/New_York date *),Bash(python3 .claude/scripts/validate_run.py *)" > _run/run.log 2>&1
           code=$?
@@ -1515,6 +1518,7 @@ jobs:
       - name: Promote approved trends
         run: |
           claude -p "/world-intel-promote-auto" \
+            --model opus \
             --permission-mode acceptEdits \
             --allowedTools "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(python3 .claude/scripts/rss_ingest.py *),Bash(date *),Bash(TZ=America/New_York date *)" > _run/run.log 2>&1
 
