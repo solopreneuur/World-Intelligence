@@ -1,4 +1,4 @@
-Last Digest: 2026-12-30
+Last Digest: 2026-12-31
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -397,3 +397,154 @@ No trend notes exist yet in 07_Context/World-Intelligence, so these have nothing
 
 ---
 *26 items across 10 topics — covering December 29-30, 2026*
+
+## 2026-12-31 — Daily Sweep
+
+### Geopolitics
+
+**[Oil jumps on reports Trump is weighing new strikes on Iran](https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss)** — *Al Jazeera*
+*Signal:* The New York Times and Axios cite unnamed officials, and the Times says Trump has not decided and has pulled back several times this year. Iran's military says 13 vessels hit mines in two days, a claim the article does not verify. The exposed point is the ship-to-ship traffic keeping Gulf oil moving, which one analyst says Iran could target in response. Thin holiday trading may be exaggerating the price move.
+
+**[Trump bans money transfers to Somalia](https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss)** — *Al Jazeera*
+*Signal:* Remittances are about 24% of Somalia's GDP, though the US share is unclear. The White House says the money helps fund al-Shabab but gave no specific evidence for its claim about welfare fraud proceeds. Somalia's central bank warns that transfers will move to informal networks that are harder to monitor. The wider precedent is a remittance cutoff aimed at a whole country.
+
+**[Ukrainian special forces aided Sudanese rebels accused of massacre](https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479?mod=rss_worldnews)** — *WSJ*
+*Signal:* WSJ reports that Kyiv's soldiers took part in the siege of El Fasher. Quiet but important: it could cost Ukraine moral standing with the governments that fund it, and it shows how far Sudan's war has drawn in outsiders.
+
+---
+
+### US-China
+
+**[China gains from America's fight with Canada](https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0?mod=rss_worldnews)** — *WSJ*
+*Signal:* Carney is urging "middle powers" to depend less on the US economy and the dollar, and Beijing is moving into the gap. This fits the existing trend note on third-country hedging. A close US ally making the case matters more than any single deal.
+
+**[China's new anti-spy rules cover AI, drones and financial assets](https://www.scmp.com/news/china/politics/article/3379931/chinas-new-anti-spy-rules-target-ai-and-drones-codify-powers-inspect-financial-assets)** — *SCMP*
+*Signal:* The 46-article text sets out how the anti-spying law is enforced and codifies powers to inspect financial assets. Clearer rules are not looser ones. Foreign firms doing research, due diligence or data work in China face the most added risk.
+
+**[China's chip supply chain faces surging demand and stubborn bottlenecks](https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027)** — *SCMP*
+*Signal:* Tighter US controls are handing local suppliers a larger home market, while production limits hold them back. State media also hints at coming breakthroughs at Z.ai, which is messaging until a product appears.
+*Read:* [The state media commentary](https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs)
+
+---
+
+### US Macro
+
+**[Fed minutes: unanimous hike, with more to come](https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm)** — *Federal Reserve*
+*Signal:* The 12-0 vote took rates to 4-4.25%, and officials said further increases would "likely be appropriate". Some fear inflation is becoming entrenched, and a couple were open to larger moves. Some also said financing costs have led firms to reconsider marginal or speculative AI projects, an early sign that rates are reaching the buildout.
+*Read:* [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike) · [WSJ](https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e?mod=rss_socialeconomyfeed)
+
+**[Trump puts a 15% tariff on refined copper from January 1](https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1)** — *Bloomberg*
+*Signal:* The rate rises to 30% in 2028. One analyst puts US stocks at about 1.7 million tonnes, roughly a year of use, so domestic shortages are not the near-term problem. Holders of metal already in the US gain, while buyers elsewhere face tighter supply. Reports conflict on exemptions, and Chile is expected to ask for one.
+*Read:* [Analyst reaction](https://kfgo.com/2026/12/31/reaction-to-us-imposing-import-tariffs-on-refined-copper/)
+
+↳ Together these suggest: trade policy and a possible Iran strike are both pushing input costs up while the Fed is still trying to bring inflation down.
+
+**[The case that the US economy has room to run](https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1?mod=rss_socialeconomyfeed)** — *WSJ*
+*Signal:* Greg Ip argues that growth was brisk in 2026 despite a labor force that stopped growing, and that AI's largest benefits are still ahead. It is a useful counterweight to the bubble story. Strong growth is also a reason for the Fed to keep raising rates.
+
+---
+
+### Global Macro
+
+**[China's factories end 2026 in contraction as the AI boom cools](https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline)** — *Bloomberg*
+*Signal:* This is the third monthly decline, with high-tech manufacturing now part of the weakness. Exports tied to AI had been covering for poor demand at home, so slower AI trade would remove the main support just as consumer subsidies narrow.
+
+**[India's central bank warns on household debt](https://www.bloomberg.com/news/articles/2026-12-31/india-s-central-bank-flags-concerns-over-rising-household-debt)** — *Bloomberg*
+*Signal:* Households are borrowing more to fund consumption, not assets. That makes growth look stronger than incomes support, and rate rises make the debt harder to carry.
+
+**[South Korea's inflation speeds up despite three rate hikes](https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes)** — *Bloomberg*
+*Signal:* The central bank had just dropped its reference to rate direction, which looked like a pause. December's surprise reopens the question and weakens the view that Asia's tightening cycle has peaked.
+
+---
+
+### AI
+
+**[SpaceX cut off staff access to Claude after a distillation complaint](https://www.theinformation.com/briefings/spacex-cut-employee-access-anthropic-claude-following-distillation)** — *The Information, citing The New York Times*
+*Signal:* Anthropic reportedly complained that SpaceX engineers covertly used Claude's output to train Grok. Distillation has mostly been framed as a Chinese threat, and this puts the same accusation between US rivals. Expect tighter access terms for corporate customers that also build models. (Disclosure: this digest is written by Claude, an Anthropic model.)
+
+**[Nobody can easily see how much AI debt insurers hold](https://www.theinformation.com/articles/tried-track-insurers-ai-debt-holdings-it-easy)** — *The Information*
+*Signal:* Based on the teaser; the article is paywalled. Hundreds of billions of dollars have been borrowed for chips and data centers. If insurers hold a large share, the final risk sits with policyholders and annuity savers, and it is hard to measure from outside.
+
+↳ Together with the Fed minutes, these suggest: AI credit is getting more expensive at the same time as it becomes harder to trace who holds it.
+
+**[Microsoft's AI chief predicts a serious loss-of-control incident in 2027](https://www.scmp.com/news/world/united-states-canada/article/3379868/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027)** — *SCMP*
+*Signal:* Mustafa Suleyman paired the warning with a forecast of medical breakthroughs. It is a prediction, not evidence, and it comes from an executive with a stake in how oversight is written. It still sets the tone for February's House hearing.
+
+**[California's AI image-labeling law now reaches small tools](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)** — *Reclaim The Net (via Hacker News)*
+*Signal:* The source is an advocacy site opposed to the law. It says SB 1000 removed the one-million-user threshold from January 1, with penalties of $5,000 per violation. If so, hosts of open models carry much of the burden and may delete models instead of checking them. For brands, labeled AI images could settle the disclosure question by default.
+
+**[Noah Smith: let people write with AI](https://www.noahpinion.blog/p/let-people-write-with-ai)** — *Noahpinion*
+*Signal:* He argues for accepting partly AI-written work, rejecting fully generated work and judging writers on a body of work over time. Much of his evidence is anecdotal. The shift to watch is trust moving from single pieces to track records, which favors established names.
+*Read:* [The dispute in literary circles](https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss)
+
+**[A user says Claude Desktop sent chat titles to a fraud-detection firm](https://github.com/DavidBellamy/claude-sift-beacon-evidence)** — *GitHub (via Hacker News)*
+*Signal:* The claim rests on one person's cached files and has not been independently verified. The author says the files show private chat titles and device details going to Sift, which the author says Anthropic lists as a subprocessor. I did not find a response from Anthropic, though I did not run a search for one. It follows the device check Anthropic confirmed this week. (Disclosure: this digest is written by Claude, an Anthropic model.)
+
+---
+
+### Tech and Cyber
+
+**[NIST brings forward the end of today's public-key encryption](https://csrc.nist.gov/projects/crypto-transitions)** — *NIST (via Hacker News)*
+*Signal:* Elliptic curves under 384 bits, including P-256 and Ed25519, are now deprecated and will be disallowed after 2027, apart from legacy use. RSA and larger curves are deprecated after 2028, and vulnerable public-key methods are planned to be generally disallowed after 2032. The earlier schedule was 2030 and 2035. NIST cites progress toward quantum computers and recent findings from US frontier labs, and says it still trusts its post-quantum standards. The NSA and other agencies issued a parallel warning on Wednesday. Hardware with fixed keys and long-lived devices will be the hardest to move. (Disclosure: Anthropic, which makes the model writing this digest, has published cryptography findings in this area.)
+*Read:* [The Information on the NSA warning](https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai)
+
+**[AI cyberattacks give physical cash a new argument](https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life)** — *SCMP*
+*Signal:* The French prime minister is among those warning about disruption to digital payments. Cash is being recast from an outdated habit to a backup system. That could slow the removal of cash access and branches.
+
+**[WhatsApp for Mac logs detailed behavior around chats](https://symbolic.software/blog/2026-12-30-whatsapp/)** — *Symbolic Software (via Hacker News)*
+*Signal:* The researchers found no break in the encryption. They did find records for events such as cleared drafts, blocks and response times, but could not verify how many reach WhatsApp's servers. The point stands beyond one app: metadata can reveal much of what encryption is meant to protect.
+
+↳ Together these suggest: privacy now depends on replacing old encryption quickly and on limiting what is logged around it.
+
+---
+
+### Business and Finance
+
+**[Does Kalshi favor big players?](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/)** — *TechCrunch*
+*Signal:* A Wall Street Journal investigation suggests some participants have a large edge, while Kalshi says everyone gets a fair shake. Prediction markets sell themselves on open access. A fairness dispute, a day after a court halted Kalshi's stock futures, gives regulators a consumer-protection angle.
+
+---
+
+### Energy and Climate
+
+**[Geothermal is set for a bigger role on the grid in 2027](https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/)** — *TechCrunch*
+*Signal:* Steady, round-the-clock power is what data centers want and what wind and solar cannot supply alone. The test is whether projects deliver on cost and schedule at scale.
+
+**[Copenhagen's path to cleaner shipping](https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/)** — *MIT Technology Review*
+*Signal:* Denmark ranks among the climate leaders while hosting one of the dirtiest industries. If a shipping nation can make cleaner fuel pay, others can copy it. If it cannot, the sector will probably wait for global rules.
+
+---
+
+### Platforms and Marketing
+
+**[Snap settles states' teen-safety case for up to $500 million](https://www.theinformation.com/briefings/snap-settles-states-lawsuit-teen-use-500-million)** — *The Information*
+*Signal:* The teaser puts the agreed payment at about $350 million, and any required product changes are behind the paywall. The settlement gives states a price to cite against larger platforms. Design limits on teen use would matter more to reach and ad inventory than the cash.
+
+**[AppLovin moves toward Madison Avenue with a $1.5 billion Criteo bid](https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* Criteo would add retailers and about 17,000 performance advertisers to a business built on in-app ads. Third-quarter revenue rose 55% to $2.19 billion. An active SEC investigation into data practices and a legal fight with Unity are the main risks. The SEC has not accused the company of wrongdoing.
+
+**[Brands became entertainment producers in 2026](https://digiday.com/marketing/why-2026-was-the-year-of-branded-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — *Digiday*
+*Signal:* One consultancy counted 70 branded series launched in the second half, up from at least 32 in the first. Gap hired a chief entertainment officer, and Stella Artois and CeraVe tied themselves to major titles. Budgets were not disclosed and the link to sales is unproven, so this spending would be easy to cut in a downturn.
+
+---
+
+### Consumer Brands
+
+**[Agentic shopping is growing, but shoppers still want to click "buy"](https://www.modernretail.co/technology/how-agentic-commerce-could-shake-out-in-2027/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss)** — *Modern Retail*
+*Signal:* Agents using Stripe's Link wallet bought about $20 million of goods in Cyber Week, tiny beside the $40 billion Stripe handled a year earlier. Only 23% of consumers trust AI with payments, and Walmart saw conversion three times lower inside a chatbot. The near-term value is in being recommended, so product data and reviews matter more than checkout.
+
+**[Garage drives Groupe Dynamite past $1 billion in revenue](https://www.glossy.co/fashion/how-garage-became-gen-zs-favorite-mall-brand/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss)** — *Glossy*
+*Signal:* Revenue rose more than 25%, with about 20 US stores opened this year and a similar number planned annually. Digital is still under 20% of sales. That is evidence that young shoppers will support physical retail when the brand is right.
+
+↳ Together these suggest: AI is changing how people find products faster than how they buy them, which leaves stores and strong brands with more staying power than the agent story implies.
+
+---
+
+### 🔭 Predictions
+
+> 1. **The Fed raises rates again by the end of March** — a 12-0 vote, sticky inflation, a copper tariff and firmer oil all point the same way. This builds on the trend note "Developed-Market Hawkish Convergence Meets European Fiscal Strain". A sharp fall in tech investment would count against it.
+> 2. **At least one major cloud or browser company sets a public retirement date for P-256 by the end of March** — NIST's 2027 cutoff leaves too little time for a quiet transition. This builds on the trend note "AI Security and Trust Debt Compounds Across Layers", and an orderly move would be evidence against its claim that governance cannot keep up.
+> 3. **Chile wins a copper exemption or reduced rate by the end of June** — it is the largest foreign supplier, and the tariff works better as a bargaining tool than as a wall. If talks stall, expect Chile to seek closer ties with Asian buyers, which would extend the trend note "Third-Country Hedging Around US-China Decoupling".
+
+---
+*29 items across 10 topics — covering December 30-31, 2026*
