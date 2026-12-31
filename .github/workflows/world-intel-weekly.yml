@@ -26,9 +26,6 @@ jobs:
     env:
       TZ: America/New_York
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-      GMAIL_USER: ${{ secrets.GMAIL_USER }}
-      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-      EMAIL_TO: ${{ secrets.EMAIL_TO }}
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
     steps:
       - uses: actions/checkout@v4
@@ -60,7 +57,7 @@ jobs:
         if: steps.check.outputs.already_done != 'true'
         run: |
           npm install -g @anthropic-ai/claude-code
-          pip install feedparser markdown
+          pip install feedparser
           claude --version
 
       - name: Archive live file
@@ -147,28 +144,8 @@ jobs:
           } > _run/failure.md
           cat _run/failure.md >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Email
-        if: always() && steps.check.outputs.already_done != 'true'
-        run: |
-          if [ ! -f _run/failure.md ]; then
-            python .claude/scripts/send_email.py "Weekly Briefing - week ending $(date '+%b %-d')" \
-              "02_Areas/World-Intelligence/_Briefings/$RUN_DATE Weekly Briefing.md"
-          else
-            {
-              echo
-              echo "## Last 30 lines of the log"
-              echo
-              if [ -s _run/run.log ]; then
-                tail -n 30 _run/run.log | sed 's/^/    /'
-              else
-                echo "(no log was written)"
-              fi
-            } >> _run/failure.md
-            python .claude/scripts/send_email.py "Weekly Briefing FAILED - $(date +%F)" _run/failure.md
-          fi
-
       - name: Open approval issue
-        # Only when the briefing was validated and saved, even if the email failed.
+        # Only when the briefing was validated and saved.
         if: ${{ !cancelled() && steps.commit.outcome == 'success' }}
         env:
           GH_TOKEN: ${{ github.token }}

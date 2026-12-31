@@ -125,8 +125,7 @@ intro lines and above Top Signals:
    for each day of the week with no digest or a partial one. If there are none,
    write "All steps ran." Never paste logs, keys, tokens or environment values.
 
-This file is committed, read by the chat and emailed, so it is the only copy you
-write.
+This file is committed and read by the chat, so it is the only copy you write.
 
 Then run: python3 .claude/scripts/validate_run.py weekly
 Fix any problem it lists in the briefing or the live file. Never invent content
