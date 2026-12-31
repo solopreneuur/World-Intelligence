@@ -165,14 +165,26 @@ Test it now: `cd "$VAULT" && python3 .claude/scripts/rss_ingest.py --days 1`. Yo
 
 Copy [`.claude/skills/world-intel-daily/SKILL.md`](.claude/skills/world-intel-daily/SKILL.md) from the repo. It holds every rule from the source doc's daily sweep, noise filter and analyst posture, plus two daily searches: New AI tools, and Brand stack for tools and platform changes the brand could use. Claude writes one file, the daily file, and a script copies it everywhere else (next section).
 
-Both searches take candidates from the feeds and from the web, open the official page before publishing anything, and give at most 3 items each. A section with nothing worth publishing is left out. The repo is public, so searches stay generic and the brief says "the brand".
+The brief is a 15 to 20 minute read, meant for a walk. After the three-line summary and the system notes, its sections always come in this order:
 
-The "If you read nothing else" summary at the top of the daily file is my addition. The run check requires it, so change `validate_run.py` too if you ever drop it.
+1. **Big stories:** up to 10, ranked by how useful they are to you as a person, a business owner and a builder. Urgent news always goes first. No area has a cap; the areas (world and US-China, US politics, economy, AI and tech, robotics, business and brand, wildcard) are only a check on breadth.
+2. **Left field:** 1 or 2 stories you would never have gone looking for.
+3. **Quick hits:** up to 20 one-liners.
+4. **Econ:** one short, high-level paragraph.
+5. **Brand stack** and **New AI tools:** up to 3 items each.
+6. **Creator Economy & Marketing:** the best 2 or 3 items.
+7. **Predictions.**
+
+On a slow day there are fewer stories, and the system notes say why. Nothing is padded.
+
+Brand stack and New AI tools take candidates from the feeds and from the web, open the official page before publishing anything, and give at most 3 items each. A section with nothing worth publishing is left out. The repo is public, so searches stay generic and the brief says "the brand".
+
+The "If you read nothing else" summary at the top of the daily file is my addition, and its first line is big story #1. The run check requires it, so change `validate_run.py` too if you ever drop it.
 
 **Publishing and checking a run.** Two scripts do the bookkeeping. Copy both from the repo:
 
 - `.claude/scripts/publish_daily.py` takes the daily file and derives the rest: the dated section in the live file, the `Last Digest:` line, and the day's links for `used_links.py`. Running it twice is safe. A forced rerun replaces that day's section and keeps your `[MANUAL]` items.
-- `.claude/scripts/validate_run.py daily` (or `weekly`) checks the files, dates, required sections, tool items, search counts and used links. It does not judge the writing. The skills run it so Claude can fix a problem, and the workflows run it again before anything is committed.
+- `.claude/scripts/validate_run.py daily` (or `weekly`) checks the files, dates, sections and their order, item counts, reading time, search counts and used links. It does not judge the writing. The skills run it so Claude can fix a problem, and the workflows run it again before anything is committed.
 
 ## Step 7: The weekly compression skill
 
@@ -955,7 +967,7 @@ Test each layer by hand before trusting the schedule. Each check isolates one th
 
 - [ ] On your Mac: `python3 .claude/scripts/rss_ingest.py --days 1` prints items and a TOTAL line naming 49 feeds (with the venv active)
 - [ ] In an interactive `claude` session in the vault, `/world-intel-daily` writes the daily file, adds the digest to the live file, and ends with an OK from `validate_run.py`
-- [ ] Read that first digest critically: every item has a Signal line, no pop culture or price moves, source caps respected, three Predictions at the end
+- [ ] Read that first digest critically: the big stories say what happened, why it matters and what to watch, no celebrity news or price moves, source caps respected, three Predictions at the end
 - [ ] Everything is committed and pushed, and the repo shows `.claude/`, `.github/workflows/` and `feeds.txt`, with no `.env` file
 - [ ] On GitHub: Actions tab > World Intel Daily > Run workflow. The run goes green and a new commit appears (this tests the secret, headless mode and permissions)
 - [ ] Obsidian pulls that commit and the digest shows up in your local live file
@@ -974,7 +986,7 @@ Run the base system for two weeks first, then add these in order. The brand rada
 
 | # | Upgrade | What it adds | Where it plugs in | Effort |
 | --- | --- | --- | --- | --- |
-| 1 | Brand radar | A watchlist of brands and categories. The daily sweep flags funding rounds, new marketing hires, product launches and creator-program launches, each with a one-line "why reach out now". | New `_Watchlist.md` you edit by hand, a gap-fill search in daily Step 6, a `Brand-Radar.md` log, and a "Radar" block at the top of the brief | 1 hour |
+| 1 | Brand radar | A watchlist of brands and categories. The daily sweep flags funding rounds, new marketing hires, product launches and creator-program launches, each with a one-line "why reach out now". | New `_Watchlist.md` you edit by hand, a gap-fill search in daily Step 5, a `Brand-Radar.md` log, and a "Radar" block at the top of the brief | 1 hour |
 | 2 | Creator economy as a sixth domain (added Oct 9, 2026: six feeds capped at 3 each, plus four Tier 1 topics) | Platform algorithm and monetization changes, influencer marketing budgets, disclosure rules. Things that change how you operate, which the current five domains miss entirely. | 3 to 4 new feeds, plus "Creator Economy" added as a Tier 1 topic | 30 min |
 | 3 | Prediction scorecard | Every prediction gets logged with a date. The weekly run grades any that are 30+ days old as right, wrong or open. | A `Predictions-Log.md` file, one line in the daily skill, one section in the weekly | 30 min |
 | 4 | Tension seeds | For at most one item a day: the belief an ambitious 20-something likely holds that this story undercuts. One line, no hook, no script. | An optional final section in the daily digest | 15 min |
