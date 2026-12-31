@@ -197,12 +197,10 @@ format_version: 1
    - System notes say plainly what failed, what was skipped and which feeds
      returned nothing. On a clean run, write "All steps ran." Never paste logs,
      keys, tokens or environment values into them.
-   - The first summary label becomes the email subject, so make it the day's
-     most important signal.
+   - Put the day's most important signal first in the summary.
 
 2. Run: python3 .claude/scripts/publish_daily.py --date YYYY-MM-DD
-   It copies the digest section into the live file, updates `Last Digest:` and
-   writes the email body to _run/last-daily.md.
+   It copies the digest section into the live file and updates `Last Digest:`.
 
 3. Run: python3 .claude/scripts/validate_run.py daily --date YYYY-MM-DD
    If it lists problems, fix the daily file and repeat 2 and 3. Never invent

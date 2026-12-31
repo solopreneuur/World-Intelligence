@@ -25,9 +25,6 @@ jobs:
     env:
       TZ: America/New_York
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-      GMAIL_USER: ${{ secrets.GMAIL_USER }}
-      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-      EMAIL_TO: ${{ secrets.EMAIL_TO }}
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
     steps:
       - uses: actions/checkout@v4
@@ -59,7 +56,7 @@ jobs:
         if: steps.check.outputs.already_done != 'true'
         run: |
           npm install -g @anthropic-ai/claude-code
-          pip install feedparser markdown
+          pip install feedparser
           claude --version
 
       - name: Trust the workspace
@@ -140,22 +137,3 @@ jobs:
             echo "$RUN_URL"
           } > _run/failure.md
           cat _run/failure.md >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Email
-        if: always() && steps.check.outputs.already_done != 'true'
-        run: |
-          if [ ! -f _run/failure.md ]; then
-            python .claude/scripts/send_email.py "World Intel - $(date '+%a %b %-d')" _run/last-daily.md
-          else
-            {
-              echo
-              echo "## Last 30 lines of the log"
-              echo
-              if [ -s _run/run.log ]; then
-                tail -n 30 _run/run.log | sed 's/^/    /'
-              else
-                echo "(no log was written)"
-              fi
-            } >> _run/failure.md
-            python .claude/scripts/send_email.py "World Intel FAILED - $(date +%F)" _run/failure.md
-          fi

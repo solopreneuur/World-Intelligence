@@ -8,7 +8,6 @@ This script copies from it, so the same text is never generated twice:
   1. the "## YYYY-MM-DD ..." section into 00_Inbox/WORLD-INTEL-LIVE.md
      (appended, or replaced if that day is already there)
   2. the `Last Digest:` line at the top of the live file
-  3. the email body, _run/last-daily.md
 
 It is safe to run more than once. [MANUAL] items in the live file are kept.
 
@@ -25,7 +24,6 @@ AREA = Path("02_Areas/World-Intelligence")
 DAILY_DIR = AREA / "_Briefings/Daily"
 LIVE = Path("00_Inbox/WORLD-INTEL-LIVE.md")
 TEMPLATE = AREA / "_Templates/live-file-template.md"
-EMAIL = Path("_run/last-daily.md")
 
 FOOTER = re.compile(r"^\*.*\bitems across\b.*$", re.M)
 NEXT_DIGEST = re.compile(r"^## (?:\d{4}-\d{2}-\d{2}\b|\[Date\])", re.M)
@@ -87,14 +85,6 @@ def update_live(live: str, section: str, day: str) -> str:
     return live.rstrip() + "\n"
 
 
-def email_body(fields: dict[str, str], body: str) -> str:
-    """The daily file without its title, and without system notes on a clean day."""
-    body = re.sub(r"\A\s*# .*\n", "", body)
-    if fields.get("status") == "complete":
-        body = re.sub(r"^## System notes\n.*?(?=^## )", "", body, flags=re.M | re.S)
-    return body.strip() + "\n"
-
-
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--date", required=True, help="YYYY-MM-DD, New York date")
@@ -104,7 +94,7 @@ def main() -> int:
     if not source.exists():
         print(f"ERROR: {source} does not exist", file=sys.stderr)
         return 1
-    fields, body = split_frontmatter(source.read_text())
+    _, body = split_frontmatter(source.read_text())
     span = find_digest(body, day)
     if not span:
         print(f'ERROR: {source} has no "## {day}" section', file=sys.stderr)
@@ -113,9 +103,7 @@ def main() -> int:
 
     live = LIVE.read_text() if LIVE.exists() else TEMPLATE.read_text()
     LIVE.write_text(update_live(live, section, day))
-    EMAIL.parent.mkdir(exist_ok=True)
-    EMAIL.write_text(email_body(fields, body))
-    print(f"updated {LIVE} and {EMAIL} from {source}")
+    print(f"updated {LIVE} from {source}")
     return 0
 
 
