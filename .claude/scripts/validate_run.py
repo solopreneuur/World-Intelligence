@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check a run's output before it is committed. Exits 1 and lists every problem.
 
-The checks are structural only (files, dates, sections). They do not judge the
+The checks are structural only (files, dates, sections, counts). They do not judge the
 writing, so a dull digest passes and a missing one does not.
 
 Usage: python3 .claude/scripts/validate_run.py daily  [--date YYYY-MM-DD]
@@ -18,9 +18,24 @@ from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
 from publish_daily import AREA, DAILY_DIR, FOOTER, LIVE, find_digest, split_frontmatter
-from used_links import STAGED, STATE, digest_links, keys
+from used_links import MD_LINK, STAGED, STATE, digest_links, keys
 
-FORMAT_VERSION = "1"
+FORMAT_VERSION = "2"
+
+# The digest's sections in order, and whether each must be there.
+DAILY_SECTIONS = [
+    ("Big stories", True),
+    ("Left field", True),
+    ("Quick hits", True),
+    ("Econ", True),
+    ("Brand stack", False),
+    ("New AI tools", False),
+    ("Creator Economy & Marketing", False),
+    ("🔭 Predictions", True),
+]
+STORY_PARTS = ["What happened", "Why it matters", "What to watch"]
+WORDS_PER_MINUTE = 230
+MOST_MINUTES = 21  # a 15 to 20 minute read, with a little slack
 
 # Optional tool sections: heading, most items, labels every item needs.
 TOOL_SECTIONS = [
@@ -59,8 +74,61 @@ def section_text(text: str, title: str) -> str | None:
 
 
 def subsection(section: str, title: str) -> str | None:
-    match = re.search(rf"^### {re.escape(title)}[ \t]*$(.*?)(?=^### |^---[ \t]*$|\Z)", section, re.M | re.S)
-    return match.group(1).strip() if match else None
+    match = re.search(rf"^### {re.escape(title)}[ \t]*$(.*?)(?=^### |\Z)", section, re.M | re.S)
+    return re.sub(r"^---[ \t]*$", "", match.group(1), flags=re.M).strip() if match else None
+
+
+def minutes(body: str) -> float:
+    """Reading time of the summary and digest, without the system notes or links."""
+    text = re.sub(r"^## System notes[ \t]*$.*?(?=^## )", "", body, flags=re.M | re.S)
+    text = MD_LINK.sub("]", text)
+    return len(re.findall(r"\w[\w'’.,-]*", text)) / WORDS_PER_MINUTE
+
+
+def check_stories(section: str, notes: str) -> list[str]:
+    """The big stories, left field, quick hits and creator items, and their counts."""
+    problems = []
+    headings = [h.strip() for h in re.findall(r"^### (.+)$", section, re.M)]
+    order = [title for title, _ in DAILY_SECTIONS]
+    for heading in headings:
+        if heading not in order:
+            problems.append(f'"### {heading}" is not a section of the daily layout')
+    if [h for h in order if h in headings] != [h for h in headings if h in order]:
+        problems.append(f"sections are repeated or out of order, expected: {', '.join(order)}")
+    texts = {title: subsection(section, title) for title in order}
+    for title, required in DAILY_SECTIONS:
+        if required and not texts[title]:
+            problems.append(f'"### {title}" is missing or empty')
+
+    big = re.split(r"^(?=\*\*\d+\. )", texts["Big stories"] or "", flags=re.M)[1:]
+    if not 1 <= len(big) <= 10:
+        problems.append(f'"### Big stories" has {len(big)} numbered stories, expected 1 to 10')
+    for number, story in enumerate(big, 1):
+        if not re.match(rf"\*\*{number}\. \[.+?\]\(https?://\S+\)\*\* — \*.+?\*", story):
+            problems.append(f'big story {number} does not start "**{number}. [Headline](URL)** — *Source*"')
+        for part in STORY_PARTS:
+            if not re.search(rf"^\*{part}:\*[ \t]*\S", story, re.M):
+                problems.append(f'big story {number} has no "*{part}:*"')
+
+    left = re.findall(r"^\*\*\[.+?\]\(https?://", texts["Left field"] or "", re.M)
+    if texts["Left field"] and not 1 <= len(left) <= 2:
+        problems.append(f'"### Left field" has {len(left)} linked stories, expected 1 or 2')
+
+    def bullets(title: str, most: int) -> int:
+        lines = re.findall(r"^- .*", texts[title] or "", re.M)
+        if texts[title] and not 1 <= len(lines) <= most:
+            problems.append(f'"### {title}" has {len(lines)} items, expected 1 to {most}')
+        unlinked = [line for line in lines if not re.match(r"- \*\*\[.+?\]\(https?://", line)]
+        if unlinked:
+            problems.append(f'"### {title}" has items without a linked headline, such as: {unlinked[0][:60]}')
+        return len(lines)
+
+    quick = bullets("Quick hits", 20)
+    bullets("Creator Economy & Marketing", 3)
+    counts = f"{len(big)} of 10 big, {len(left)} left field, {quick} of 20 quick hits"
+    if f"- Stories: {counts}" not in notes:
+        problems.append(f'system notes need the line "- Stories: {counts}"')
+    return problems
 
 
 def check_tools(section: str) -> list[str]:
@@ -148,10 +216,10 @@ def check_daily(day: str) -> list[str]:
     if not span:
         return problems + [f'"## {day}" digest section is missing']
     section = body[span[0]:].strip()
-    if not re.search(r"^\*\*\[.+?\]\(https?://", section, re.M):
-        problems.append("digest section has no linked items")
-    if not re.search(r"^### .*Predictions", section, re.M):
-        problems.append("Predictions section is missing")
+    problems += check_stories(section, notes or "")
+    length = minutes(body)
+    if length > MOST_MINUTES:
+        problems.append(f"the brief is about a {length:.0f} minute read, over 20; trim the longest stories")
     if not FOOTER.search(section):
         problems.append('footer line ("X items across Y topics") is missing')
     problems += check_tools(section)
@@ -217,6 +285,9 @@ def main() -> int:
         print(f"- {problem}")
     if not problems:
         print(f"OK: {args.kind} run for {args.date} passed")
+        if args.kind == "daily":
+            text = split_frontmatter((DAILY_DIR / f"{args.date}.md").read_text())[1]
+            print(f"Reading time: about {minutes(text):.0f} minutes")
     return 1 if problems else 0
 
 

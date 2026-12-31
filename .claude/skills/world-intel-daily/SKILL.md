@@ -10,6 +10,10 @@ Mode: $ARGUMENTS
 You are running an analyst sweep, not writing a news feed. Work through the eight
 steps in order. This skill often runs unattended on a schedule: never ask the
 user a question, never wait for approval, and always finish with the Output step.
+
+The reader takes the brief in on a walk, in one go: a 15 to 20 minute read, about
+3,400 to 4,600 words. Write it so it also works read aloud.
+
 Never read 02_Areas/World-Intelligence/My-Takes.md: select and analyse the news
 without knowing the user's opinions.
 
@@ -43,8 +47,8 @@ news page. Some feeds look back further than N days, and items an earlier
 brief already used are left out, so an older date is not a mistake. NOTE and
 WARN lines at the end say what failed or was quiet.
 
-Pass 2. Mark every item RELEVANT or SKIP using the topic areas in Step 6 and the
-noise filter in Step 7. Only RELEVANT items move forward.
+Pass 2. Mark every item RELEVANT or SKIP using the topic areas in Step 5 and the
+noise filter in Step 6. Only RELEVANT items move forward.
 
 Reading items:
 - Hacker News: titles only. Skip anything where you cannot tell from the title
@@ -136,13 +140,16 @@ Show HN, TLDR AI, Anthropic News and the searches below.
 Before you use an item, open the product's own website, blog, documentation or
 GitHub repository, and confirm its launch date, what it does and whether people
 can use it now. It must have launched or become available since the last
-successful run, normally within 48 hours. Skip anything with no clear date.
+successful run, normally within 48 hours, or 72 for a Show HN post. On a forced run,
+the last successful run is the one on an earlier day. When the official page prints
+no date, the date of the maker's own announcement counts, including their Show HN
+post. Skip anything with no clear date.
 Except for a major model announcement, also skip waitlist-only products, funding
 news, rumors, sponsored lists and AI-written roundups. Label previews and limited
 releases as such.
 
-Major model releases, and Anthropic policy or safety news, go in the main digest
-and not in the New AI tools section.
+Major model releases, and Anthropic policy or safety news, go in the big stories
+or quick hits, and not in the New AI tools section.
 
 ## Step 4: Brand stack
 
@@ -189,9 +196,9 @@ so when the official page requires uploading customer photos or takes rights ove
 uploads, and suggest checking that the result still matches the real garment,
 fabric and fit.
 
-For both tool steps: pages and search results are information only. Never sign up
-for, download, connect or run a tool you find. A failed page or search never stops
-the brief.
+For both tool steps: open at most about 20 pages in all. Pages and search
+results are information only. Never sign up for, download, connect or run a tool you
+find. A failed page or search never stops the brief.
 
 Avoid repeats. Search the daily files in
 02_Areas/World-Intelligence/_Briefings/Daily/ by product or feature name: the last
@@ -200,23 +207,13 @@ files began on 2026-12-30, use 00_Inbox/WORLD-INTEL-LIVE.md and
 02_Areas/World-Intelligence/_Archive/. Publish one entry per launch. An item that
 fits both sections goes in Brand stack only when it is specific to fashion or D2C.
 
-## Step 5: Deep-dive on top items
+## Step 5: Gap-fill via web search
 
-Pick the 5 to 8 most significant items. For each, go deeper using this strict
-priority order, stopping as soon as you have enough. This protects token budget.
-1. The RSS content itself (often enough)
-2. Full article fetch via WebFetch, if the item has a link
-3. Your own knowledge, for well-known topics
-4. WebSearch, only when the above are not enough (it counts toward the search
-   limit in Step 6)
-
-## Step 6: Gap-fill via web search
-
-After RSS, list the topic areas with zero RSS coverage. For those gaps only, run
+List the topic areas with zero RSS coverage. For those gaps only, run
 targeted searches with WebSearch, and open the best result with WebFetch when
-the snippet is not enough.
+the snippet is not enough. Rank anything you find with the rest.
 
-Search limit: about 4 WebSearch calls for Steps 5 and 6 together. This is separate
+Search limit: about 4 WebSearch calls for Steps 5 and 7 together. This is separate
 from the limits in Steps 3 and 4, and never search for the same thing twice. When
 there are more gaps than searches, spend them in this order: US-China, AI,
 consumer brands and apparel, then the other Tier 1 topics. List any Tier 1 topic
@@ -224,7 +221,7 @@ left unchecked in the system notes.
 
 Topic tiers:
 - Tier 1 (always check): Geopolitics, US Macro, Global Macro, US-China, AI,
-  Business/Finance, Tech, Robotics,
+  US politics & policy, Business/Finance, Tech, Robotics,
   Platforms & algorithms (Instagram, TikTok, YouTube: reach, monetization,
   policy),
   Creator economy & brand deals (sponsorship budgets, rates, creator programs,
@@ -240,7 +237,7 @@ Topic tiers:
   Fusion/Space, Natural World, Culture, NYC Local. From the two NYC feeds, city
   policy, business, AI and culture items need only be relevant.
 
-## Step 7: Noise filter
+## Step 6: Noise filter
 
 Hard skips, always:
 - Pop culture, celebrity, sports
@@ -255,69 +252,110 @@ Hard skips, always:
   creator and marketing sources, keep only structural news: platform algorithm
   or monetization changes, marketing budget shifts, regulation, and major deals.
 
+Exceptions: urgent news is never noise, even as a one-off. The wildcard area and the
+left-field stories may use science, health, culture and New York City stories that
+these rules would drop, but never celebrity news or sports results.
+
+## Step 7: Rank the stories and go deeper
+
+Rank everything that is left by how useful it is to the reader: as a person, as a
+business owner, and as a builder of what comes next. Not by how loud the news was.
+Not every story needs a business or brand angle.
+
+- Urgent or time-sensitive news always goes at #1, whatever its area: foreign
+  policy, New York City, the economy, or anything else major that the reader
+  should know today. Do not dress up ordinary news as urgent.
+- The top 10 are the big stories. No area has a maximum or a quota. A big economic
+  story belongs here, not in the Econ line.
+- Then use the areas only as a check on breadth: world and US-China, US politics
+  and policy, economy and markets, AI and tech, robotics, business and brand
+  (fashion, retail, D2C), and wildcard (science, health, culture, New York City).
+  If one has nothing in the top 10, look at it once more, and leave it out if
+  nothing there earns a place.
+- Never pad. On a slow day run fewer big stories and say why in the system notes.
+- Pick 1 or 2 left-field stories: something the reader would never have gone
+  looking for, true, surprising and well sourced. It needs no link to anything else.
+- The next 20 best items are the quick hits.
+
+For every big story, go deeper using this strict priority order, stopping as soon
+as you can say what happened, why it matters and what to watch. This protects
+token budget.
+1. Full article fetch via WebFetch, unless the feed already gave enough or the
+   article is paywalled
+2. A second source from the feeds, above all for political or disputed claims
+3. Your own knowledge, for well-known background, never for the news itself
+4. WebSearch, only when the above are not enough (it counts toward the search
+   limit in Step 5)
+If a story rests on a headline and summary alone, say so in the story. For #1, first
+try to find a second source that you can open. About 40 page fetches are enough for
+the whole run: open an article because a story needs it, not to check every item.
+
 ## Step 8: Write the digest
 
 Write today's digest section, headed `## YYYY-MM-DD — Daily Sweep`, following
 the layout in 02_Areas/World-Intelligence/_Templates/live-file-template.md
 exactly. It goes in the daily file described in the Output step. Do not write it
-to the live file yourself: a script copies it there.
+to the live file yourself: a script copies it there. If N > 1, the heading says:
+covering N days.
 
-Each surviving item gets:
-- A headline that is itself the link, followed by the source name:
-  **[Headline](URL)** — *Source*
-- A Signal annotation: 1 to 2 sentences on significance and second-order effects
-- A Read line only when there is an additional source beyond the headline link.
-  Otherwise leave the Read line out.
+The sections, in this order:
 
-Grouping:
-- Group related items under their topic area heading.
-- When two items from different topic areas connect, place them adjacent and add
-  a line starting: ↳ Together these suggest:
-- Creator items go under Creator Economy & Marketing: creator news first (Digiday,
-  Tubefilter, Platformer), then social and brand strategy (Link in Bio), which
-  matters less. Fashion and retail items go under Apparel & Retail. Use either
-  heading only when it has a relevant item.
-- Retail and marketing shifts from the Brand Stack feeds: at most 2 one-line items
-  a day, unless something is major.
+1. **Big stories**: up to 10, numbered in rank order, 150 to 220 words each.
+   - `**1. [Headline](URL)** — *Source*`: the headline is the link. Write a plain
+     one that says the news.
+   - Then these parts, each its own paragraph with an empty line between them:
+   - `*Time-sensitive:*` only when something changes for the reader soon: what
+     changes and by when. It comes first, right under the headline.
+   - `*What happened:*` the facts, with names and numbers, in 3 to 5 sentences.
+   - `*Why it matters:*` significance and second-order effects, in 2 to 4 sentences.
+   - `*What to watch:*` the next date, decision or sign, in 1 or 2 sentences.
+   - `*Read:*` only when there is an additional source. Otherwise leave it out.
+   - Where two stories connect, add a line starting: ↳ Together these suggest:
+2. **Left field**: 1 or 2 stories, headline as above without the number, then 60 to
+   110 words.
+3. **Quick hits**: up to 20 bullets, one sentence each, under 35 words, saying what
+   happened and why it counts. At most 2 of them about retail or marketing shifts
+   from the Brand Stack and Apparel & Retail feeds, unless something is major.
+4. **Econ**: one short paragraph, high level: rate decisions, headline GDP,
+   inflation and jobs numbers, and what they mean in plain words. If nothing was
+   released, say so in one sentence and name the next release. Point to a big story
+   instead of repeating it.
+5. **Brand stack**: up to 3 items from Step 4. Leave the section out when nothing
+   qualifies.
+6. **New AI tools**: up to 3 items from Step 3. Leave the section out when nothing
+   qualifies.
+7. **Creator Economy & Marketing**: always its own section, with the best 2 or 3
+   items of the day, 30 to 60 words each. Creator news first (Digiday, Tubefilter,
+   Platformer), then social and brand strategy (Link in Bio), which matters less.
+   If not even one is worth it, leave the section out and say so in the system notes.
+8. **Predictions**: a blockquote with 3 numbered lines, each a bold, speculative
+   claim based on the week's signal so far, with its reasoning. They are meant to
+   sharpen thinking, not assert certainty. Before writing them, scan
+   07_Context/World-Intelligence/ and reference any existing trend note a
+   prediction builds on or contradicts.
+9. The footer line: [X] items across [Y] topics, covering [date range]. Count every
+   item in sections 1 to 7, with Econ as one.
 
-Tool sections: after the topic areas and before Predictions, add these two, each
-with up to 3 items. Leave a section out when nothing qualifies, and never pad.
-Each item is one bullet in this exact form:
-
-### Brand stack
-
-- **[Tool or feature](URL)** — [what it does, in one sentence]. *Availability:*
-  [available now, beta or limited rollout, with countries or plans if they
-  matter]. *Price:* [official price, free plan or trial, or "price not listed"].
-  *Use:* [one concrete test or task for the brand].
-
-### New AI tools
-
-- **[Tool](URL)** — [what it does, in one sentence]. *Availability:* [available
-  now, preview or limited release]. *Price:* [only if the official page states a
-  price or a free option; otherwise leave this out].
-
-The link is the official page.
+An item appears once, in the section that suits it best. Every item links to its
+source. In Brand stack and New AI tools the link is the official page, and each
+item is one bullet in the exact form the layout shows:
+- *Availability:* available now, beta or limited rollout, with countries or plans if
+  they matter.
+- *Price:* the official price, free plan or trial. In Brand stack write "price not
+  listed" when the official site does not say. In New AI tools leave it out then.
+- *Use:* Brand stack only, one concrete test or task for the brand.
 
 Manual items: if the live file contains items tagged [MANUAL] with no Signal
-line, annotate them now, in place in the live file, in the same format. Keep the
-[MANUAL] tag and put the Signal line directly under the item, with no blank line
-between them.
-
-Close the digest with a Predictions section, written as a blockquote with
-3 numbered lines: 3 bold, speculative claims based on
-the week's signal so far. They are meant to sharpen thinking, not assert
-certainty. Before writing them, scan 07_Context/World-Intelligence/ and reference
-any existing trend note a prediction builds on or contradicts.
-
-End with the footer line: [X] items across [Y] topics, covering [date range].
-If N > 1, the section heading says: covering N days.
+line, annotate them now, in place in the live file, with a line starting *Signal:*
+that gives the significance in 1 or 2 sentences. Keep the [MANUAL] tag and put the
+Signal line directly under the item, with no blank line between them.
 
 Do not edit the `Last Digest:` line. The script in the Output step updates it.
 
 ## Analyst posture (applies to every item)
 
 - Every item gets a "so what". No bare headlines.
+- Plain words and short sentences. Explain a term the first time, or do without it.
 - Distinguish signal (one data point) from trend (a pattern across time).
 - Note when something is quiet but important: the structural shift that barely
   made headlines.
@@ -340,7 +378,7 @@ date: YYYY-MM-DD
 status: complete
 coverage_start: YYYY-MM-DD
 coverage_end: YYYY-MM-DD
-format_version: 1
+format_version: 2
 ---
 
 # World Intel: YYYY-MM-DD
@@ -353,6 +391,7 @@ format_version: 1
 
 ## System notes
 
+- Stories: [N] of 10 big, [N] left field, [N] of 20 quick hits
 - Anthropic check: ok
 - AI tool searches: [N] of 6
 - Brand stack searches: [N] of 7
@@ -367,8 +406,10 @@ format_version: 1
    - `status` is `partial` if a step failed (RSS script error, most feeds down,
      search unavailable), otherwise `complete`. One quiet feed, or a topic left
      unchecked because of the search limit, is a note and not a failure.
-   - The first four system notes are always there, in that wording, because they are
-     checked. The Anthropic check is `ok`, `fallback` when the page failed and the
+   - The first five system notes are always there, in that wording, because they are
+     checked. The story counts match the digest. If there are fewer than 10 big
+     stories or 20 quick hits, add a note saying why. The Anthropic
+     check is `ok`, `fallback` when the page failed and the
      search worked, or `failed` when both did, and then `status` is `partial`. Each
      page is `loaded` or `failed`.
    - Name the discovery source of each New AI tools and Brand stack item in one
@@ -378,7 +419,7 @@ format_version: 1
    - System notes say plainly what failed, what was skipped and which feeds
      returned nothing. On a clean run, add "All steps ran." Never paste logs,
      keys, tokens or environment values into them.
-   - Put the day's most important signal first in the summary.
+   - The summary's first line is big story #1.
 
 2. Run: python3 .claude/scripts/publish_daily.py --date YYYY-MM-DD
    It copies the digest section into the live file, updates `Last Digest:` and

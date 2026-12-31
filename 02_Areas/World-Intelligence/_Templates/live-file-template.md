@@ -5,19 +5,47 @@ Last Digest: YYYY-MM-DD
 
 ## [Date] — Daily Sweep [covering X days if gap > 1]
 
-### [Topic Area]
+### Big stories
 
-**[Headline](URL)** — *[Source]*
-*Signal:* [significance + second-order effects]
+**1. [Headline](URL)** — *[Source]*
+
+*Time-sensitive:* [only when something changes for the reader soon: what, and by when]
+
+*What happened:* [the facts]
+
+*Why it matters:* [significance + second-order effects]
+
+*What to watch:* [the next date, decision or sign]
+
 *Read:* [Additional source](URL) [only when there is an additional source; otherwise omit this line]
 
-↳ Together these suggest: [only when two items from different topic areas connect]
+↳ Together these suggest: [only when two stories connect]
+
+[up to 10, in rank order]
 
 ---
 
-### Creator Economy & Marketing [only with a relevant item; creator news first]
+### Left field
 
-### Apparel & Retail [only with a relevant item]
+**[Headline](URL)** — *[Source]*
+
+[the story; 1 or 2 of these]
+
+---
+
+### Quick hits
+
+- **[Headline](URL)** — [one sentence: what happened and why it counts]. *[Source]*
+
+[up to 20]
+
+---
+
+### Econ
+
+[one short paragraph, high level]
+
+---
 
 ### Brand stack [up to 3 items; leave out when nothing qualifies]
 
@@ -26,6 +54,14 @@ Last Digest: YYYY-MM-DD
 ### New AI tools [up to 3 items; leave out when nothing qualifies]
 
 - **[Tool](URL)** — [what it does]. *Availability:* [now, preview or limited release]. *Price:* [only if the official page states one].
+
+---
+
+### Creator Economy & Marketing
+
+- **[Headline](URL)** — [what changed and why it matters]. *[Source]*
+
+[the best 2 or 3; creator news first]
 
 ---
 

@@ -19,7 +19,7 @@ A daily news digest and weekly briefing, written by Claude Code on GitHub Action
 
 - `status: complete` is a normal run. `partial` means a step failed: read "System notes" before relying on the brief.
 - If today's file is missing, the run has not finished or it failed. Check the [Actions tab](https://github.com/solopreneuur/World-Intelligence/actions) and use the newest file, giving its date.
-- `format_version` changes when the layout does.
+- `format_version` changes when the layout does. Version 2, from the first run after Dec 31, 2026, has these sections in this order: Big stories (up to 10, ranked, urgent news first), Left field (1 or 2), Quick hits (up to 20), Econ, Brand stack, New AI tools, Creator Economy & Marketing, Predictions. The tool sections and the creator section are left out on days with nothing for them. Version 1 (Dec 30 and 31, 2026) was grouped by topic.
 
 ## Rules for agents
 

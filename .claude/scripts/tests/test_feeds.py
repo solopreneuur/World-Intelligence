@@ -353,11 +353,11 @@ class DailyChecks(InTempRepo):
 
     def test_sample_passes_with_and_without_tool_sections(self):
         self.assertEqual(self.check(SAMPLE), [])
-        for heading in ("New AI tools", "Brand stack"):
+        for heading in ("New AI tools", "Brand stack", "Creator Economy"):
             self.assertEqual(self.check(self.without(heading)), [])
 
     def test_problems_are_caught(self):
-        tool = next(line for line in SAMPLE.splitlines() if line.startswith("- **["))
+        tool = next(line for line in SAMPLE.splitlines() if "*Availability:*" in line)
         for old, new, expected in [
             (tool, "\n".join([tool] * 4), "expected 1 to 3"),
             ("*Availability:*", "Availability:", 'has no "*Availability:*"'),
@@ -367,10 +367,30 @@ class DailyChecks(InTempRepo):
             ("Anthropic check: ok", "Anthropic check: failed", "status must be partial"),
             ("AI tool searches: 3 of 6", "AI tool searches: 7 of 6", "over the limit"),
             ("- Brand stack pages: TikTok loaded, Klaviyo loaded\n", "", "Brand stack pages"),
+            ("**10. [", "**11. [", "big story 10 does not start"),
+            ("*Why it matters:*", "*So what:*", 'big story 1 has no "*Why it matters:*"'),
+            ("### Left field", "### Odd ones", "not a section"),
+            ("Nothing major was released. The next jobs report is due on February 5.", "", '"### Econ" is missing'),
+            ("- **[Example hit 1](https://news.example/hit-1)**", "- Example hit 1", "without a linked headline"),
+            ("- **[Example hit 20]", "- **[Extra](https://news.example/x)** — more.\n- **[Example hit 20]", "has 21 items"),
+            ("- **[Example hit 20]", "**[Example hit 20]", "10 of 10 big, 1 left field, 19 of 20 quick hits"),
+            ("A short story.", "word " * 5000, "minute read, over 20"),
+            ("format_version: 2", "format_version: 1", "expected 2"),
         ]:
             self.assertIn(old, SAMPLE)
             problems = " ".join(self.check(SAMPLE.replace(old, new, 1)))
             self.assertIn(expected, problems)
+
+    def test_slow_day(self):
+        """Fewer stories pass as long as the notes give the true count."""
+        text = SAMPLE[:SAMPLE.index("**9. [")] + SAMPLE[SAMPLE.index("---\n\n### Left field"):]
+        self.assertIn("8 of 10 big", " ".join(self.check(text)))
+        self.assertEqual(self.check(text.replace("10 of 10 big", "8 of 10 big")), [])
+
+    def test_section_order(self):
+        econ = SAMPLE[SAMPLE.index("### Econ"):SAMPLE.index("### Brand stack")]
+        text = SAMPLE.replace(econ, "").replace("### Quick hits", econ + "### Quick hits")
+        self.assertIn("out of order", " ".join(self.check(text)))
 
     def test_failed_anthropic_check_passes_as_partial(self):
         text = SAMPLE.replace("Anthropic check: ok", "Anthropic check: failed").replace("status: complete", "status: partial")
