@@ -8,6 +8,7 @@ This script copies from it, so the same text is never generated twice:
   1. the "## YYYY-MM-DD ..." section into 00_Inbox/WORLD-INTEL-LIVE.md
      (appended, or replaced if that day is already there)
   2. the `Last Digest:` line at the top of the live file
+  3. the day's links into _run/used-links.json, which used_links.py explains
 
 It is safe to run more than once. [MANUAL] items in the live file are kept.
 
@@ -19,6 +20,8 @@ import argparse
 import re
 import sys
 from pathlib import Path
+
+from used_links import stage
 
 AREA = Path("02_Areas/World-Intelligence")
 DAILY_DIR = AREA / "_Briefings/Daily"
@@ -104,6 +107,7 @@ def main() -> int:
     live = LIVE.read_text() if LIVE.exists() else TEMPLATE.read_text()
     LIVE.write_text(update_live(live, section, day))
     print(f"updated {LIVE} from {source}")
+    print(stage(day, section))
     return 0
 
 

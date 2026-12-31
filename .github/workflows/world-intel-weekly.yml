@@ -91,7 +91,7 @@ jobs:
           claude -p "/world-intel-weekly" \
             --model opus \
             --permission-mode acceptEdits \
-            --allowedTools "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(python3 .claude/scripts/rss_ingest.py *),Bash(date *),Bash(TZ=America/New_York date *),Bash(python3 .claude/scripts/validate_run.py *)" > _run/run.log 2>&1
+            --allowedTools "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(python3 .claude/scripts/rss_ingest.py *),Bash(date *),Bash(TZ=America/New_York date *),Bash(python3 .claude/scripts/validate_run.py *),Bash(python3 .claude/scripts/used_links.py report *)" > _run/run.log 2>&1
           code=$?
           echo "CLAUDE_EXIT=$code" >> "$GITHUB_ENV"
           exit "$code"

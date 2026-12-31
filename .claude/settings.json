@@ -12,7 +12,8 @@
       "Bash(date *)",
       "Bash(TZ=America/New_York date *)",
       "Bash(python3 .claude/scripts/publish_daily.py *)",
-      "Bash(python3 .claude/scripts/validate_run.py *)"
+      "Bash(python3 .claude/scripts/validate_run.py *)",
+      "Bash(python3 .claude/scripts/used_links.py report *)"
     ]
   }
 }

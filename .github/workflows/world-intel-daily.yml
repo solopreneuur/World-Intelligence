@@ -90,11 +90,13 @@ jobs:
       - name: Publish and validate
         if: steps.check.outputs.already_done != 'true'
         run: |
-          # The skill runs both scripts too. Repeating them is safe, and means a
-          # skipped step cannot reach the commit.
+          # The skill runs the first two too. Repeating them is safe, and means a
+          # skipped step cannot reach the commit. The used links are saved last,
+          # so they only change together with a brief that passed.
           {
             python .claude/scripts/publish_daily.py --date "$RUN_DATE" &&
-            python .claude/scripts/validate_run.py daily --date "$RUN_DATE"
+            python .claude/scripts/validate_run.py daily --date "$RUN_DATE" &&
+            python .claude/scripts/used_links.py save --date "$RUN_DATE"
           } > _run/validation.txt 2>&1 || { cat _run/validation.txt; exit 1; }
           cat _run/validation.txt
 
@@ -104,7 +106,8 @@ jobs:
           git config user.name "world-intel-bot"
           git config user.email "actions@users.noreply.github.com"
           # Only the files a daily run may write. Never logs, never _run/.
-          git add 00_Inbox/WORLD-INTEL-LIVE.md 02_Areas/World-Intelligence/_Briefings/Daily
+          git add 00_Inbox/WORLD-INTEL-LIVE.md 02_Areas/World-Intelligence/_Briefings/Daily \
+            02_Areas/World-Intelligence/_State
           git diff --cached --quiet || git commit -m "World Intel daily $RUN_DATE"
           git pull --rebase --autostash
           git push
