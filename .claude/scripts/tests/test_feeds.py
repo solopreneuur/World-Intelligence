@@ -29,14 +29,14 @@ FR_LINK = "https://www.federalregister.gov/documents/2027/01/07/2027-00123/expor
 ADDED = {
     "Federal Register BIS and USTR", "SCMP China", "Guardian China", "FT China", "BBC World", "OpenAI News",
     "Google AI", "Simon Willison", "Federal Reserve Monetary Policy", "Bureau of Economic Analysis",
-    "Business of Fashion", "Permanent Style", "The City Reporter", "Gothamist", "Platformer",
+    "Permanent Style", "The City Reporter", "Gothamist", "Platformer",
     "IEEE Spectrum Semiconductors", "Show HN", "Hugging Face Blog", "TLDR AI", "Jon Loomer", "Meta for Business",
     "Google Ads & Commerce", "Shopify Changelog", "Practical Ecommerce", "The Interline", "Retail Brew",
     "The Robot Report", "IEEE Spectrum Robotics",
 }
 REMOVED = [
     "chamath.substack.com", "fabricatedknowledge.com", "scmp.com/rss/91", "feeds.bloomberg.com",
-    "liahaberman.substack.com",
+    "liahaberman.substack.com", "businessoffashion.com",
 ]
 OPTIONAL = [
     "theverge.com", "nytimes.com", "foreignaffairs.com", "latent.space", "news.smol.ai", "producthunt.com",
@@ -88,20 +88,20 @@ class FeedList(unittest.TestCase):
     feeds = rss_ingest.load_feeds(rss_ingest.FEEDS)
     text = rss_ingest.FEEDS.read_text()
 
-    def test_fifty_unique_feeds(self):
-        self.assertEqual(len(self.feeds), 50)
-        self.assertEqual(len({used_links.normalize(f.url) for f in self.feeds}), 50)
-        self.assertEqual(len({f.name for f in self.feeds}), 50)
+    def test_unique_feeds(self):
+        self.assertEqual(len(self.feeds), 49)
+        self.assertEqual(len({used_links.normalize(f.url) for f in self.feeds}), 49)
+        self.assertEqual(len({f.name for f in self.feeds}), 49)
 
     def test_additions_and_removals(self):
-        self.assertEqual(len(ADDED), 28)
+        self.assertEqual(len(ADDED), 27)
         self.assertEqual(ADDED - {f.name for f in self.feeds}, set())
         for gone in REMOVED + OPTIONAL:
             self.assertNotIn(gone, self.text)
 
     def test_groups(self):
         group = {f.name: f.group for f in self.feeds}
-        for name in ("Modern Retail", "Glossy", "Business of Fashion", "Permanent Style"):
+        for name in ("Modern Retail", "Glossy", "Permanent Style"):
             self.assertEqual(group[name], "Apparel & Retail")
         for name in ("Digiday", "Tubefilter", "Platformer"):
             self.assertEqual(group[name], "Creator Economy & Marketing > Creator news")

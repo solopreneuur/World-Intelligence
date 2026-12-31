@@ -94,8 +94,8 @@ Independence:
 Volume control:
 - SCMP China: max 4 items. Al Jazeera: max 4 items. WSJ (World + Economy
   combined): max 6 items.
-- Digiday, Tubefilter, Platformer, Link in Bio, Business of Fashion, Permanent
-  Style, Modern Retail and Glossy: max 3 items each.
+- Digiday, Tubefilter, Platformer, Link in Bio, Permanent Style, Modern
+  Retail and Glossy: max 3 items each.
 - Tier 1 sources (MIT Technology Review, Every): uncapped. Include everything
   relevant.
 - Solo writers (Stoller, Noah Smith, Karpathy, Rubinstein, Azhar, Paul Graham,

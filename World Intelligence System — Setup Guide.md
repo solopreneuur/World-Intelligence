@@ -80,7 +80,7 @@ This vault is a Git repo, so create a .gitignore file at the top of it now, befo
 
 ## Step 3: The feed list
 
-The 50 feeds live in one plain file in the repo, [`.claude/scripts/feeds.txt`](.claude/scripts/feeds.txt), so GitHub holds everything the automation needs and Obsidian is only for viewing. That file is the list: it is not repeated here, because copies drift.
+The 49 feeds live in one plain file in the repo, [`.claude/scripts/feeds.txt`](.claude/scripts/feeds.txt), so GitHub holds everything the automation needs and Obsidian is only for viewing. That file is the list: it is not repeated here, because copies drift.
 
 - One feed per line, as `Name | URL`. The daily skill's rules and the lookbacks refer to feeds by name, so change a name everywhere or not at all.
 - `# Name` starts a group and `## Name` a subgroup inside it. The script prints each item under its group.
@@ -159,7 +159,7 @@ How the used links are saved: publishing the brief stages the new list in `_run/
 
 If a `WARN` line keeps coming back for a feed, fix that feed's URL in `feeds.txt` and rerun.
 
-Test it now: `cd "$VAULT" && python3 .claude/scripts/rss_ingest.py --days 1`. You should see a few hundred lines and a `TOTAL` line naming 50 feeds.
+Test it now: `cd "$VAULT" && python3 .claude/scripts/rss_ingest.py --days 1`. You should see a few hundred lines and a `TOTAL` line naming 49 feeds.
 
 ## Step 6: The daily sweep skill
 
@@ -953,7 +953,7 @@ To test without waiting for Sunday: put one fake candidate in `_Pending-Promotio
 
 Test each layer by hand before trusting the schedule. Each check isolates one thing, so a failure tells you exactly where to look.
 
-- [ ] On your Mac: `python3 .claude/scripts/rss_ingest.py --days 1` prints items and a TOTAL line naming 50 feeds (with the venv active)
+- [ ] On your Mac: `python3 .claude/scripts/rss_ingest.py --days 1` prints items and a TOTAL line naming 49 feeds (with the venv active)
 - [ ] In an interactive `claude` session in the vault, `/world-intel-daily` writes the daily file, adds the digest to the live file, and ends with an OK from `validate_run.py`
 - [ ] Read that first digest critically: every item has a Signal line, no pop culture or price moves, source caps respected, three Predictions at the end
 - [ ] Everything is committed and pushed, and the repo shows `.claude/`, `.github/workflows/` and `feeds.txt`, with no `.env` file
@@ -988,4 +988,4 @@ Run the base system for two weeks first, then add these in order. The brand rada
 
 **The scorecard is cheap and compounds.** Predictions with no follow-up are entertainment. Graded predictions tell you which topic areas your model of the world is good at, and a public record of dated calls is credible in a way opinions are not.
 
-One thing I would not add: more sources. Fifty feeds plus the searches is the most a daily digest should have to compress. After the two-week count, drop what adds nothing.
+One thing I would not add: more sources. Forty-nine feeds plus the searches is the most a daily digest should have to compress. After the two-week count, drop what adds nothing.

@@ -3,9 +3,8 @@
 
 Uses the daily run's own fetching code. A feed is judged on everything it holds, not
 on what is recent, because good feeds can be quiet for weeks. It fails if any feed
-cannot be fetched or has no dated entries after one retry. Show HN may pass on its
-fallback, and a feed in KNOWN_BLOCKED only gives a warning. Writes a Markdown table,
-and changes nothing.
+cannot be fetched or has no dated entries after one retry. Only Show HN may pass on
+its fallback. Writes a Markdown table, and changes nothing.
 
 Usage: python3 .claude/scripts/feeds_check.py [--summary FILE]
 """
@@ -20,11 +19,6 @@ from rss_ingest import (
     FEEDS, SHOW_HN, clean, download, entry_date, load_feeds, read_anthropic, read_show_hn_fallback, with_retry,
 )
 from used_links import normalize
-
-# Sites that turn away GitHub's servers. The daily run cannot read them either.
-KNOWN_BLOCKED = {
-    "Business of Fashion": "its site asks visitors from GitHub's servers to prove they are human (seen Dec 31, 2026)",
-}
 
 # Pages the daily skill opens itself. Reported only: a failure there never stops a run.
 PAGES = {
@@ -92,9 +86,7 @@ def main():
         else:
             cells = ["FAILED", "", "", ""]
             on_fallback = feed.name == SHOW_HN and not fallback.result()[1]
-            known = KNOWN_BLOCKED.get(feed.name)
-            (warnings if on_fallback or known else failures).append(
-                f"{feed.name}: {error}{f'. Known: {known}' if known else ''}")
+            (warnings if on_fallback else failures).append(f"{feed.name}: {error}")
         lines.append("| " + " | ".join(map(str, [feed.name, feed.group, *cells, f"`{feed.url}`"])) + " |")
 
     checks = []

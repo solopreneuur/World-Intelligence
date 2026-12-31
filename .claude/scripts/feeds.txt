@@ -61,7 +61,6 @@ Platformer | https://www.platformer.news/rss/
 Link in Bio by Rachel Karten | https://www.linkinbio.news/feed
 
 # Apparel & Retail
-Business of Fashion | https://www.businessoffashion.com/feed/rss
 Permanent Style | https://www.permanentstyle.com/feed
 Modern Retail | https://www.modernretail.co/feed/
 Glossy | https://www.glossy.co/feed/
