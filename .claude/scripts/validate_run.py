@@ -11,14 +11,24 @@ The date defaults to today in New York.
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import subprocess
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
 from publish_daily import AREA, DAILY_DIR, FOOTER, LIVE, find_digest, split_frontmatter
+from used_links import STAGED, STATE, digest_links, keys
 
 FORMAT_VERSION = "1"
+
+# Optional tool sections: heading, most items, labels every item needs.
+TOOL_SECTIONS = [
+    ("New AI tools", 3, ["Availability"]),
+    ("Brand stack", 3, ["Availability", "Price", "Use"]),
+]
+# Search budgets the system notes must report: label, most searches.
+SEARCH_NOTES = [("AI tool searches", 6), ("Brand stack searches", 7)]
 WEEKLY_SECTIONS = [
     "Awaiting your approval",
     "System notes",
@@ -48,6 +58,65 @@ def section_text(text: str, title: str) -> str | None:
     return match.group(1).strip() if match else None
 
 
+def subsection(section: str, title: str) -> str | None:
+    match = re.search(rf"^### {re.escape(title)}[ \t]*$(.*?)(?=^### |^---[ \t]*$|\Z)", section, re.M | re.S)
+    return match.group(1).strip() if match else None
+
+
+def check_tools(section: str) -> list[str]:
+    problems = []
+    for title, most, labels in TOOL_SECTIONS:
+        text = subsection(section, title)
+        if text is None:
+            continue
+        items = [item.strip() for item in re.split(r"^- ", text, flags=re.M)[1:]]
+        if not 1 <= len(items) <= most:
+            problems.append(f'"### {title}" has {len(items)} items, expected 1 to {most}')
+        for item in items:
+            name = item[:60].splitlines()[0]
+            what = re.match(r"\*\*\[.+?\]\(https?://\S+\)\*\*[ \t]*—[ \t]*[^*\s]", item)
+            if not what:
+                problems.append(f'"### {title}" item does not start "**[Name](URL)** — what it does": {name}')
+            for label in labels:
+                if not re.search(rf"\*{label}:\*[ \t]*\S", item):
+                    problems.append(f'"### {title}" item has no "*{label}:*": {name}')
+    return problems
+
+
+def check_notes(notes: str, status: str) -> list[str]:
+    """The lines about the direct checks and searches that the notes must hold."""
+    problems = []
+    anthropic = re.search(r"^- Anthropic check: (ok|fallback|failed)\b", notes, re.M)
+    if not anthropic:
+        problems.append('system notes need a line "- Anthropic check: ok", "fallback" or "failed"')
+    elif anthropic.group(1) == "failed" and status != "partial":
+        problems.append("the Anthropic check failed, so status must be partial")
+    for label, most in SEARCH_NOTES:
+        count = re.search(rf"^- {label}: (\d+) of {most}\b", notes, re.M)
+        if not count:
+            problems.append(f'system notes need a line "- {label}: N of {most}"')
+        elif int(count.group(1)) > most:
+            problems.append(f"{label} is {count.group(1)}, over the limit of {most}")
+    pages = r"^- Brand stack pages: TikTok (loaded|failed), Klaviyo (loaded|failed)\b"
+    if not re.search(pages, notes, re.M):
+        problems.append('system notes need a line "- Brand stack pages: TikTok loaded, Klaviyo loaded" (or failed)')
+    return problems
+
+
+def check_used_links(day: str, section: str) -> list[str]:
+    if not STAGED.exists():
+        return [f"{STAGED} does not exist; run publish_daily.py"]
+    try:
+        staged = json.loads(STAGED.read_text())
+        known = {key for record in staged["links"] for key in record["keys"]}
+    except (ValueError, KeyError, TypeError) as error:
+        return [f"{STAGED} is not valid: {error!r}"]
+    if staged.get("updated") != day:
+        return [f"{STAGED} is for {staged.get('updated')!r}, expected {day}; run publish_daily.py"]
+    missing = [link["url"] for link in digest_links(section) if not known & set(keys(link["url"]))]
+    return [f"{STAGED} is missing links from the digest: {', '.join(missing[:3])}"] if missing else []
+
+
 def check_daily(day: str) -> list[str]:
     path = DAILY_DIR / f"{day}.md"
     if not path.exists():
@@ -69,7 +138,10 @@ def check_daily(day: str) -> list[str]:
     labels = re.findall(r"^>\s*\d+\.\s+\*\*.+?\*\*", summary.group(0), re.M) if summary else []
     if len(labels) != 3:
         problems.append(f'"If you read nothing else" summary has {len(labels)} labelled lines, expected 3')
-    if not section_text(body, "System notes"):
+    notes = section_text(body, "System notes")
+    if notes:
+        problems += check_notes(notes, fields.get("status", ""))
+    else:
         problems.append('"## System notes" is missing or empty')
 
     span = find_digest(body, day)
@@ -82,6 +154,8 @@ def check_daily(day: str) -> list[str]:
         problems.append("Predictions section is missing")
     if not FOOTER.search(section):
         problems.append('footer line ("X items across Y topics") is missing')
+    problems += check_tools(section)
+    problems += check_used_links(day, section)
 
     live = LIVE.read_text() if LIVE.exists() else ""
     if last_digest(live) != day:
@@ -121,11 +195,14 @@ def check_weekly(day: str) -> list[str]:
             f"Last Digest changed from {last_digest(archived)!r} to {last_digest(live)!r}; the reset must keep it"
         )
 
-    changed = subprocess.run(
-        ["git", "status", "--porcelain", "--", "07_Context"], capture_output=True, text=True, check=True
-    ).stdout.strip()
-    if changed:
+    def changed(path: str) -> bool:
+        status = ["git", "status", "--porcelain", "--", path]
+        return bool(subprocess.run(status, capture_output=True, text=True, check=True).stdout.strip())
+
+    if changed("07_Context"):
         problems.append("the weekly run changed 07_Context/, which only approved promotions may do")
+    if changed(f"{STATE.parent}"):
+        problems.append(f"the weekly run changed {STATE}, which only daily runs may do")
     return problems
 
 

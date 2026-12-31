@@ -1,31 +1,51 @@
+# One feed per line: Name | URL
+# "# Name" starts a group and "## Name" a subgroup inside it. Every feed below a
+# heading belongs to it, until the next one. A "#" line with a "|" in it is a feed
+# that is switched off. Comments like these, above the first group, are ignored.
+# Longer lookbacks for some feeds and groups are set by name in rss_ingest.py.
+
 # Wire
 Al Jazeera | https://www.aljazeera.com/xml/rss/all.xml
-South China Morning Post | https://www.scmp.com/rss/91/feed
 WSJ World News | https://feeds.content.dowjones.io/public/rss/RSSWorldNews
+BBC World | https://feeds.bbci.co.uk/news/world/rss.xml
 WSJ Economy | https://feeds.content.dowjones.io/public/rss/socialeconomyfeed
 # myFT | PASTE_YOUR_PERSONAL_MYFT_RSS_URL_HERE
-Bloomberg Economics | https://feeds.bloomberg.com/economics/news.rss
+
+# US-China
+Federal Register BIS and USTR | https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=trade-representative-office-of-united-states
+SCMP China | https://www.scmp.com/rss/4/feed
+Guardian China | https://www.theguardian.com/world/china/rss
+FT China | https://www.ft.com/china?format=rss
 
 # Tech & AI
 MIT Technology Review | https://www.technologyreview.com/feed/
 Hacker News | https://news.ycombinator.com/rss
+Show HN | https://hnrss.org/show?points=20&count=100
 TechCrunch | https://techcrunch.com/feed/
 The Information | https://www.theinformation.com/feed
 Interconnects AI | https://www.interconnects.ai/feed
-Fabricated Knowledge | https://www.fabricatedknowledge.com/feed
 Andrej Karpathy's blog | https://karpathy.bearblog.dev/feed/
+OpenAI News | https://openai.com/news/rss.xml
+Google AI | https://blog.google/innovation-and-ai/technology/ai/rss/
+Simon Willison | https://simonwillison.net/atom/everything/
+Hugging Face Blog | https://huggingface.co/blog/feed.xml
+TLDR AI | https://tldr.tech/api/rss/ai
+IEEE Spectrum Semiconductors | https://spectrum.ieee.org/feeds/topic/semiconductors.rss
+
+# Robotics
+The Robot Report | https://www.therobotreport.com/feed/
+IEEE Spectrum Robotics | https://spectrum.ieee.org/feeds/topic/robotics.rss
 
 # Finance & Economics
+Federal Reserve Monetary Policy | https://www.federalreserve.gov/feeds/press_monetary.xml
+Bureau of Economic Analysis | https://www.bea.gov/news/rss
 Net Interest (Marc Rubinstein) | https://www.netinterest.co/feed
 Exponential View (Azeem Azhar) | https://www.exponentialview.co/feed
 BIG by Matt Stoller | https://www.thebignewsletter.com/feed
 
 # Independent Writers
-# Every has no working site-wide feed (every.to/feeds/all.xml is empty), so this is
-# one column. Others: every.to/<column>/feed, e.g. chain-of-thought, source-code, vibe-check
 Every | https://every.to/context-window/feed
 Noahpinion (Noah Smith) | https://www.noahpinion.blog/feed
-Chamath Palihapitiya | https://chamath.substack.com/feed
 Paul Graham Essays | https://paulgrahamessays.val.run/
 Palladium Magazine | https://www.palladiummag.com/feed/
 
@@ -33,9 +53,27 @@ Palladium Magazine | https://www.palladiummag.com/feed/
 Venture Daily Digest | https://www.venturedailydigest.com/feed
 
 # Creator Economy & Marketing
-ICYMI by Lia Haberman | https://liahaberman.substack.com/feed
-Tubefilter | https://www.tubefilter.com/feed/
+## Creator news
 Digiday | https://digiday.com/feed/
+Tubefilter | https://www.tubefilter.com/feed/
+Platformer | https://www.platformer.news/rss/
+## Social and brand strategy
 Link in Bio by Rachel Karten | https://www.linkinbio.news/feed
+
+# Apparel & Retail
+Permanent Style | https://www.permanentstyle.com/feed
 Modern Retail | https://www.modernretail.co/feed/
 Glossy | https://www.glossy.co/feed/
+
+# Brand Stack
+Jon Loomer | https://www.jonloomer.com/feed/
+Meta for Business | https://www.facebook.com/business/news/rss
+Google Ads & Commerce | https://blog.google/products/ads-commerce/rss/
+Shopify Changelog | https://changelog.shopify.com/feed
+Practical Ecommerce | https://www.practicalecommerce.com/feed
+The Interline | https://www.theinterline.com/feed/
+Retail Brew | https://www.retailbrew.com/feed.xml
+
+# NYC
+The City Reporter | https://www.thecityreporter.nyc/feed/
+Gothamist | https://gothamist.com/feed

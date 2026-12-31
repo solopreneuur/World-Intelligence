@@ -124,6 +124,10 @@ intro lines and above Top Signals:
 2. "## System notes": one line for each step that failed or was skipped, and
    for each day of the week with no digest or a partial one. If there are none,
    write "All steps ran." Never paste logs, keys, tokens or environment values.
+   From the briefing of January 17, 2027 until the user has decided which feeds to
+   keep, also run `python3 .claude/scripts/used_links.py report --days 14` and add
+   one line naming the feeds with no published items in those two weeks and the 5
+   sources with the most. Only report the counts: never edit the feed list.
 
 This file is committed and read by the chat, so it is the only copy you write.
 

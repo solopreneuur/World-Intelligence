@@ -15,6 +15,20 @@ Last Digest: YYYY-MM-DD
 
 ---
 
+### Creator Economy & Marketing [only with a relevant item; creator news first]
+
+### Apparel & Retail [only with a relevant item]
+
+### Brand stack [up to 3 items; leave out when nothing qualifies]
+
+- **[Tool or feature](URL)** — [what it does]. *Availability:* [now, beta or limited rollout]. *Price:* [official price, free plan or "price not listed"]. *Use:* [one concrete test or task for the brand].
+
+### New AI tools [up to 3 items; leave out when nothing qualifies]
+
+- **[Tool](URL)** — [what it does]. *Availability:* [now, preview or limited release]. *Price:* [only if the official page states one].
+
+---
+
 ### 🔭 Predictions
 
 > 1. **[Bold claim]** — [reasoning]

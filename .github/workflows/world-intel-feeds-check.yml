@@ -1,0 +1,45 @@
+name: World Intel Feeds Check
+
+# A dry run for pull requests. It uses no secrets, does not call Claude, and
+# commits nothing.
+on:
+  pull_request:
+    paths:
+      - ".claude/scripts/**"
+      - ".claude/skills/**"
+      - ".github/workflows/world-intel-feeds-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: America/New_York
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install feedparser
+
+      - name: Offline tests
+        run: python -m unittest discover -s .claude/scripts/tests
+
+      - name: Fetch every feed live
+        if: always()
+        run: python .claude/scripts/feeds_check.py --summary "$GITHUB_STEP_SUMMARY"
+
+      - name: Dry-run the daily ingestion
+        if: always()
+        run: |
+          python .claude/scripts/rss_ingest.py --days 1
+          # It must leave the used links, and every other tracked file, as they were.
+          git diff --exit-code
