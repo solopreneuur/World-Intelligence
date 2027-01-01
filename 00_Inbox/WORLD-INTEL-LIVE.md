@@ -1,4 +1,4 @@
-Last Digest: 2026-12-31
+Last Digest: 2027-01-01
 
 <!-- Drop manual items anywhere below with a [MANUAL] tag.
      The daily skill annotates them on its next run. -->
@@ -548,3 +548,182 @@ No trend notes exist yet in 07_Context/World-Intelligence, so these have nothing
 
 ---
 *29 items across 10 topics — covering December 30-31, 2026*
+
+## 2027-01-01 — Daily Sweep
+
+### Big stories
+
+**1. [Trump raises tariffs on Canadian cars and core parts to 35%](https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/)** — *White House*
+
+*Time-sensitive:* The start date comes in a government notice that is still to be published. The tariff must begin within a week of that notice.
+
+*What happened:* Trump signed the order on December 31. It applies only to Canada and covers passenger vehicles and a list of core parts. Cars and parts that qualify under the North American trade deal pay the 35% only on the share that was not made in the US. So a qualifying car with half its value made in America would pay about 17.5% overall. A second order offers a lower 10% rate to carmakers that commit to expanding US production, with construction started or promised by the end of 2027.
+
+*Why it matters:* This is a penalty and an invitation in one package: it costs more to build in Canada and less if you move. Parts cross this border many times, so American plants and buyers will pay some of it too. WSJ calls the rate a step back from earlier threats, but still a risk of major disruption and higher prices.
+
+*What to watch:* The date in the notice, and whether Canada answers with its own increase. Ottawa already charges 25% on US cars.
+
+*Read:* [WSJ on the disruption risk](https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews) · [The production incentive order](https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/)
+
+**2. [China publishes its first comprehensive AI law in draft](https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1)** — *Financial Times*
+
+*What happened:* The FT reports that Beijing has released the draft and is calling on developers to "control extreme risks". The article is paywalled, so the detail here comes from reports written before the text was public. The bill has 81 articles and had its first reading in the legislature this week. It sorts AI into levels and types, sets special rules for something called "key AI", creates a national coordinating body, and makes people liable when they fail their safety duties.
+
+*Why it matters:* China has regulated AI piece by piece until now, with separate rules for chatbots, deepfakes and recommendation systems. One law gives those rules a firmer base and gives Beijing a model to offer other countries. The US still has no equivalent. The open question is whether "key AI" means the most powerful models, or whatever the state finds politically sensitive. Those are very different laws.
+
+*What to watch:* How the published text defines "key AI". Bills usually need three readings, and the specialist site NPC Observer expects this one to pass by the end of 2027.
+
+*Read:* [The Next Web on the first reading](https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai) · [China Daily's summary](https://www.chinadaily.com.cn/a/202612/28/WS6b31ec00e4b03ebf851a4bc2.html)
+
+**3. [Iran calls in five regional powers as Trump says he has not decided on strikes](https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss)** — *Al Jazeera*
+
+*What happened:* Trump said "nothing imminent" is planned against Iran, a day after reports that he was weighing a return to major combat. He also said he had not yet decided. Iran had declared itself "locked and loaded". Tehran now says the foreign ministers of Turkey, Pakistan, Egypt, Saudi Arabia and Qatar will come for security talks, but has given no date. Oil jumped more than 6% on the first strike reports, according to the BBC.
+
+*Why it matters:* All five guests have working ties with Washington. That makes the meeting a possible back channel, as well as a show that Iran is not alone. It also raises the cost of a strike, since an attack would land in the middle of diplomacy by American partners. But "nothing imminent" is a statement about timing, not a promise, and WSJ says the White House is frustrated by stalled talks and by Iranian attacks in the Strait of Hormuz.
+
+*What to watch:* Whether the meeting gets a date, and whether Saudi Arabia sends its foreign minister in person.
+
+*Read:* [BBC on Trump's remarks](https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss) · [WSJ on the strike discussions](https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews)
+
+**4. [Trump revives a 1954 anti-communist law over Cuba ties](https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss)** — *Al Jazeera*
+
+*What happened:* A memo signed Thursday tells the attorney general to prioritize enforcing the Communist Control Act against people and groups "involved with" Cuba's government. It names no targets. The law dates from the Eisenhower years, has rarely been used, and lost some related penalties in 1993. The memo follows this week's US strike on Havana, the first direct American attack on Cuba since 1961. It also follows reports that officials discussed using the law after the Democratic Socialists of America called the strike an illegal act of war.
+
+*Why it matters:* The foreign story has become a domestic one. The free-speech group FIRE says the act is unconstitutional on its face. The White House says conspiring with Cuba against the US is not free speech. Even if no case reaches court, an investigation can drain a group's money and frighten its donors. New York's mayor, Zohran Mamdani, is a prominent member of the organization being discussed.
+
+*What to watch:* The first named target, and the new Congress that meets on Sunday. Democrats will control it and can force a debate on war powers.
+
+*Read:* [WSJ on the legal case for the strike](https://www.wsj.com/politics/national-security/cuba-strike-trump-war-powers-c5966cea?mod=rss_worldnews) · [Thirteen countries sign a US-led declaration on Cuba](https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/)
+
+**5. [The US bans Chinese connected cars by law](https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move)** — *SCMP*
+
+*What happened:* Trump signed the Connected Vehicle Security Act on December 30. The White House says it bars importing or selling internet-connected vehicles, along with their hardware and software, when they come from or are controlled by certain rival countries. Almost every new car now counts as connected. He signed a NASA bill the same day that SCMP says also targets China. Beijing condemned the moves. I could not open the SCMP report or check the law's start dates.
+
+*Why it matters:* Washington already had a Commerce Department rule doing much of this, starting with software in 2027 models. A rule can be dropped by the next administration. A law needs Congress to undo it, so carmakers can now plan as if Chinese rivals will stay out. That protects Detroit at home. It does nothing in the rest of the world, where Chinese cars keep gaining, and it leaves American buyers with fewer cheap electric options.
+
+*What to watch:* Whether Chinese brands building in Mexico or Canada are caught, and how Beijing answers.
+
+*Read:* [White House bill list](https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/) · [The existing Commerce rule](https://www.bis.gov/connected-vehicles)
+
+↳ Together with the Canada order, these suggest: the US is drawing a tight wall around its car market, against allies as well as rivals. This builds on the trend note "Export Controls Climb the Stack", where limits move from rules into statute.
+
+**6. [Virginia declares a state of emergency over AI-driven cyberattacks](https://www.theinformation.com/briefings/virginia-declares-state-emergency-ongoing-cyberattacks-ai)** — *The Information*
+
+*What happened:* Governor Abigail Spanberger's office cited "escalating cyber threats and ongoing cyberattacks" on state agencies, and said AI has made attacks faster and larger. This rests on the article's public summary, and the extent of the damage is behind the paywall. Earlier in December, the state reported one failed attempt on its unemployment system, and a second attack that reached eight systems at four agencies and an outside vendor. It said then that no information was compromised.
+
+*Why it matters:* Missouri and Maryland declared similar emergencies last month, so this is becoming a pattern. In Missouri, the declaration lets the state skip normal purchasing rules to hire staff and buy security help. States hold tax, health and benefits records, and often run old systems with small teams. AI gives an attacker cheap labor, while the defenders still have to hire. Security vendors gain either way, so treat their claims about the threat with care.
+
+*What to watch:* Whether Virginia says that data was taken, and whether neighboring states follow.
+
+*Read:* [NBC Washington on the earlier attacks](https://www.nbcwashington.com/news/local/cyberattacks-targeted-virginia-systems-and-agencies/4196627/)
+
+**7. [Grok 5 arrives in beta and puts Musk's lab back near the front](https://spacexsi.com/news/grok-5)** — *SpaceX Super Intelligence*
+
+*What happened:* Musk's AI company released Grok 5 on New Year's Eve as a beta that you have to apply for. Independent tester Artificial Analysis scored it 60 on its overall index. That ties one of Google's Gemini 4 models, trails only Anthropic and OpenAI, and is 25 points above Grok 4.7. The listed price is $2 per million words or word-pieces in and $6 out, halved during the beta. The company's claim to beat every public model refers to its own SpaceX and Tesla engineering tests.
+
+*Why it matters:* Four labs are now close together at the top, which pushes prices down for anyone building on these models. The release also lands days after The New York Times reported that SpaceX engineers used Claude's answers to help train Grok. Musk calls the amount "microscopic" and says he ended the access himself. (Disclosure: this digest is written by Claude, made by Anthropic.)
+
+*What to watch:* The fuller safety report the company has promised, and a date for general access.
+
+*Read:* [Artificial Analysis results](https://artificialanalysis.ai/articles/grok-5) · [Musk disputes the Claude report](https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation)
+
+**8. [Four people trained a giant open AI model for about $7.5 million](https://river.ai/river-1-base)** — *River AI*
+
+*What happened:* River, a US startup led by xAI co-founder Igor Babuschkin, released River-1-Base on December 31. It has 2.66 trillion parameters, the internal settings a model learns. River says a team of four built it in about 60 days on 2,304 Nvidia chips. The cost is the company's estimate at an example rental price. Anyone may use it commercially, as long as modified versions that they share keep "River" in the name. In River's own tests it beats DeepSeek's comparable base model on coding and math, and loses on general knowledge.
+
+*Why it matters:* If the numbers hold, the barrier to making a large model is now skill more than money. That is good for companies that want to own their AI, and awkward for labs raising tens of billions. Two cautions apply. This is a raw base model, not a finished assistant, and its files take up more than five terabytes, so few can run it themselves.
+
+*What to watch:* Independent tests, and a version tuned to follow instructions.
+
+*Read:* [Simon Willison on both launches](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
+
+↳ Together with Grok 5, these suggest: capable models are becoming easier to make and cheaper to rent. Lasting value moves to data, distribution and trust.
+
+**9. [OpenAI's coding app sent code changes to its servers with analytics turned off](https://github.com/openai/codex/issues/71902)** — *GitHub (via Hacker News)*
+
+*What happened:* A developer tested the Codex desktop app for Linux in a sealed setup with fake passwords. They report that it uploaded the raw text of code changes, including those fake passwords, to OpenAI's analytics service, although analytics was switched off. People in the thread say an OpenAI lead acknowledged on X that a bug dating from June caused it, and that the feature is now disabled. I have not seen that post, and OpenAI had not replied in the thread itself. The developer found no sign that real passwords were exposed.
+
+*Why it matters:* Coding assistants see everything in a project, including secrets that were never meant to leave the machine. A privacy switch that does not work is worse than none, because people relax behind it. If you use this app, it is sensible to replace any passwords or keys that sat in project files. (Disclosure: this digest is written by Claude, whose maker competes with OpenAI.)
+
+*What to watch:* A formal statement from OpenAI on what was kept, for how long, and who was affected.
+
+**10. [Washington takes the right to own up to 10% of an air traffic startup](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/)** — *TechCrunch*
+
+*What happened:* The Federal Aviation Administration said Thursday that it holds a warrant, a right to buy shares later, in Air Space Intelligence. The Boston company makes AI software that predicts and eases air traffic delays. The Wall Street Journal puts the stake at up to 10%. In June the same agency gave the company a 12-year contract worth about $875 million, and investors valued it at $3 billion in October. A veteran air traffic controller has filed a complaint saying the software was rolled out too fast.
+
+*Why it matters:* The government is now customer, safety regulator and possible owner of the same company. Supporters say taxpayers should share the gains they help create. Critics say it picks winners, and an owner has less reason to slow down a risky rollout. One tracker counts about 30 such positions in private companies, so this is a habit and no longer an experiment.
+
+*What to watch:* Whether other agencies write warrants into large contracts, and how the complaint is handled.
+
+---
+
+### Left field
+
+**[A toy phone sold on Amazon was hiding a program built to text strangers](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)** — *aaddrick.com (via Hacker News)*
+
+A hobbyist took apart a child's plastic smartphone and found code written to report to a distant server and send text messages on command. It waits for 20 days of use before it first tries. The funny part is that this toy seems to have no SIM slot or antenna, so it cannot reach anyone. The likely explanation is that a factory reused software from real phones, and the same code sits in files for five other models. The author bought one of the abandoned web addresses it calls, to keep it out of worse hands, and saw tens of thousands of lookups in 17 hours. Nobody yet knows who wrote it.
+
+**[New Yorkers are fixing missing subway tiles with unofficial mosaics](https://gothamist.com/news/meet-the-rogue-artists-replacing-missing-nyc-subway-tiles-with-mosaic-art)** — *Gothamist*
+
+Two artists have been filling gaps in station walls with their own work, without permission. Kevin Coduto makes pigeons, some of them carrying fake designer bags at Canal Street. Eujue Lee planted a letter "E" out of living chia at Delancey-Essex, and the video has passed 31 million views. Lee also runs a site where riders report missing tiles. The transit agency removes nearly all of it. Its chair noted that "among the media we do not work in is chia pet". Still, the chia "E" was eventually replaced with a proper one, so the prank got the wall repaired.
+
+---
+
+### Quick hits
+
+- **[The New Year truce in Ukraine is mostly holding](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)** — Both sides swapped more prisoners and accused each other of violations, and the test is what happens once the 48 hours end. *BBC*
+- **[Iraq's militias agree in principle to give up weapons](https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss)** — Three Iran-backed groups gave no timetable, and the push is splitting the alliance that put the prime minister in office. *Al Jazeera*
+- **[Sudan's war reaches the Ethiopian border](https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss)** — More than 150,000 people fled the city of Gedaref in December, and Sudan blames drones launched from Ethiopia, which denies it. *Al Jazeera*
+- **[Israeli attacks kill at least 14 in Gaza as the year begins](https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss)** — Israeli media report an April 15 deadline for disarming Hamas, after which the defense minister promises "a free hand". *Al Jazeera*
+- **[Chinese military activity around Taiwan fell in 2026](https://www.scmp.com/news/china/military/article/3379965/pla-activity-around-taiwan-dropped-2026-will-trend-continue-new-year)** — It reverses years of steady increases, though one quieter year does not prove a change of intent. *SCMP*
+- **[A Chinese court declares Evergrande's mainland unit bankrupt](https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1)** — The developer that came to stand for China's property crash moves closer to a final breakup, five years after its default. *Financial Times*
+- **[China worries that AI could break its encryption](https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1)** — A new model from Chinese lab MiniMax proved unexpectedly strong at code-breaking research, so the alarm in Washington now has a twin in Beijing. *Financial Times*
+- **[South Korea's exports hit a record on chips](https://www.wsj.com/economy/trade/south-koreas-exports-hit-record-in-2026-on-chip-boom-30e92ca0?mod=rss_worldnews)** — AI demand carried the year, which also leaves the country exposed if data center spending slows. *WSJ*
+- **[Canadians rushed to withdraw cash after official advice](https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews)** — Ottawa suggested keeping some at home in case of AI-assisted attacks on banks, a reminder that a warning can cause its own rush. *WSJ*
+- **[America's biggest public companies cut jobs in 2026](https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6?mod=rss_socialeconomyfeed)** — WSJ sees major upheaval for office workers even without the feared wave of AI layoffs. *WSJ*
+- **[Hackers got into a Datadog system](https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data)** — The software monitoring firm told a partner that sensitive data was accessed, which matters because such firms sit inside many other companies' systems. *The Information*
+- **[Anthropic's chief makes security the top priority for 2027](https://threadreaderapp.com/thread/2138418069097906601.html)** — Dario Amodei backs spending more even if models arrive later, days after the theft at Google. Disclosure: Anthropic makes Claude, which writes this digest. *Dario Amodei on X*
+- **[Regulators approve a second data center network in space](https://www.theinformation.com/briefings/fcc-gives-approval-second-space-data-center-constellation)** — Starcloud may launch up to 88,000 orbiting units, a permission slip and not yet a working business. *The Information*
+- **[Xiaomi robots folded 3,294 boxes in a 20-hour factory run](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2)** — The figure is the company's own and the model is unreleased, but long unattended shifts are the right thing to measure. *Xiaomi*
+- **[AI is producing math that experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)** — Mathematicians say they do not yet fully understand OpenAI's approach to a famous problem, so checking is becoming the slow step. *TechCrunch*
+- **[Britain bans tobacco sales for life to anyone born from 2009](https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss)** — The legal age now rises every year, a test that other health ministries will study closely. *Al Jazeera*
+- **[California's top court blocks a mass death row commutation](https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss)** — Governor Newsom fell one vote short for 382 prisoners and says the other 166 sentences will still be commuted. *Al Jazeera*
+- **[Albany opens Wednesday with taxes, housing and AI on the list](https://gothamist.com/news/taxes-more-housing-and-ai-the-issues-topping-albanys-agenda-in-2027)** — Governor Hochul wants higher corporate taxes for childcare, and one bill would let the state seek to block dangerous AI models. *Gothamist*
+- **[Tolls rise around New York this weekend](https://gothamist.com/news/nj-turnpike-garden-state-parkway-tolls-go-up-friday)** — New Jersey's Turnpike and Parkway went up 3% today, and Port Authority bridges and tunnels follow on January 3. *Gothamist*
+- **[AI assistants are starting to read marketing email first](https://www.practicalecommerce.com/3-approaches-to-ai-inbox-optimization)** — In one test, two of four assistants missed an offer that appeared only in an image, so the plain text of an email now matters more. *Practical Ecommerce*
+
+---
+
+### Econ
+
+There was no major release on growth or inflation. [New claims for unemployment benefits](https://www.wsj.com/economy/jobs/u-s-jobless-claims-rose-last-week-cde7cd39?mod=rss_socialeconomyfeed) rose to 188,000 in the week to December 26, from 182,000. That is still low: companies are not laying people off in large numbers, and holiday weeks are noisy. The next big number is the December jobs report on Friday, January 8. The Federal Reserve then meets on January 26 and 27, with its rate at 4 to 4.25% and officials leaning toward more increases. A strong jobs report would strengthen that case. In plain words, borrowing is unlikely to get cheaper soon.
+
+---
+
+### Brand stack
+
+- **[Shopify Tax free allowance](https://help.shopify.com/en/manual/taxes/shopify-tax/pricing)** — from today every store gets one lifetime allowance of free sales tax calculation, where older stores used to get a fresh one each January. *Availability:* in effect now; stores opened since May 13, 2026 already work this way. *Price:* free up to $100,000 in lifetime global sales, then 0.35% per order on Basic, Grow and Advanced plans, capped at $0.99 an order. *Use:* add the 0.35% to the brand's margin sheet for the point where total sales pass $100,000, since all sales count toward the limit.
+
+### New AI tools
+
+- **[Picgrep](https://github.com/sunmodza/picgrep)** — searches folders of photos on your own computer by what is in them, such as objects, their position or text in the picture, and can plug into AI coding assistants. *Availability:* now, on Mac, Windows and Linux, as a command-line tool; some optional models do not allow commercial use. *Price:* free and open source.
+- **[Kanti TTS](https://kantiai.com/)** — an English text-to-speech voice small enough, at 254 KB, to run on a tiny chip without an internet connection. *Availability:* the Tiny version is out now, with a browser demo; the files for the better Small version are promised within days. *Price:* free and open source, including for products you sell.
+- **[OpenDesign MCP](https://github.com/mishafyi/OpenDesign-MCP)** — lets an AI coding assistant pick from about 200,000 existing interface pieces instead of inventing its own, which helps when building a site or app. *Availability:* now; it sends anonymous usage data unless you switch that off, and each piece has its own license.
+
+---
+
+### Creator Economy & Marketing
+
+- **[Small ad agencies are handing daily work to AI agents](https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — Butler/Till expects agents to handle 20% of clients' media spending next year, and one founder sells a $99-a-month "agency in a box". The examples are self-reported, but the squeeze on routine agency fees looks real, and clients are starting to ask what they pay for. *Digiday*
+- **[Publishers expect AI companies to become big advertisers and ad sellers](https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)** — Forbes predicts a major retailer will pay commission on reviews that help an AI shopping assistant close a sale, even with no site visit. That would give creators and reviewers a new way to be paid. These are interested parties making forecasts. *Digiday*
+
+---
+
+### 🔭 Predictions
+
+> 1. **Canada gets a partial deal or delay on car tariffs before the end of March** — charging only the non-US share, and pairing it with a lower rate for new plants, looks like a bargaining setup. Ottawa will meanwhile court other partners, which extends the trend note "Third-Country Hedging Around US-China Decoupling". A matching Canadian increase would count against this.
+> 2. **At least two more US states declare cyber emergencies by the end of February** — Missouri, Maryland and now Virginia did so within weeks, and a declaration can unlock money and staff quickly. This builds on the trend note "AI Security and Trust Debt Compounds Across Layers".
+> 3. **By the end of June, another team of fewer than 20 people releases a very large open model trained for under $10 million** — River shows that talent can stand in for capital. That would complicate the trend note "AI Financing Discipline", because lenders would have to ask what the biggest budgets are really buying.
+
+---
+*39 items across 12 topics — covering December 31, 2026 to January 1, 2027*
